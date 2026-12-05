@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.3.5" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.4" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
   <scons_environment c_compiler="MSVC" the_cc_name="cl" the_compiler="cl" />
   <module name="__future__" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\__future__.py">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="6" merged_total="79" />
@@ -8,7 +8,9 @@
   </module>
   <module name="__main__" kind="PythonMainModule" usage="root_module" reason="Root module" source_path="~\repos\Nuitka-Watch\cases\Glfw\GlfwWindowTest.py">
     <plugin-influence name="implicit-imports" influence="condition-used" condition="module_mode and plugin(&quot;pyside6&quot;)" tags_used="module_mode" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="4" merged_total="55" />
+    <plugin-influence name="implicit-imports" influence="condition-used" condition="not standalone and plugin(&quot;pyqt5&quot;)" tags_used="standalone" result="false" />
+    <plugin-influence name="implicit-imports" influence="condition-used" condition="not standalone and plugin(&quot;pyqt6&quot;)" tags_used="standalone" result="false" />
+    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="4" merged_total="41" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="4" merged_total="14" />
     <code-generation-time time="volatile" />
     <distribution-usages>
@@ -292,14 +294,14 @@
     </module_usages>
   </module>
   <module name="_bootsubprocess" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_bootsubprocess.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="10" merged_total="807" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="9" merged_total="813" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="6" reason="import" />
     </module_usages>
   </module>
   <module name="_collections_abc" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\_collections_abc.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="22" merged_total="8357" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="21" merged_total="8280" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="abc" finding="absolute" line="9" reason="import" />
@@ -307,12 +309,12 @@
     </module_usages>
   </module>
   <module name="_compat_pickle" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_compat_pickle.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="4" merged_total="216" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="4" merged_total="268" />
     <optimization-time pass="2" time="volatile" />
     <module_usages />
   </module>
   <module name="_compression" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_compression.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="17" merged_total="869" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="15" merged_total="1013" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="io" finding="absolute" line="3" reason="import" />
@@ -326,34 +328,33 @@
     <module_usages />
   </module>
   <module name="_markupbase" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_markupbase.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="37" merged_total="2518" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="36" merged_total="2514" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="8" reason="import" />
     </module_usages>
   </module>
   <module name="_osx_support" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_osx_support.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="29" merged_total="2374" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="29" merged_total="2342" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="3" reason="import" />
       <module_usage name="re" finding="absolute" line="4" reason="import" />
       <module_usage name="sys" finding="absolute" line="5" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="39" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="46" reason="import" />
       <module_usage name="contextlib" finding="absolute" line="61" reason="import" />
       <module_usage name="tempfile" finding="absolute" line="63" reason="import" />
     </module_usages>
   </module>
   <module name="_py_abc" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_py_abc.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="13" merged_total="906" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="12" merged_total="902" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_weakrefset" finding="absolute" line="1" reason="import" />
     </module_usages>
   </module>
   <module name="_pyio" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_pyio.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="43" merged_total="11821" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="42" merged_total="11776" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="5" reason="import" />
@@ -377,7 +378,7 @@
     </module_usages>
   </module>
   <module name="_sitebuiltins" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_sitebuiltins.py">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="10" merged_total="1305" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="10" merged_total="1282" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="11" reason="import" />
@@ -386,7 +387,7 @@
     </module_usages>
   </module>
   <module name="_strptime" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_strptime.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="84" merged_total="2974" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="84" merged_total="3514" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="time" finding="absolute" line="13" reason="import" />
@@ -400,7 +401,7 @@
     </module_usages>
   </module>
   <module name="_threading_local" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_threading_local.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="11" merged_total="883" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="11" merged_total="910" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="weakref" finding="absolute" line="131" reason="import" />
@@ -409,7 +410,7 @@
     </module_usages>
   </module>
   <module name="_weakrefset" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_weakrefset.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="40" merged_total="1494" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="40" merged_total="1501" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_weakref" finding="absolute" line="5" reason="import" />
@@ -417,7 +418,7 @@
     </module_usages>
   </module>
   <module name="abc" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\abc.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="12" merged_total="1284" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="11" merged_total="1254" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_abc" finding="absolute" line="85" reason="import" />
@@ -425,7 +426,7 @@
     </module_usages>
   </module>
   <module name="ast" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\ast.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="113" merged_total="9810" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="112" merged_total="14757" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="27" reason="import" />
@@ -439,7 +440,7 @@
     </module_usages>
   </module>
   <module name="base64" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\base64.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="31" merged_total="2880" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="30" merged_total="2870" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="9" reason="import" />
@@ -448,7 +449,7 @@
     </module_usages>
   </module>
   <module name="binhex" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\binhex.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="18" merged_total="3656" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="18" merged_total="3717" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="binascii" finding="absolute" line="24" reason="import" />
@@ -461,15 +462,14 @@
     </module_usages>
   </module>
   <module name="bisect" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\bisect.py">
-    <plugin-influence name="anti-bloat" influence="condition-used" condition="not has_builtin_module(&quot;_bisect&quot;)" tags_used="has_builtin_module" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="13" merged_total="286" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="12" merged_total="278" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_bisect" finding="absolute" line="104" reason="import" />
     </module_usages>
   </module>
   <module name="calendar" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\calendar.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="21" merged_total="6825" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="20" merged_total="6771" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="8" reason="import" />
@@ -479,7 +479,7 @@
     </module_usages>
   </module>
   <module name="cgi" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\cgi.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="40" merged_total="4645" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="42" merged_total="4635" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="io" finding="absolute" line="34" reason="import" />
@@ -498,7 +498,7 @@
     </module_usages>
   </module>
   <module name="cgitb" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\cgitb.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="23" merged_total="2842" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="22" merged_total="2834" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="inspect" finding="absolute" line="24" reason="import" />
@@ -514,14 +514,14 @@
     </module_usages>
   </module>
   <module name="chunk" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\chunk.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="11" merged_total="515" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="11" merged_total="514" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="struct" finding="absolute" line="53" reason="import" />
     </module_usages>
   </module>
   <module name="cmd" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\cmd.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="32" merged_total="1766" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="31" merged_total="1745" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="string" finding="absolute" line="45" reason="import" />
@@ -532,7 +532,7 @@
     </module_usages>
   </module>
   <module name="code" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\code.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="12" merged_total="1241" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="12" merged_total="1225" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="8" reason="import" />
@@ -542,7 +542,7 @@
     </module_usages>
   </module>
   <module name="codecs" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\codecs.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="25" merged_total="4295" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="24" merged_total="4260" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="builtins" finding="absolute" line="10" reason="import" />
@@ -551,7 +551,7 @@
     </module_usages>
   </module>
   <module name="codeop" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\codeop.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="7" merged_total="766" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="8" merged_total="766" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="35" reason="import" />
@@ -559,7 +559,7 @@
     </module_usages>
   </module>
   <module name="collections" kind="UncompiledPythonPackage" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\collections\__init__.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="73" merged_total="9020" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="73" merged_total="8916" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
@@ -592,12 +592,12 @@
     </module_usages>
   </module>
   <module name="colorsys" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\colorsys.py">
-    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="19" merged_total="353" />
+    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="19" merged_total="351" />
     <optimization-time pass="2" time="volatile" />
     <module_usages />
   </module>
   <module name="configparser" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\configparser.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="55" merged_total="9646" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="53" merged_total="9466" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="collections.abc" finding="absolute" line="142" reason="import" />
@@ -618,7 +618,7 @@
     </module_usages>
   </module>
   <module name="contextlib" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\contextlib.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="14" merged_total="4965" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="13" merged_total="4858" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="abc" finding="absolute" line="2" reason="import" />
@@ -638,7 +638,7 @@
     </module_usages>
   </module>
   <module name="copy" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\copy.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="27" merged_total="1467" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="27" merged_total="1718" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="types" finding="absolute" line="51" reason="import" />
@@ -648,7 +648,7 @@
     </module_usages>
   </module>
   <module name="copyreg" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\copyreg.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="16" merged_total="728" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="16" merged_total="693" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="functools" finding="absolute" line="40" reason="import" />
@@ -656,7 +656,7 @@
     </module_usages>
   </module>
   <module name="csv" kind="UncompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\csv.py">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="35" merged_total="4134" />
+    <optimization-time pass="1" time="volatile" micro_passes="9" max_branch_merge="34" merged_total="4563" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="6" reason="import" />
@@ -667,7 +667,7 @@
   </module>
   <module name="ctypes" kind="UncompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\ctypes\__init__.py">
     <plugin-influence name="implicit-imports" influence="condition-used" condition="has_builtin_module(&quot;_ctypes&quot;)" tags_used="has_builtin_module" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="14" merged_total="4941" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="13" merged_total="4916" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
@@ -701,7 +701,7 @@
     </module_usages>
   </module>
   <module name="ctypes._endian" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\ctypes\_endian.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="11" merged_total="304" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="11" merged_total="300" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="1" reason="import" />
@@ -709,7 +709,7 @@
     </module_usages>
   </module>
   <module name="dataclasses" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\dataclasses.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="58" merged_total="6370" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="58" merged_total="6311" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="1" reason="import" />
@@ -726,8 +726,7 @@
     </module_usages>
   </module>
   <module name="datetime" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\datetime.py">
-    <plugin-influence name="anti-bloat" influence="condition-used" condition="not has_builtin_module(&quot;_datetime&quot;)" tags_used="has_builtin_module" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="66" merged_total="13420" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="66" merged_total="13367" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="time" finding="absolute" line="11" reason="import" />
@@ -740,7 +739,7 @@
     </module_usages>
   </module>
   <module name="difflib" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\difflib.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="40" merged_total="10412" />
+    <optimization-time pass="1" time="volatile" micro_passes="9" max_branch_merge="40" merged_total="13211" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="heapq" finding="absolute" line="33" reason="import" />
@@ -752,7 +751,7 @@
     </module_usages>
   </module>
   <module name="dis" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\dis.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="32" merged_total="2673" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="32" merged_total="3165" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="3" reason="import" />
@@ -765,7 +764,7 @@
     </module_usages>
   </module>
   <module name="encodings" kind="UncompiledPythonPackage" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\encodings\__init__.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="27" merged_total="630" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="26" merged_total="626" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
@@ -1204,7 +1203,7 @@
     </module_usages>
   </module>
   <module name="encodings.idna" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\encodings\idna.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="18" merged_total="2262" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="18" merged_total="2241" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="stringprep" finding="absolute" line="3" reason="import" />
@@ -1526,7 +1525,7 @@
     </module_usages>
   </module>
   <module name="encodings.punycode" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\encodings\punycode.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="17" merged_total="1998" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="17" merged_total="2315" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="codecs" finding="absolute" line="6" reason="import" />
@@ -1549,7 +1548,7 @@
     </module_usages>
   </module>
   <module name="encodings.rot_13" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\encodings\rot_13.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="8" merged_total="494" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="8" merged_total="492" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="codecs" finding="absolute" line="9" reason="import" />
@@ -1687,7 +1686,7 @@
   </module>
   <module name="enum" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\enum.py">
     <plugin-influence name="anti-bloat" influence="condition-used" condition="plugin(&quot;pyside6&quot;)" tags_used="plugin" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="31" merged_total="7489" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="30" merged_total="7367" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="1" reason="import" />
@@ -1697,7 +1696,7 @@
     </module_usages>
   </module>
   <module name="filecmp" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\filecmp.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="16" merged_total="1029" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="21" merged_total="1240" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="13" reason="import" />
@@ -1706,18 +1705,12 @@
       <module_usage name="types" finding="absolute" line="16" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="145" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="146" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="157" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="158" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="197" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="198" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="273" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="274" reason="import" />
       <module_usage name="sys" finding="absolute" line="301" reason="import" />
       <module_usage name="getopt" finding="absolute" line="302" reason="import" />
     </module_usages>
   </module>
   <module name="fileinput" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\fileinput.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="21" merged_total="1055" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="20" merged_total="1303" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="io" finding="absolute" line="68" reason="import" />
@@ -1734,7 +1727,7 @@
     </module_usages>
   </module>
   <module name="fnmatch" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\fnmatch.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="73" merged_total="943" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="71" merged_total="1119" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="12" reason="import" />
@@ -1750,7 +1743,7 @@
     </module_usages>
   </module>
   <module name="ftplib" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\ftplib.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="54" merged_total="3824" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="53" merged_total="4539" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="39" reason="import" />
@@ -1763,7 +1756,7 @@
     </module_usages>
   </module>
   <module name="functools" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\functools.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="19" merged_total="5734" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="21" merged_total="5745" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="abc" finding="absolute" line="17" reason="import" />
@@ -1782,7 +1775,7 @@
     </module_usages>
   </module>
   <module name="genericpath" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\genericpath.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="14" merged_total="490" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="13" merged_total="568" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="6" reason="import" />
@@ -1790,7 +1783,7 @@
     </module_usages>
   </module>
   <module name="getopt" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\getopt.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="13" merged_total="1299" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="11" merged_total="1260" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="36" reason="import" />
@@ -1798,13 +1791,12 @@
     </module_usages>
   </module>
   <module name="gettext" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\gettext.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="36" merged_total="6063" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="34" merged_total="6056" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="49" reason="import" />
       <module_usage name="re" finding="absolute" line="50" reason="import" />
       <module_usage name="sys" finding="absolute" line="51" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="62" reason="import" />
       <module_usage name="warnings" finding="absolute" line="169" reason="import" />
       <module_usage name="locale" finding="absolute" line="212" reason="import" />
       <module_usage name="warnings" finding="absolute" line="278" reason="import" />
@@ -1819,7 +1811,6 @@
       <module_usage name="locale" finding="absolute" line="467" reason="import" />
       <module_usage name="warnings" finding="absolute" line="479" reason="import" />
       <module_usage name="locale" finding="absolute" line="482" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="569" reason="import" />
       <module_usage name="errno" finding="absolute" line="591" reason="import" />
       <module_usage name="copy" finding="absolute" line="608" reason="import" />
       <module_usage name="warnings" finding="absolute" line="611" reason="import" />
@@ -1833,8 +1824,8 @@
     </module_usages>
   </module>
   <module name="glfw" kind="CompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\glfw\__init__.py" distribution="glfw">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="19" merged_total="8615" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="17" merged_total="1602" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="19" merged_total="8593" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="17" merged_total="1600" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
@@ -1853,18 +1844,17 @@
       <module_usage name="cffi" finding="not-found" line="79" reason="import" />
     </module_usages>
   </module>
-  <module name="glfw-preLoad" kind="CompiledPythonModule" usage="plugins" reason="Setting 'PYGLFW_LIBRARY' environment variable for glfw to find platform DLL." source_path="${sys.prefix}\Lib\site-packages\glfw\glfw-preLoad.py">
+  <module name="glfw-preLoad" kind="CompiledPythonModule" usage="plugins" reason="Setting 'PYGLFW_LIBRARY' environment variable for glfw to find platform DLL." source_path="${sys.prefix}\Lib\site-packages\glfw\glfw-preLoad.py" internal="True">
     <optimization-time pass="1" time="volatile" micro_passes="3" />
     <optimization-time pass="2" time="volatile" micro_passes="1" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="2" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="5" reason="import" />
     </module_usages>
   </module>
   <module name="glfw.library" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\glfw\library.py" distribution="glfw">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="19" merged_total="871" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="17" merged_total="174" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="18" merged_total="1023" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="17" merged_total="170" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="5" reason="import" />
@@ -1876,13 +1866,10 @@
       <module_usage name="sys" finding="absolute" line="12" reason="import" />
       <module_usage name="subprocess" finding="absolute" line="13" reason="import" />
       <module_usage name="textwrap" finding="absolute" line="14" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="246" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="247" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="254" reason="import" />
     </module_usages>
   </module>
   <module name="glob" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\glob.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="13" merged_total="1200" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="13" merged_total="1439" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="contextlib" finding="absolute" line="3" reason="import" />
@@ -1894,17 +1881,16 @@
       <module_usage name="sys" finding="absolute" line="9" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="54" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="180" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="203" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="229" reason="import" />
     </module_usages>
   </module>
   <module name="graphlib" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\graphlib.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="18" merged_total="1376" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="17" merged_total="1369" />
     <optimization-time pass="2" time="volatile" />
     <module_usages />
   </module>
   <module name="gzip" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\gzip.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="26" merged_total="3082" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="25" merged_total="3078" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="struct" finding="absolute" line="8" reason="import" />
@@ -1926,8 +1912,7 @@
     </module_usages>
   </module>
   <module name="heapq" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\heapq.py">
-    <plugin-influence name="anti-bloat" influence="condition-used" condition="not has_builtin_module(&quot;_heapq&quot;)" tags_used="has_builtin_module" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="30" merged_total="2173" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="30" merged_total="2704" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_heapq" finding="absolute" line="581" reason="import" />
@@ -1951,7 +1936,7 @@
     <module_usages />
   </module>
   <module name="html.parser" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\html\parser.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="67" merged_total="1270" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="66" merged_total="1265" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -1961,7 +1946,7 @@
     </module_usages>
   </module>
   <module name="imaplib" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\imaplib.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="84" merged_total="7452" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="83" merged_total="7312" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="binascii" finding="absolute" line="25" reason="import" />
@@ -1981,18 +1966,17 @@
     </module_usages>
   </module>
   <module name="imghdr" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\imghdr.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="11" merged_total="282" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="11" merged_total="334" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="3" reason="import" />
       <module_usage name="sys" finding="absolute" line="147" reason="import" />
       <module_usage name="os" finding="absolute" line="148" reason="import" />
       <module_usage name="glob" finding="absolute" line="154" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="155" reason="import" />
     </module_usages>
   </module>
   <module name="imp" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\imp.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="23" merged_total="2541" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="23" merged_total="2551" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_imp" finding="absolute" line="9" reason="import" />
@@ -2009,12 +1993,11 @@
       <module_usage name="tokenize" finding="absolute" line="27" reason="import" />
       <module_usage name="types" finding="absolute" line="28" reason="import" />
       <module_usage name="warnings" finding="absolute" line="29" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="206" reason="import" />
       <module_usage name="importlib.machinery" finding="absolute" line="336" reason="import" />
     </module_usages>
   </module>
   <module name="importlib" kind="UncompiledPythonPackage" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\importlib\__init__.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="7" merged_total="309" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="7" merged_total="378" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
@@ -2027,7 +2010,7 @@
     </module_usages>
   </module>
   <module name="importlib._abc" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\importlib\_abc.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="6" merged_total="92" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="6" merged_total="88" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="importlib" finding="absolute" line="2" reason="import" />
@@ -2037,7 +2020,7 @@
     </module_usages>
   </module>
   <module name="importlib._adapters" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\importlib\_adapters.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="10" merged_total="591" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="10" merged_total="595" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="contextlib" finding="absolute" line="1" reason="import" />
@@ -2063,7 +2046,7 @@
     </module_usages>
   </module>
   <module name="importlib.abc" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\importlib\abc.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="14" merged_total="1931" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="13" merged_total="2245" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="importlib" finding="absolute" line="2" reason="import" />
@@ -2096,9 +2079,10 @@
     </module_usages>
   </module>
   <module name="importlib.metadata" kind="UncompiledPythonPackage" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\importlib\metadata\__init__.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="23" merged_total="6577" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="22" merged_total="6579" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
+      <module_usage name="os" finding="absolute" line="1" reason="import" />
       <module_usage name="os" finding="absolute" line="1" reason="import" />
       <module_usage name="re" finding="absolute" line="2" reason="import" />
       <module_usage name="abc" finding="absolute" line="3" reason="import" />
@@ -2137,7 +2121,7 @@
     </module_usages>
   </module>
   <module name="importlib.metadata._adapters" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\importlib\metadata\_adapters.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="11" merged_total="299" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="11" merged_total="371" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="1" reason="import" />
@@ -2147,7 +2131,7 @@
     </module_usages>
   </module>
   <module name="importlib.metadata._collections" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\importlib\metadata\_collections.py">
-    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="8" merged_total="171" />
+    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="8" merged_total="168" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="collections" finding="absolute" line="1" reason="import" />
@@ -2162,21 +2146,21 @@
     </module_usages>
   </module>
   <module name="importlib.metadata._itertools" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\importlib\metadata\_itertools.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="8" merged_total="92" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="8" merged_total="114" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="itertools" finding="absolute" line="1" reason="import" />
     </module_usages>
   </module>
   <module name="importlib.metadata._meta" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\importlib\metadata\_meta.py">
-    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="11" merged_total="220" />
+    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="11" merged_total="217" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="typing" finding="absolute" line="1" reason="import" />
     </module_usages>
   </module>
   <module name="importlib.metadata._text" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\importlib\metadata\_text.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="15" merged_total="251" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="14" merged_total="247" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="1" reason="import" />
@@ -2184,7 +2168,7 @@
     </module_usages>
   </module>
   <module name="importlib.readers" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\importlib\readers.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="16" merged_total="974" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="15" merged_total="1144" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="collections" finding="absolute" line="1" reason="import" />
@@ -2195,7 +2179,7 @@
     </module_usages>
   </module>
   <module name="importlib.resources" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\importlib\resources.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="16" merged_total="809" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="16" merged_total="826" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
@@ -2215,12 +2199,11 @@
       <module_usage name="typing.io" finding="not-found" line="15" reason="import" />
       <module_usage name="collections.abc" finding="absolute" line="16" reason="import" />
       <module_usage name="functools" finding="absolute" line="17" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="56" reason="import" />
       <module_usage name="io" finding="absolute" line="141" reason="import" />
     </module_usages>
   </module>
   <module name="importlib.util" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\importlib\util.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="12" merged_total="851" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="12" merged_total="831" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="importlib._abc" finding="relative" line="2" reason="import" />
@@ -2243,7 +2226,7 @@
     </module_usages>
   </module>
   <module name="inspect" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\inspect.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="53" merged_total="18358" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="53" merged_total="18225" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="abc" finding="absolute" line="36" reason="import" />
@@ -2289,7 +2272,7 @@
     </module_usages>
   </module>
   <module name="ipaddress" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\ipaddress.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="45" merged_total="6634" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="44" merged_total="7755" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="functools" finding="absolute" line="14" reason="import" />
@@ -2307,8 +2290,7 @@
     </module_usages>
   </module>
   <module name="json.decoder" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\json\decoder.py">
-    <plugin-influence name="anti-bloat" influence="condition-used" condition="not has_builtin_module(&quot;_json&quot;)" tags_used="has_builtin_module" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="43" merged_total="1627" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="43" merged_total="1604" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="3" reason="import" />
@@ -2318,8 +2300,7 @@
     </module_usages>
   </module>
   <module name="json.encoder" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\json\encoder.py">
-    <plugin-influence name="anti-bloat" influence="condition-used" condition="not has_builtin_module(&quot;_json&quot;)" tags_used="has_builtin_module" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="19" merged_total="1501" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="19" merged_total="1491" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="3" reason="import" />
@@ -2329,7 +2310,6 @@
     </module_usages>
   </module>
   <module name="json.scanner" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\json\scanner.py">
-    <plugin-influence name="anti-bloat" influence="condition-used" condition="not has_builtin_module(&quot;_json&quot;)" tags_used="has_builtin_module" result="false" />
     <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="19" merged_total="198" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
@@ -2343,7 +2323,7 @@
     <module_usages />
   </module>
   <module name="linecache" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\linecache.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="13" merged_total="936" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="13" merged_total="938" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="functools" finding="absolute" line="8" reason="import" />
@@ -2351,12 +2331,11 @@
       <module_usage name="os" finding="absolute" line="10" reason="import" />
       <module_usage name="tokenize" finding="absolute" line="11" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="119" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="124" reason="import" />
       <module_usage name="functools" finding="absolute" line="179" reason="import" />
     </module_usages>
   </module>
   <module name="locale" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\locale.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="38" merged_total="2507" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="38" merged_total="3120" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="13" reason="import" />
@@ -2374,7 +2353,7 @@
     </module_usages>
   </module>
   <module name="logging" kind="UncompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\logging\__init__.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="34" merged_total="8766" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="33" merged_total="9973" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
@@ -2400,7 +2379,7 @@
     </module_usages>
   </module>
   <module name="mailcap" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\mailcap.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="31" merged_total="1709" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="30" merged_total="2029" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="3" reason="import" />
@@ -2409,7 +2388,7 @@
     </module_usages>
   </module>
   <module name="mimetypes" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\mimetypes.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="25" merged_total="2002" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="24" merged_total="2304" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="26" reason="import" />
@@ -2421,7 +2400,7 @@
     </module_usages>
   </module>
   <module name="modulefinder" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\modulefinder.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="30" merged_total="5075" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="30" merged_total="5074" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="dis" finding="absolute" line="3" reason="import" />
@@ -2437,7 +2416,7 @@
     </module_usages>
   </module>
   <module name="netrc" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\netrc.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="42" merged_total="1231" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="42" merged_total="1237" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="5" reason="import" />
@@ -2448,7 +2427,7 @@
     </module_usages>
   </module>
   <module name="ntpath" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\ntpath.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="56" merged_total="4998" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="56" merged_total="4979" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="20" reason="import" />
@@ -2466,7 +2445,7 @@
     </module_usages>
   </module>
   <module name="nturl2path" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\nturl2path.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="23" merged_total="295" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="20" merged_total="272" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="string" finding="absolute" line="17" reason="import" />
@@ -2475,7 +2454,7 @@
     </module_usages>
   </module>
   <module name="numbers" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\numbers.py">
-    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="25" merged_total="684" />
+    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="24" merged_total="669" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="abc" finding="absolute" line="8" reason="import" />
@@ -2490,7 +2469,7 @@
     </module_usages>
   </module>
   <module name="operator" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\operator.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="12" merged_total="1631" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="12" merged_total="1621" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="builtins" finding="absolute" line="22" reason="import" />
@@ -2500,7 +2479,7 @@
     </module_usages>
   </module>
   <module name="os" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\os.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="16" merged_total="5275" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="16" merged_total="5264" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="abc" finding="absolute" line="25" reason="import" />
@@ -2513,6 +2492,7 @@
       <module_usage name="nt" finding="absolute" line="83" reason="import" />
       <module_usage name="nt" finding="absolute" line="88" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="96" reason="import" />
+      <module_usage name="ntpath" finding="absolute" line="411" reason="import" />
       <module_usage name="warnings" finding="absolute" line="630" reason="import" />
       <module_usage name="_collections_abc" finding="absolute" line="665" reason="import" />
       <module_usage name="subprocess" finding="absolute" line="984" reason="import" />
@@ -2522,7 +2502,7 @@
     </module_usages>
   </module>
   <module name="pathlib" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\pathlib.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="50" merged_total="10628" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="49" merged_total="10562" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="fnmatch" finding="absolute" line="1" reason="import" />
@@ -2543,13 +2523,12 @@
       <module_usage name="os" finding="absolute" line="288" reason="import" />
       <module_usage name="pwd" finding="not-found" line="342" reason="import" />
       <module_usage name="grp" finding="not-found" line="349" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="356" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="358" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="1011" reason="import" />
     </module_usages>
   </module>
   <module name="pickle" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\pickle.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="79" merged_total="9952" />
+    <plugin-influence name="anti-bloat" influence="condition-used" condition="python3_or_higher and not deployment" tags_used="python3_or_higher,deployment" result="true" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="79" merged_total="9965" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="types" finding="absolute" line="26" reason="import" />
@@ -2571,10 +2550,11 @@
       <module_usage name="io" finding="absolute" line="1755" reason="import" />
       <module_usage name="io" finding="absolute" line="1771" reason="import" />
       <module_usage name="_pickle" finding="absolute" line="1777" reason="import" />
+      <module_usage name="functools" finding="absolute" line="1822" reason="import" />
     </module_usages>
   </module>
   <module name="pickletools" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\pickletools.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="50" merged_total="3964" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="49" merged_total="3922" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="codecs" finding="absolute" line="13" reason="import" />
@@ -2589,7 +2569,7 @@
     </module_usages>
   </module>
   <module name="pipes" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\pipes.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="26" merged_total="1195" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="25" merged_total="1185" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="60" reason="import" />
@@ -2599,7 +2579,7 @@
     </module_usages>
   </module>
   <module name="pkgutil" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\pkgutil.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="24" merged_total="4174" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="22" merged_total="4137" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="collections" finding="absolute" line="3" reason="import" />
@@ -2624,7 +2604,7 @@
   </module>
   <module name="platform" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\platform.py">
     <plugin-influence name="anti-bloat" influence="condition-used" condition="not macos" tags_used="macos" result="true" />
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="38" merged_total="5086" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="36" merged_total="5018" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="collections" finding="absolute" line="115" reason="import" />
@@ -2646,13 +2626,12 @@
       <module_usage name="java.lang" finding="not-found" line="477" reason="import" />
       <module_usage name="socket" finding="absolute" line="577" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="593" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="595" reason="import" />
       <module_usage name="struct" finding="absolute" line="664" reason="import" />
       <module_usage name="vms_lib" finding="not-found" line="740" reason="import" />
     </module_usages>
   </module>
   <module name="poplib" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\poplib.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="33" merged_total="1328" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="32" merged_total="1515" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="errno" finding="absolute" line="16" reason="import" />
@@ -2665,7 +2644,7 @@
     </module_usages>
   </module>
   <module name="posixpath" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\posixpath.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="30" merged_total="3026" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="30" merged_total="2980" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="25" reason="import" />
@@ -2680,7 +2659,7 @@
     </module_usages>
   </module>
   <module name="pprint" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\pprint.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="34" merged_total="4558" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="33" merged_total="4517" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="collections" finding="absolute" line="37" reason="import" />
@@ -2693,7 +2672,7 @@
     </module_usages>
   </module>
   <module name="pstats" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\pstats.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="30" merged_total="6826" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="30" merged_total="7435" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="23" reason="import" />
@@ -2708,7 +2687,7 @@
     </module_usages>
   </module>
   <module name="pyclbr" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\pyclbr.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="23" merged_total="1884" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="23" merged_total="1869" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="ast" finding="absolute" line="44" reason="import" />
@@ -2717,7 +2696,7 @@
     </module_usages>
   </module>
   <module name="quopri" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\quopri.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="34" merged_total="1214" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="34" merged_total="1402" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="binascii" finding="absolute" line="15" reason="import" />
@@ -2726,7 +2705,7 @@
     </module_usages>
   </module>
   <module name="re" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\re.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="16" merged_total="1432" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="16" merged_total="1418" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="enum" finding="absolute" line="124" reason="import" />
@@ -2739,7 +2718,7 @@
     </module_usages>
   </module>
   <module name="reprlib" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\reprlib.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="16" merged_total="1065" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="16" merged_total="1043" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="builtins" finding="absolute" line="5" reason="import" />
@@ -2748,7 +2727,7 @@
     </module_usages>
   </module>
   <module name="rlcompleter" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\rlcompleter.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="17" merged_total="1151" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="17" merged_total="1138" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="atexit" finding="absolute" line="32" reason="import" />
@@ -2761,7 +2740,7 @@
     </module_usages>
   </module>
   <module name="sched" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\sched.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="13" merged_total="524" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="13" merged_total="543" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="time" finding="absolute" line="26" reason="import" />
@@ -2779,7 +2758,7 @@
     <module_usages />
   </module>
   <module name="selectors" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\selectors.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="13" merged_total="2576" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="12" merged_total="2531" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="abc" finding="absolute" line="8" reason="import" />
@@ -2792,7 +2771,7 @@
     </module_usages>
   </module>
   <module name="shlex" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\shlex.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="38" merged_total="1132" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="46" merged_total="1671" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="10" reason="import" />
@@ -2802,12 +2781,11 @@
       <module_usage name="collections.deque" finding="not-found" line="13" reason="import fromlist" />
       <module_usage name="io" finding="absolute" line="15" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="284" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="285" reason="import" />
       <module_usage name="warnings" finding="absolute" line="308" reason="import" />
     </module_usages>
   </module>
   <module name="shutil" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\shutil.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="27" merged_total="7681" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="27" merged_total="9142" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="7" reason="import" />
@@ -2830,13 +2808,8 @@
       <module_usage name="ntpath" finding="absolute" line="298" reason="import" />
       <module_usage name="os" finding="absolute" line="300" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="355" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="416" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="433" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="464" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="465" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="593" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="613" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="636" reason="import" />
       <module_usage name="os" finding="absolute" line="647" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="657" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="673" reason="import" />
@@ -2847,7 +2820,6 @@
       <module_usage name="ntpath" finding="absolute" line="737" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="747" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="771" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="811" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="818" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="843" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="844" reason="import" />
@@ -2856,16 +2828,14 @@
       <module_usage name="grp" finding="not-found" line="860" reason="import" />
       <module_usage name="pwd" finding="not-found" line="878" reason="import" />
       <module_usage name="tarfile" finding="absolute" line="918" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="950" reason="import" />
       <module_usage name="zipfile" finding="absolute" line="967" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="987" reason="import" />
       <module_usage name="zipfile" finding="absolute" line="1198" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="1212" reason="import" />
       <module_usage name="tarfile" finding="absolute" line="1228" reason="import" />
     </module_usages>
   </module>
   <module name="signal" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\signal.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="5" merged_total="301" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="5" merged_total="370" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_signal" finding="absolute" line="1" reason="import" />
@@ -2874,7 +2844,7 @@
     </module_usages>
   </module>
   <module name="sndhdr" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\sndhdr.py">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="11" merged_total="579" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="11" merged_total="723" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="collections" finding="absolute" line="35" reason="import" />
@@ -2884,11 +2854,10 @@
       <module_usage name="sys" finding="absolute" line="236" reason="import" />
       <module_usage name="os" finding="absolute" line="237" reason="import" />
       <module_usage name="glob" finding="absolute" line="243" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="244" reason="import" />
     </module_usages>
   </module>
   <module name="socketserver" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\socketserver.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="21" merged_total="4764" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="20" merged_total="4727" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="socket" finding="absolute" line="126" reason="import" />
@@ -2903,7 +2872,7 @@
     </module_usages>
   </module>
   <module name="sre_compile" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\sre_compile.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="139" merged_total="5325" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="135" merged_total="7274" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_sre" finding="absolute" line="13" reason="import" />
@@ -2913,14 +2882,14 @@
     </module_usages>
   </module>
   <module name="sre_constants" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\sre_constants.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="10" merged_total="597" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="10" merged_total="561" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_sre" finding="absolute" line="18" reason="import" />
     </module_usages>
   </module>
   <module name="sre_parse" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\sre_parse.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="222" merged_total="7911" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="207" merged_total="7731" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sre_constants" finding="absolute" line="15" reason="import" />
@@ -2933,14 +2902,14 @@
     </module_usages>
   </module>
   <module name="stat" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\stat.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="7" merged_total="218" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="7" merged_total="250" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_stat" finding="absolute" line="193" reason="import" />
     </module_usages>
   </module>
   <module name="string" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\string.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="16" merged_total="1226" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="16" merged_total="1219" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_string" finding="absolute" line="21" reason="import" />
@@ -2966,7 +2935,7 @@
     </module_usages>
   </module>
   <module name="subprocess" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\subprocess.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="47" merged_total="11192" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="47" merged_total="12659" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="builtins" finding="absolute" line="43" reason="import" />
@@ -2991,14 +2960,12 @@
       <module_usage name="grp" finding="not-found" line="884" reason="import" />
       <module_usage name="grp" finding="not-found" line="912" reason="import" />
       <module_usage name="pwd" finding="not-found" line="940" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="1439" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="1440" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="1442" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="1792" reason="import" />
     </module_usages>
   </module>
   <module name="symtable" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\symtable.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="18" merged_total="1804" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="18" merged_total="1774" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_symtable" finding="absolute" line="3" reason="import" />
@@ -3008,33 +2975,26 @@
   </module>
   <module name="sysconfig" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\sysconfig.py">
     <plugin-influence name="anti-bloat" influence="condition-used" condition="not win32" tags_used="win32" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="32" merged_total="3328" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="31" merged_total="3318" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="3" reason="import" />
       <module_usage name="sys" finding="absolute" line="4" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="5" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="74" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="155" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="163" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="171" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="172" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="222" reason="import" />
       <module_usage name="re" finding="absolute" line="268" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="392" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="399" reason="import" />
       <module_usage name="pprint" finding="absolute" line="412" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="461" reason="import" />
       <module_usage name="_imp" finding="absolute" line="484" reason="import" />
       <module_usage name="re" finding="absolute" line="508" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="537" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="542" reason="import" />
       <module_usage name="warnings" finding="absolute" line="665" reason="import" />
       <module_usage name="re" finding="absolute" line="763" reason="import" />
     </module_usages>
   </module>
   <module name="tarfile" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\tarfile.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="51" merged_total="14832" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="50" merged_total="14702" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="40" reason="import" />
@@ -3055,23 +3015,19 @@
       <module_usage name="bz2" finding="absolute" line="1726" reason="import" />
       <module_usage name="lzma" finding="absolute" line="1754" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="1853" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="2008" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="2068" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="2097" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="2100" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="2263" reason="import" />
       <module_usage name="zlib" finding="absolute" line="2373" reason="import" />
     </module_usages>
   </module>
   <module name="textwrap" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\textwrap.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="39" merged_total="1272" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="39" merged_total="1504" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="8" reason="import" />
     </module_usages>
   </module>
   <module name="threading" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\threading.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="29" merged_total="6863" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="28" merged_total="7008" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="3" reason="import" />
@@ -3103,7 +3059,7 @@
     </module_usages>
   </module>
   <module name="timeit" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\timeit.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="32" merged_total="1272" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="32" merged_total="1514" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="gc" finding="absolute" line="52" reason="import" />
@@ -3123,7 +3079,7 @@
     <module_usages />
   </module>
   <module name="tokenize" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\tokenize.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="106" merged_total="4098" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="99" merged_total="4531" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="codecs" finding="absolute" line="28" reason="import" />
@@ -3139,7 +3095,7 @@
     </module_usages>
   </module>
   <module name="trace" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\trace.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="23" merged_total="5003" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="22" merged_total="4997" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="linecache" finding="absolute" line="52" reason="import" />
@@ -3159,12 +3115,11 @@
       <module_usage name="ntpath" finding="absolute" line="136" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="146" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="150" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="271" reason="import" />
       <module_usage name="__main__" finding="not-found" line="439" reason="import" />
     </module_usages>
   </module>
   <module name="traceback" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\traceback.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="25" merged_total="3241" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="25" merged_total="3225" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="collections" finding="absolute" line="3" reason="import" />
@@ -3174,7 +3129,7 @@
     </module_usages>
   </module>
   <module name="tracemalloc" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\tracemalloc.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="17" merged_total="4513" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="16" merged_total="4493" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="collections.abc" finding="absolute" line="1" reason="import" />
@@ -3197,7 +3152,7 @@
     </module_usages>
   </module>
   <module name="typing" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\typing.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="26" merged_total="17539" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="25" merged_total="17346" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="abc" finding="absolute" line="22" reason="import" />
@@ -3218,7 +3173,7 @@
     <module_usages />
   </module>
   <module name="uu" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\uu.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="23" merged_total="769" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="22" merged_total="895" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="binascii" finding="absolute" line="33" reason="import" />
@@ -3227,7 +3182,7 @@
     </module_usages>
   </module>
   <module name="warnings" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\warnings.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="28" merged_total="2606" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="27" merged_total="2581" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="3" reason="import" />
@@ -3243,7 +3198,7 @@
     </module_usages>
   </module>
   <module name="weakref" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\weakref.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="30" merged_total="6261" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="29" merged_total="7144" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_weakref" finding="absolute" line="12" reason="import" />
@@ -3258,7 +3213,7 @@
     </module_usages>
   </module>
   <module name="webbrowser" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\webbrowser.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="17" merged_total="4156" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="17" merged_total="4911" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="5" reason="import" />
@@ -3272,14 +3227,11 @@
       <module_usage name="pwd" finding="not-found" line="410" reason="import" />
       <module_usage name="socket" finding="absolute" line="411" reason="import" />
       <module_usage name="tempfile" finding="absolute" line="412" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="413" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="416" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="544" reason="import" />
       <module_usage name="getopt" finding="absolute" line="693" reason="import" />
     </module_usages>
   </module>
   <module name="xdrlib" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\xdrlib.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="25" merged_total="1153" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="24" merged_total="1345" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="struct" finding="absolute" line="7" reason="import" />
@@ -3288,7 +3240,7 @@
     </module_usages>
   </module>
   <module name="zipfile" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\zipfile.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="39" merged_total="13739" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="39" merged_total="13808" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="binascii" finding="absolute" line="6" reason="import" />
@@ -3319,14 +3271,9 @@
       <module_usage name="ntpath" finding="absolute" line="1681" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="1683" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="1685" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="1687" reason="import" />
       <module_usage name="warnings" finding="absolute" line="1709" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="1975" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="1977" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="1994" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="1995" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="1997" reason="import" />
-      <module_usage name="ntpath" finding="absolute" line="2016" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="2017" reason="import" />
       <module_usage name="py_compile" finding="absolute" line="2045" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="2114" reason="import" />
@@ -3376,6 +3323,7 @@
     <plugin name="kivy" user_enabled="no" />
     <plugin name="matplotlib" user_enabled="no" />
     <plugin name="multiprocessing" user_enabled="no" />
+    <plugin name="numba" user_enabled="no" />
     <plugin name="options-nanny" user_enabled="no" />
     <plugin name="pbr-compat" user_enabled="no" />
     <plugin name="pkg-resources" user_enabled="no" />
