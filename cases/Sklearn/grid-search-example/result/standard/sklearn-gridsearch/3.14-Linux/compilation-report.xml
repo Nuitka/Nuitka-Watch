@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.4rc14" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.4.1" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
   <scons_environment c_compiler="gcc" the_cc_name="gcc" the_compiler="gcc" />
   <module name="__future__" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/__future__.py">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="8" merged_total="81" />
@@ -902,7 +902,7 @@
     </module_usages>
   </module>
   <module name="_pyrepl.readline" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/_pyrepl/readline.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="39" merged_total="3977" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="39" merged_total="3981" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="29" reason="import" />
@@ -1201,7 +1201,7 @@
     </module_usages>
   </module>
   <module name="annotationlib" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}/lib/python3.14/annotationlib.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="58" merged_total="6580" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="58" merged_total="6604" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="ast" finding="absolute" line="3" reason="import" />
@@ -1897,7 +1897,7 @@
     </module_usages>
   </module>
   <module name="collections" kind="UncompiledPythonPackage" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}/lib/python3.14/collections/__init__.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="75" merged_total="9123" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="75" merged_total="9127" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
@@ -2183,6 +2183,7 @@
     </module_usages>
   </module>
   <module name="ctypes" kind="UncompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}/lib/python3.14/ctypes/__init__.py">
+    <plugin-influence name="anti-bloat" influence="condition-used" condition="python313_or_higher and before_python315 and not android and not posix_windows" tags_used="python313_or_higher,before_python315,android,posix_windows" result="true" />
     <plugin-influence name="implicit-imports" influence="condition-used" condition="has_builtin_module(&quot;_ctypes&quot;)" tags_used="has_builtin_module" result="false" />
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="18" merged_total="7594" />
     <optimization-time pass="2" time="volatile" />
@@ -2190,7 +2191,6 @@
       <module_usage name="os" finding="absolute" line="1" reason="import" />
       <module_usage name="os" finding="absolute" line="3" reason="import" />
       <module_usage name="sys" finding="absolute" line="4" reason="import" />
-      <module_usage name="sysconfig" finding="absolute" line="5" reason="import" />
       <module_usage name="types" finding="absolute" line="6" reason="import" />
       <module_usage name="_ctypes" finding="absolute" line="10" reason="import" />
       <module_usage name="_ctypes" finding="absolute" line="11" reason="import" />
@@ -2285,7 +2285,7 @@
     </module_usages>
   </module>
   <module name="difflib" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/difflib.py">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="40" merged_total="11802" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="40" merged_total="11803" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="heapq" finding="absolute" line="33" reason="import" />
@@ -4384,7 +4384,7 @@
     </module_usages>
   </module>
   <module name="joblib.executor" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/joblib/executor.py" distribution="joblib">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="12" merged_total="547" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="12" merged_total="548" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="11" merged_total="105" />
     <code-generation-time time="volatile" />
     <module_usages>
@@ -5409,7 +5409,7 @@
     </module_usages>
   </module>
   <module name="multiprocessing.process" kind="UncompiledPythonModule" usage="import fromlist" reason="Multiprocessing plugin needs this to monkey patch it." source_path="${sys.real_prefix}/lib/python3.14/multiprocessing/process.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="30" merged_total="1489" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="30" merged_total="1498" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="17" reason="import" />
@@ -6062,8 +6062,8 @@
     </module_usages>
   </module>
   <module name="narwhals._dask.dataframe" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/narwhals/_dask/dataframe.py" distribution="narwhals">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="53" merged_total="2765" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="53" merged_total="504" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="53" merged_total="2771" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="53" merged_total="506" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="1" reason="import" />
@@ -7097,8 +7097,8 @@
     </module_usages>
   </module>
   <module name="narwhals._spark_like.dataframe" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/narwhals/_spark_like/dataframe.py" distribution="narwhals">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="47" merged_total="3938" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="47" merged_total="723" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="47" merged_total="3944" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="47" merged_total="725" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="1" reason="import" />
@@ -7469,8 +7469,8 @@
     </module_usages>
   </module>
   <module name="narwhals.dataframe" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/narwhals/dataframe.py" distribution="narwhals">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="88" merged_total="6999" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="88" merged_total="949" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="88" merged_total="7007" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="88" merged_total="951" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="1" reason="import" />
@@ -7648,8 +7648,8 @@
     </module_usages>
   </module>
   <module name="narwhals.functions" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/narwhals/functions.py" distribution="narwhals">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="16" merged_total="3889" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="15" merged_total="488" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="16" merged_total="3894" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="15" merged_total="489" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="1" reason="import" />
@@ -7708,8 +7708,8 @@
     </module_usages>
   </module>
   <module name="narwhals.schema" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/narwhals/schema.py" distribution="narwhals">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="25" merged_total="1631" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="25" merged_total="304" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="25" merged_total="1634" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="25" merged_total="305" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="7" reason="import" />
@@ -10256,7 +10256,7 @@
     </module_usages>
   </module>
   <module name="numpy.ma.extras" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/numpy/ma/extras.py" distribution="numpy">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="77" merged_total="5575" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="77" merged_total="5579" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="73" merged_total="905" />
     <code-generation-time time="volatile" />
     <module_usages>
@@ -10844,7 +10844,7 @@
     </module_usages>
   </module>
   <module name="pprint" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/pprint.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="35" merged_total="4471" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="35" merged_total="4475" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="collections" finding="absolute" line="37" reason="import" />
@@ -11364,7 +11364,7 @@
     </module_usages>
   </module>
   <module name="scipy._external.array_api_compat.dask.array._aliases" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/scipy/_external/array_api_compat/dask/array/_aliases.py" distribution="scipy">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="17" merged_total="760" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="18" merged_total="764" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="15" merged_total="149" />
     <code-generation-time time="volatile" />
     <distribution-usages>
@@ -11831,8 +11831,8 @@
     </module_usages>
   </module>
   <module name="scipy._external.cobyqa.main" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/scipy/_external/cobyqa/main.py" distribution="scipy">
-    <optimization-time pass="1" time="volatile" micro_passes="9" max_branch_merge="106" merged_total="3702" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="93" merged_total="412" />
+    <optimization-time pass="1" time="volatile" micro_passes="9" max_branch_merge="106" merged_total="3695" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="93" merged_total="411" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="numpy" />
@@ -12382,7 +12382,7 @@
     </module_usages>
   </module>
   <module name="scipy._lib._array_api" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/scipy/_lib/_array_api.py" distribution="scipy">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="23" merged_total="5212" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="23" merged_total="5216" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="18" merged_total="832" />
     <code-generation-time time="volatile" />
     <distribution-usages>
@@ -13320,7 +13320,7 @@
     </module_usages>
   </module>
   <module name="scipy.integrate._quad_vec" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/scipy/integrate/_quad_vec.py" distribution="scipy">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="65" merged_total="3768" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="65" merged_total="3766" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="53" merged_total="523" />
     <code-generation-time time="volatile" />
     <distribution-usages>
@@ -18910,7 +18910,7 @@
     </module_usages>
   </module>
   <module name="scipy.stats._distn_infrastructure" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/scipy/stats/_distn_infrastructure.py" distribution="scipy">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="51" merged_total="26649" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="51" merged_total="26634" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="49" merged_total="3280" />
     <code-generation-time time="volatile" />
     <distribution-usages>
@@ -22788,8 +22788,8 @@
     </module_usages>
   </module>
   <module name="sklearn.feature_extraction.text" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sklearn/feature_extraction/text.py" distribution="scikit-learn">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="25" merged_total="6186" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="22" merged_total="855" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="25" merged_total="6196" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="22" merged_total="857" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="numpy" />
@@ -23700,7 +23700,7 @@
     </module_usages>
   </module>
   <module name="sklearn.manifold._t_sne" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sklearn/manifold/_t_sne.py" distribution="scikit-learn">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="39" merged_total="2104" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="39" merged_total="2105" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="39" merged_total="348" />
     <code-generation-time time="volatile" />
     <distribution-usages>
@@ -24321,8 +24321,8 @@
     </module_usages>
   </module>
   <module name="sklearn.model_selection._search" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sklearn/model_selection/_search.py" distribution="scikit-learn">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="35" merged_total="6451" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="35" merged_total="897" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="35" merged_total="6452" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="35" merged_total="898" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="numpy" />
@@ -26102,7 +26102,7 @@
     </module_usages>
   </module>
   <module name="sklearn.utils.validation" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sklearn/utils/validation.py" distribution="scikit-learn">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="81" merged_total="7959" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="81" merged_total="7963" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="72" merged_total="1265" />
     <code-generation-time time="volatile" />
     <distribution-usages>
@@ -26294,7 +26294,7 @@
     </module_usages>
   </module>
   <module name="subprocess" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}/lib/python3.14/subprocess.py">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="54" merged_total="13654" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="54" merged_total="13658" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="builtins" finding="absolute" line="43" reason="import" />
@@ -26662,7 +26662,7 @@
     </module_usages>
   </module>
   <module name="typing" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/typing.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="31" merged_total="21822" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="31" merged_total="21827" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="abc" finding="absolute" line="21" reason="import" />
@@ -26813,7 +26813,7 @@
     </module_usages>
   </module>
   <module name="weakref" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}/lib/python3.14/weakref.py">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="30" merged_total="5614" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="30" merged_total="5625" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_weakref" finding="absolute" line="12" reason="import" />
@@ -26871,7 +26871,7 @@
     </module_usages>
   </module>
   <module name="xmlrpc.client" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}/lib/python3.14/xmlrpc/client.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="27" merged_total="6766" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="27" merged_total="6770" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="base64" finding="absolute" line="131" reason="import" />
