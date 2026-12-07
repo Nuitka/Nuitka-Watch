@@ -3697,7 +3697,7 @@
       <module_usage name="OpenGL.arrays.GLubyteArray" finding="not-found" line="171" reason="import fromlist" />
     </module_usages>
   </module>
-  <module name="PySide6" kind="CompiledPythonPackage" usage="import path parent" reason="Included to allow post load workaround code." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/__init__.py" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6" kind="CompiledPythonPackage" usage="import path parent" reason="Included to allow post load workaround code." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/__init__.py" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="10" merged_total="604" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="9" merged_total="108" />
     <code-generation-time time="volatile" />
@@ -3720,11 +3720,11 @@
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="11" merged_total="170" />
     <code-generation-time time="volatile" />
     <distribution-usages>
-      <distribution-usage name="PySide6" />
       <distribution-usage name="PySide6_Addons" />
       <distribution-usage name="PySide6_Essentials" />
       <distribution-usage name="PySide6_Pdf" />
       <distribution-usage name="PySide6_WebEngine" />
+      <distribution-usage name="PySide6" />
     </distribution-usages>
     <module_usages>
       <module_usage name="weakref" finding="absolute" line="1" reason="import" />
@@ -3751,20 +3751,24 @@
       <module_usage name="PySide6.support.deprecated" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
     </module_usages>
   </module>
-  <module name="PySide6.QtCore-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Setting Qt library path to distribution folder. We need to avoid loading target&#10;system Qt plugins, which may be from another Qt version." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/PySide6/QtCore-postLoad.py" internal="True" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.QtCore-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Setting Qt library path to distribution folder. We need to avoid loading target&#10;system Qt plugins, which may be from another Qt version." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/PySide6/QtCore-postLoad.py" internal="True" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="1" merged_total="1" />
     <optimization-time pass="2" time="volatile" micro_passes="1" />
     <code-generation-time time="volatile" />
+    <distribution-usages>
+      <distribution-usage name="PySide6" />
+    </distribution-usages>
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="1" reason="import" />
       <module_usage name="PySide6.QtCore" finding="absolute" line="3" reason="import" />
       <module_usage name="os" finding="absolute" line="4" reason="import" />
     </module_usages>
   </module>
-  <module name="PySide6.QtGui" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtGui.abi3.so" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.QtGui" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtGui.abi3.so" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" />
     <optimization-time pass="2" time="volatile" />
     <distribution-usages>
+      <distribution-usage name="PySide6" />
       <distribution-usage name="shiboken6" />
     </distribution-usages>
     <module_usages>
@@ -3775,10 +3779,11 @@
       <module_usage name="shiboken6.Shiboken" finding="absolute" reason="implicit import" />
     </module_usages>
   </module>
-  <module name="PySide6.QtOpenGL" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtOpenGL.abi3.so" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.QtOpenGL" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtOpenGL.abi3.so" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" />
     <optimization-time pass="2" time="volatile" />
     <distribution-usages>
+      <distribution-usage name="PySide6" />
       <distribution-usage name="shiboken6" />
     </distribution-usages>
     <module_usages>
@@ -3790,9 +3795,12 @@
       <module_usage name="PySide6.QtWidgets" finding="absolute" reason="implicit import" />
     </module_usages>
   </module>
-  <module name="PySide6.QtOpenGLWidgets" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtOpenGLWidgets.abi3.so" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.QtOpenGLWidgets" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtOpenGLWidgets.abi3.so" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" />
     <optimization-time pass="2" time="volatile" />
+    <distribution-usages>
+      <distribution-usage name="PySide6" />
+    </distribution-usages>
     <module_usages>
       <module_usage name="PySide6.QtCore" finding="absolute" reason="implicit import" />
       <module_usage name="PySide6.QtGui" finding="absolute" reason="implicit import" />
@@ -3800,10 +3808,11 @@
       <module_usage name="enum" finding="absolute" reason="implicit import" />
     </module_usages>
   </module>
-  <module name="PySide6.QtWidgets" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtWidgets.abi3.so" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.QtWidgets" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtWidgets.abi3.so" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" />
     <optimization-time pass="2" time="volatile" />
     <distribution-usages>
+      <distribution-usage name="PySide6" />
       <distribution-usage name="shiboken6" />
     </distribution-usages>
     <module_usages>
@@ -3815,7 +3824,7 @@
       <module_usage name="shiboken6.Shiboken" finding="absolute" reason="implicit import" />
     </module_usages>
   </module>
-  <module name="PySide6.support" kind="CompiledPythonPackage" usage="package" reason="Containing package of 'PySide6.support.deprecated'." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/support/__init__.py" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.support" kind="CompiledPythonPackage" usage="package" reason="Containing package of 'PySide6.support.deprecated'." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/support/__init__.py" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" micro_passes="2" />
     <optimization-time pass="2" time="volatile" micro_passes="1" />
     <code-generation-time time="volatile" />
@@ -3828,7 +3837,7 @@
       <module_usage name="shiboken6.Shiboken" finding="absolute" line="5" reason="import" />
     </module_usages>
   </module>
-  <module name="PySide6.support.deprecated" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/support/deprecated.py" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.support.deprecated" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/support/deprecated.py" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" micro_passes="2" />
     <optimization-time pass="2" time="volatile" micro_passes="1" />
     <code-generation-time time="volatile" />
@@ -3854,11 +3863,11 @@
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="30" merged_total="264" />
     <code-generation-time time="volatile" />
     <distribution-usages>
-      <distribution-usage name="PySide6" />
       <distribution-usage name="PySide6_Addons" />
       <distribution-usage name="PySide6_Essentials" />
       <distribution-usage name="PySide6_Pdf" />
       <distribution-usage name="PySide6_WebEngine" />
+      <distribution-usage name="PySide6" />
       <distribution-usage name="shiboken6" />
       <distribution-usage name="PyOpenGL" />
     </distribution-usages>
@@ -9345,6 +9354,7 @@
   <included_dll name="libQt6Core.so.6" dest_path="libQt6Core.so.6" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/lib/libQt6Core.so.6" package="PySide6" ignored="no" reason="Used by 'PySide6/qt-plugins/egldeviceintegrations/libqeglfs-emu-integration.so'" tags="copy" />
   <included_dll name="libQt6DBus.so.6" dest_path="libQt6DBus.so.6" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/lib/libQt6DBus.so.6" package="PySide6" ignored="no" reason="Used by 'PySide6/qt-plugins/egldeviceintegrations/libqeglfs-emu-integration.so'" tags="copy" />
   <included_dll name="libQt6EglFSDeviceIntegration.so.6" dest_path="libQt6EglFSDeviceIntegration.so.6" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/lib/libQt6EglFSDeviceIntegration.so.6" package="PySide6" ignored="no" reason="Used by 'PySide6/qt-plugins/egldeviceintegrations/libqeglfs-emu-integration.so'" tags="copy" />
+  <included_dll name="libQt6EglFsKmsGbmSupport.so.6" dest_path="libQt6EglFsKmsGbmSupport.so.6" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/lib/libQt6EglFsKmsGbmSupport.so.6" package="PySide6" ignored="no" reason="Used by 'PySide6/qt-plugins/egldeviceintegrations/libqeglfs-kms-integration.so'" tags="copy" />
   <included_dll name="libQt6EglFsKmsSupport.so.6" dest_path="libQt6EglFsKmsSupport.so.6" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/lib/libQt6EglFsKmsSupport.so.6" package="PySide6" ignored="no" reason="Used by 'PySide6/qt-plugins/egldeviceintegrations/libqeglfs-kms-egldevice-integration.so'" tags="copy" />
   <included_dll name="libQt6Gui.so.6" dest_path="libQt6Gui.so.6" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/lib/libQt6Gui.so.6" package="PySide6" ignored="no" reason="Used by 'PySide6/qt-plugins/egldeviceintegrations/libqeglfs-emu-integration.so'" tags="copy" />
   <included_dll name="libQt6Network.so.6" dest_path="libQt6Network.so.6" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/lib/libQt6Network.so.6" package="PySide6" ignored="no" reason="Used by 'PySide6/qt-plugins/imageformats/libqpdf.so'" tags="copy" />
@@ -12010,7 +12020,7 @@
     <option value="--update-check=never" />
     <option value="--report=compilation-report.xml" />
     <option value="--report-diffable" />
-    <option value="--report-user-provided=pipenv_hash=cb56a58df61a136967ff6877829acee1" />
+    <option value="--report-user-provided=pipenv_hash=7d742d5d1a52e5d5d312ccaec48b40ed" />
     <option value="--report-user-provided=case_hash=d90fe3d1ab0c74a3a609fed97b0e1aa2" />
     <option value="--report-user-provided=case_version=1" />
     <option value="--devel-no-bytecode-to-compiled-fallback" />
@@ -12041,12 +12051,12 @@
   </plugins>
   <distributions>
     <distribution name="PyOpenGL" version="3.1.10" installer="pip" />
-    <distribution name="PySide6" version="6.12.0" installer="pip" />
-    <distribution name="PySide6_Addons" version="6.12.0" installer="pip" />
-    <distribution name="PySide6_Essentials" version="6.12.0" installer="pip" />
-    <distribution name="PySide6_Pdf" version="6.12.0.140" installer="pip" />
-    <distribution name="PySide6_WebEngine" version="6.12.0.140" installer="pip" />
-    <distribution name="shiboken6" version="6.12.0" installer="pip" />
+    <distribution name="PySide6" version="6.12.1" installer="pip" />
+    <distribution name="PySide6_Addons" version="6.12.1" installer="pip" />
+    <distribution name="PySide6_Essentials" version="6.12.1" installer="pip" />
+    <distribution name="PySide6_Pdf" version="6.12.1.140" installer="pip" />
+    <distribution name="PySide6_WebEngine" version="6.12.1.140" installer="pip" />
+    <distribution name="shiboken6" version="6.12.1" installer="pip" />
   </distributions>
   <python python_exe="${sys.prefix}/bin/python" python_flavor="Unknown" python_version="3.15.1" os_name="Linux" os_release="Debian-12" arch_name="x86_64" filesystem_encoding="utf-8" gil="yes">
     <search_path>
@@ -12058,7 +12068,7 @@
     </search_path>
   </python>
   <user-data>
-    <pipenv_hash>cb56a58df61a136967ff6877829acee1</pipenv_hash>
+    <pipenv_hash>7d742d5d1a52e5d5d312ccaec48b40ed</pipenv_hash>
     <case_hash>d90fe3d1ab0c74a3a609fed97b0e1aa2</case_hash>
     <case_version>1</case_version>
   </user-data>

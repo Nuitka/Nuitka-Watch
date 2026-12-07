@@ -1632,17 +1632,17 @@
     <plugin-influence name="anti-bloat" influence="condition-used" condition="standalone and before_python312 and not monolithpy" tags_used="standalone,before_python312" result="false" />
     <plugin-influence name="anti-bloat" influence="condition-used" condition="standalone and python312_or_higher and not monolithpy" tags_used="standalone,python312_or_higher,monolithpy" result="true" />
     <plugin-influence name="anti-bloat" influence="condition-used" condition="standalone and not is_conda_package(&quot;cv2&quot;) and not version(get_dist_name(&quot;cv2&quot;)) &lt; (4,6)" tags_used="standalone,is_conda_package,version,get_dist_name" result="true" />
-    <plugin-influence name="anti-bloat" influence="variable-used" variable="cv2_extra_sub_modules" tags_used="repr,get_variable" value="('dnn', 'ocl', 'ipp', 'ogl', 'flann', 'mat_wrapper', 'barcode', 'samples', 'segmentation', 'ccm', 'instr', 'mcc', 'fisheye', 'parallel', 'videoio_registry', 'typing', 'data', 'aruco', 'Error', 'cuda', 'detail', 'utils', 'misc')" />
+    <plugin-influence name="anti-bloat" influence="variable-used" variable="cv2_extra_sub_modules" tags_used="repr,get_variable" value="('dnn', 'ocl', 'ipp', 'ogl', 'flann', 'mat_wrapper', 'barcode', 'samples', 'segmentation', 'ccm', 'viz3d', 'instr', 'mcc', 'fisheye', 'parallel', 'videoio_registry', 'typing', 'data', 'aruco', 'Error', 'cuda', 'detail', 'utils', 'misc', 'slam')" />
     <plugin-influence name="implicit-imports" influence="condition-used" condition="linux and standalone and not (use_pyqt5 or use_pyqt6 or use_pyside2 or use_pyside6)" tags_used="linux,standalone,use_pyqt5,use_pyqt6,use_pyside2,use_pyside6" result="true" />
     <plugin-influence name="options-nanny" influence="condition-used" condition="version(get_dist_name(&quot;cv2&quot;)) &lt; (4,6)" tags_used="version,get_dist_name" result="false" />
     <plugin-influence name="options-nanny" influence="condition-used" condition="get_dist_name(&quot;cv2&quot;) == &quot;opencv-python&quot; and (use_pyqt5 or use_pyqt6 or use_pyside2 or use_pyside6)" tags_used="get_dist_name" result="false" />
     <plugin-influence name="implicit-imports" influence="condition-used" condition="not is_conda_package(&quot;cv2&quot;) and not version(get_dist_name(&quot;cv2&quot;)) &lt; (4,6)" tags_used="is_conda_package,version,get_dist_name" result="true" />
-    <plugin-influence name="implicit-imports" influence="variable-used" variable="cv2_extra_sub_modules" tags_used="get_variable" value="('dnn', 'ocl', 'ipp', 'ogl', 'flann', 'mat_wrapper', 'barcode', 'samples', 'segmentation', 'ccm', 'instr', 'mcc', 'fisheye', 'parallel', 'videoio_registry', 'typing', 'data', 'aruco', 'Error', 'cuda', 'detail', 'utils', 'misc')" />
+    <plugin-influence name="implicit-imports" influence="variable-used" variable="cv2_extra_sub_modules" tags_used="get_variable" value="('dnn', 'ocl', 'ipp', 'ogl', 'flann', 'mat_wrapper', 'barcode', 'samples', 'segmentation', 'ccm', 'viz3d', 'instr', 'mcc', 'fisheye', 'parallel', 'videoio_registry', 'typing', 'data', 'aruco', 'Error', 'cuda', 'detail', 'utils', 'misc', 'slam')" />
     <plugin-influence name="data-files" influence="condition-used" condition="not (use_pyqt5 or use_pyqt6 or use_pyside2 or use_pyside6)" tags_used="use_pyqt5,use_pyqt6,use_pyside2,use_pyside6" result="true" />
     <plugin-influence name="dll-files" influence="condition-used" condition="linux and not (use_pyqt5 or use_pyqt6 or use_pyside2 or use_pyside6)" tags_used="linux,use_pyqt5,use_pyqt6,use_pyside2,use_pyside6" result="true" />
     <plugin-influence name="dll-files" influence="condition-used" condition="win32" tags_used="win32" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="51" merged_total="889" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="31" merged_total="133" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="51" merged_total="1017" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="31" merged_total="155" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="numpy" />
@@ -1654,17 +1654,17 @@
       <module_usage name="sys" finding="absolute" line="6" reason="import" />
       <module_usage name="numpy" finding="absolute" line="11" reason="import" />
       <module_usage name="numpy.core.multiarray" finding="absolute" line="12" reason="import" />
-      <module_usage name="sys" finding="absolute" line="69" reason="import" />
-      <module_usage name="copy" finding="absolute" line="71" reason="import" />
-      <module_usage name="platform" finding="absolute" line="83" reason="import" />
-      <module_usage name="posixpath" finding="absolute" line="86" reason="import" />
-      <module_usage name="cv2.load_config_py3" finding="relative" line="97" reason="import" />
-      <module_usage name="os" finding="absolute" line="111" reason="import" />
-      <module_usage name="cv2.version" finding="relative" line="123" reason="import" />
-      <module_usage name="posixpath" finding="absolute" line="154" reason="import" />
-      <module_usage name="importlib.machinery" finding="absolute" line="181" reason="import" />
-      <module_usage name="importlib.util" finding="absolute" line="181" reason="import" />
-      <module_usage name="importlib._bootstrap" finding="absolute" line="181" reason="import" />
+      <module_usage name="sys" finding="absolute" line="77" reason="import" />
+      <module_usage name="copy" finding="absolute" line="79" reason="import" />
+      <module_usage name="platform" finding="absolute" line="91" reason="import" />
+      <module_usage name="posixpath" finding="absolute" line="94" reason="import" />
+      <module_usage name="cv2.load_config_py3" finding="relative" line="105" reason="import" />
+      <module_usage name="os" finding="absolute" line="119" reason="import" />
+      <module_usage name="cv2.version" finding="relative" line="131" reason="import" />
+      <module_usage name="posixpath" finding="absolute" line="162" reason="import" />
+      <module_usage name="importlib.machinery" finding="absolute" line="189" reason="import" />
+      <module_usage name="importlib.util" finding="absolute" line="189" reason="import" />
+      <module_usage name="importlib._bootstrap" finding="absolute" line="189" reason="import" />
       <module_usage name="cv2.cv2" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
       <module_usage name="numpy" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
       <module_usage name="numpy.core" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
@@ -1678,6 +1678,7 @@
       <module_usage name="cv2.samples" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
       <module_usage name="cv2.segmentation" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
       <module_usage name="cv2.ccm" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
+      <module_usage name="cv2.viz3d" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
       <module_usage name="cv2.instr" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
       <module_usage name="cv2.mcc" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
       <module_usage name="cv2.fisheye" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
@@ -1691,6 +1692,7 @@
       <module_usage name="cv2.detail" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
       <module_usage name="cv2.utils" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
       <module_usage name="cv2.misc" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
+      <module_usage name="cv2.slam" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
     </module_usages>
   </module>
   <module name="cv2-preLoad" kind="CompiledPythonModule" usage="plugins" reason="According to Yaml 'pre-import-code' configuration." source_path="${sys.prefix}/lib/python3.15/site-packages/cv2/cv2-preLoad.py" internal="True">
@@ -1908,6 +1910,15 @@
       <module_usage name="os" finding="absolute" line="1" reason="import" />
     </module_usages>
   </module>
+  <module name="cv2.slam" kind="CompiledPythonNamespacePackage" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/cv2/slam" distribution="opencv-python-headless">
+    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="1" merged_total="2" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" />
+    <code-generation-time time="volatile" />
+    <module_usages>
+      <module_usage name="_frozen_importlib_external" finding="absolute" line="1" reason="import" />
+      <module_usage name="os" finding="absolute" line="1" reason="import" />
+    </module_usages>
+  </module>
   <module name="cv2.typing" kind="CompiledPythonPackage" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/cv2/typing/__init__.py" distribution="opencv-python-headless">
     <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="1" merged_total="4" />
     <optimization-time pass="2" time="volatile" micro_passes="1" />
@@ -1917,11 +1928,11 @@
     </distribution-usages>
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
-      <module_usage name="typing" finding="absolute" line="51" reason="import" />
-      <module_usage name="cv2.dnn" finding="absolute" line="52" reason="import" />
-      <module_usage name="numpy" finding="absolute" line="53" reason="import" />
-      <module_usage name="cv2" finding="absolute" line="54" reason="import" />
-      <module_usage name="cv2.mat_wrapper" finding="absolute" line="55" reason="import" />
+      <module_usage name="cv2.mat_wrapper" finding="absolute" line="51" reason="import" />
+      <module_usage name="cv2" finding="absolute" line="52" reason="import" />
+      <module_usage name="cv2.dnn" finding="absolute" line="53" reason="import" />
+      <module_usage name="numpy" finding="absolute" line="54" reason="import" />
+      <module_usage name="typing" finding="absolute" line="55" reason="import" />
     </module_usages>
   </module>
   <module name="cv2.utils" kind="CompiledPythonPackage" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/cv2/utils/__init__.py" distribution="opencv-python-headless">
@@ -1942,6 +1953,15 @@
     <module_usages />
   </module>
   <module name="cv2.videoio_registry" kind="CompiledPythonNamespacePackage" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/cv2/videoio_registry" distribution="opencv-python-headless">
+    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="1" merged_total="2" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" />
+    <code-generation-time time="volatile" />
+    <module_usages>
+      <module_usage name="_frozen_importlib_external" finding="absolute" line="1" reason="import" />
+      <module_usage name="os" finding="absolute" line="1" reason="import" />
+    </module_usages>
+  </module>
+  <module name="cv2.viz3d" kind="CompiledPythonNamespacePackage" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/cv2/viz3d" distribution="opencv-python-headless">
     <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="1" merged_total="2" />
     <optimization-time pass="2" time="volatile" micro_passes="1" />
     <code-generation-time time="volatile" />
@@ -8218,26 +8238,24 @@
   <included_extension name="cv2.so" dest_path="cv2/cv2.so" source_path="${sys.prefix}/lib/python3.15/site-packages/cv2/cv2.abi3.so" package="cv2" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="fcntl.so" dest_path="fcntl.so" source_path="${sys.real_prefix}/lib/python3.15/lib-dynload/fcntl.cpython-315-x86_64-linux-gnu.so" package="" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="grp.so" dest_path="grp.so" source_path="${sys.real_prefix}/lib/python3.15/lib-dynload/grp.cpython-315-x86_64-linux-gnu.so" package="" ignored="no" reason="used extension module" tags="copy" />
-  <included_dll name="libaom-a0d22147.so.3.14.1" dest_path="libaom-a0d22147.so.3.14.1" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libaom-a0d22147.so.3.14.1" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
-  <included_dll name="libavcodec-c4204469.so.62.28.101" dest_path="libavcodec-c4204469.so.62.28.101" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libavcodec-c4204469.so.62.28.101" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
-  <included_dll name="libavformat-4762a711.so.62.12.101" dest_path="libavformat-4762a711.so.62.12.101" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libavformat-4762a711.so.62.12.101" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
-  <included_dll name="libavif-43e630fc.so.16.4.2" dest_path="libavif-43e630fc.so.16.4.2" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libavif-43e630fc.so.16.4.2" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
-  <included_dll name="libavutil-befbbc48.so.60.26.101" dest_path="libavutil-befbbc48.so.60.26.101" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libavutil-befbbc48.so.60.26.101" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
+  <included_dll name="libaom-1d585c11.so.3.15.3" dest_path="libaom-1d585c11.so.3.15.3" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libaom-1d585c11.so.3.15.3" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
+  <included_dll name="libavcodec-e863e0e1.so.63.1.102" dest_path="libavcodec-e863e0e1.so.63.1.102" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libavcodec-e863e0e1.so.63.1.102" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
+  <included_dll name="libavformat-8812387e.so.63.1.102" dest_path="libavformat-8812387e.so.63.1.102" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libavformat-8812387e.so.63.1.102" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
+  <included_dll name="libavif-24bb8032.so.16.4.2" dest_path="libavif-24bb8032.so.16.4.2" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libavif-24bb8032.so.16.4.2" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
+  <included_dll name="libavutil-9a3cc128.so.61.1.102" dest_path="libavutil-9a3cc128.so.61.1.102" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libavutil-9a3cc128.so.61.1.102" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
   <included_dll name="libbz2.so.1.0" dest_path="libbz2.so.1.0" source_path="/lib/x86_64-linux-gnu/libbz2.so.1.0" package="" ignored="no" reason="Used by '_bz2.so'" tags="copy" />
-  <included_dll name="libcrypto-5409cd36.so.1.1.1k" dest_path="libcrypto-5409cd36.so.1.1.1k" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libcrypto-5409cd36.so.1.1.1k" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
   <included_dll name="libcrypto.so.3" dest_path="libcrypto.so.3" source_path="/lib/x86_64-linux-gnu/libcrypto.so.3" package="" ignored="no" reason="Used by '_hashlib.so'" tags="copy" />
-  <included_dll name="libdrm-b0291a67.so.2.4.0" dest_path="libdrm-b0291a67.so.2.4.0" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libdrm-b0291a67.so.2.4.0" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
+  <included_dll name="libdav1d-38d127d7.so.7.0.0" dest_path="libdav1d-38d127d7.so.7.0.0" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libdav1d-38d127d7.so.7.0.0" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
   <included_dll name="libffi.so.8" dest_path="libffi.so.8" source_path="/lib/x86_64-linux-gnu/libffi.so.8" package="" ignored="no" reason="Used by '_ctypes.so'" tags="copy" />
-  <included_dll name="libgfortran-83c28eba.so.5.0.0" dest_path="libgfortran-83c28eba.so.5.0.0" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libgfortran-83c28eba.so.5.0.0" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
+  <included_dll name="libgfortran-c796d592.so.5.0.0" dest_path="libgfortran-c796d592.so.5.0.0" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libgfortran-c796d592.so.5.0.0" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
   <included_dll name="liblzma.so.5" dest_path="liblzma.so.5" source_path="/lib/x86_64-linux-gnu/liblzma.so.5" package="" ignored="no" reason="Used by '_lzma.so'" tags="copy" />
   <included_dll name="libopenblasp-r0-59ffcd50.3.15.so" dest_path="libopenblasp-r0-59ffcd50.3.15.so" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libopenblasp-r0-59ffcd50.3.15.so" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
-  <included_dll name="libpng16-529cb57a.so.16.58.0" dest_path="libpng16-529cb57a.so.16.58.0" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libpng16-529cb57a.so.16.58.0" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
-  <included_dll name="libquadmath-2284e583.so.0.0.0" dest_path="libquadmath-2284e583.so.0.0.0" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libquadmath-2284e583.so.0.0.0" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
+  <included_dll name="libpng16-802956e1.so.16.59.0" dest_path="libpng16-802956e1.so.16.59.0" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libpng16-802956e1.so.16.59.0" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
+  <included_dll name="libquadmath-e4014734.so.0.0.0" dest_path="libquadmath-e4014734.so.0.0.0" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libquadmath-e4014734.so.0.0.0" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
   <included_dll name="libscipy_openblas64_-4b78795a.so" dest_path="libscipy_openblas64_-4b78795a.so" source_path="${sys.prefix}/lib/python3.15/site-packages/numpy.libs/libscipy_openblas64_-4b78795a.so" package="numpy._core" ignored="no" reason="Used by 'numpy/_core/_multiarray_umath.so'" tags="copy" />
-  <included_dll name="libssl-81259c47.so.1.1.1k" dest_path="libssl-81259c47.so.1.1.1k" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libssl-81259c47.so.1.1.1k" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
   <included_dll name="libssl.so.3" dest_path="libssl.so.3" source_path="/lib/x86_64-linux-gnu/libssl.so.3" package="" ignored="no" reason="Used by '_ssl.so'" tags="copy" />
-  <included_dll name="libswresample-2dfded3b.so.6.3.101" dest_path="libswresample-2dfded3b.so.6.3.101" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libswresample-2dfded3b.so.6.3.101" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
-  <included_dll name="libswscale-fe215b0b.so.9.5.101" dest_path="libswscale-fe215b0b.so.9.5.101" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libswscale-fe215b0b.so.9.5.101" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
+  <included_dll name="libswresample-6cca5b1f.so.7.1.102" dest_path="libswresample-6cca5b1f.so.7.1.102" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libswresample-6cca5b1f.so.7.1.102" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
+  <included_dll name="libswscale-e2f2e790.so.10.1.102" dest_path="libswscale-e2f2e790.so.10.1.102" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libswscale-e2f2e790.so.10.1.102" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
   <included_dll name="libvpx-4fb239ff.so.11.0.1" dest_path="libvpx-4fb239ff.so.11.0.1" source_path="${sys.prefix}/lib/python3.15/site-packages/opencv_python_headless.libs/libvpx-4fb239ff.so.11.0.1" package="cv2" ignored="no" reason="Used by 'cv2/cv2.so'" tags="copy" />
   <included_dll name="libzstd.so.1" dest_path="libzstd.so.1" source_path="/lib/x86_64-linux-gnu/libzstd.so.1" package="" ignored="no" reason="Used by '_remote_debugging.so'" tags="copy" />
   <included_extension name="math.so" dest_path="math.so" source_path="${sys.real_prefix}/lib/python3.15/lib-dynload/math.cpython-315-x86_64-linux-gnu.so" package="" ignored="no" reason="used extension module" tags="copy" />
@@ -8262,10 +8280,10 @@
   <excluded_dll name="/lib/x86_64-linux-gnu/libgcc_s.so.1" used_by="numpy/_core/_multiarray_umath.so" reason="no outside dependencies allowed for 'numpy._core._multiarray_umath'" />
   <excluded_dll name="/lib/x86_64-linux-gnu/libgcc_s.so.1" used_by="numpy/fft/_pocketfft_umath.so" reason="no outside dependencies allowed for 'numpy.fft._pocketfft_umath'" />
   <performance-totals>
-    <optimization-time pass="1" time="volatile" module_count="618" />
-    <optimization-time pass="2" time="volatile" module_count="618" />
-    <optimization-time pass="all" time="volatile" module_count="618" />
-    <code-generation-time time="volatile" module_count="142" />
+    <optimization-time pass="1" time="volatile" module_count="620" />
+    <optimization-time pass="2" time="volatile" module_count="620" />
+    <optimization-time pass="all" time="volatile" module_count="620" />
+    <code-generation-time time="volatile" module_count="144" />
   </performance-totals>
   <python_binary filename="OpenCVUsing.bin" backend_resource_mode="incbin" reproducible="yes" size="volatile" />
   <command_line>
@@ -8277,7 +8295,7 @@
     <option value="--update-check=never" />
     <option value="--report=compilation-report.xml" />
     <option value="--report-diffable" />
-    <option value="--report-user-provided=pipenv_hash=60e006d67474672bb78abfbe8e45c063" />
+    <option value="--report-user-provided=pipenv_hash=acfdcc6013a4b10173a3e1e312f5bde9" />
     <option value="--report-user-provided=case_hash=8532c8440f8d9477a1b9062794c12717" />
     <option value="--report-user-provided=case_version=1" />
     <option value="--devel-no-bytecode-to-compiled-fallback" />
@@ -8307,7 +8325,7 @@
   </plugins>
   <distributions>
     <distribution name="numpy" version="2.5.5" installer="pip" />
-    <distribution name="opencv-python-headless" version="5.0.0.93" installer="pip" />
+    <distribution name="opencv-python-headless" version="5.1.0.95" installer="pip" />
   </distributions>
   <python python_exe="${sys.prefix}/bin/python" python_flavor="Unknown" python_version="3.15.1" os_name="Linux" os_release="Debian-12" arch_name="x86_64" filesystem_encoding="utf-8" gil="yes">
     <search_path>
@@ -8319,7 +8337,7 @@
     </search_path>
   </python>
   <user-data>
-    <pipenv_hash>60e006d67474672bb78abfbe8e45c063</pipenv_hash>
+    <pipenv_hash>acfdcc6013a4b10173a3e1e312f5bde9</pipenv_hash>
     <case_hash>8532c8440f8d9477a1b9062794c12717</case_hash>
     <case_version>1</case_version>
   </user-data>
