@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.4rc14" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.4.1" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
   <scons_environment c_compiler="Clang" the_cc_name="clang" the_compiler="clang" />
   <module name="__future__" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/__future__.py">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="8" merged_total="81" />
@@ -913,7 +913,7 @@
     </module_usages>
   </module>
   <module name="_pyrepl.readline" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/_pyrepl/readline.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="39" merged_total="3892" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="39" merged_total="3896" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="29" reason="import" />
@@ -1215,7 +1215,7 @@
     </module_usages>
   </module>
   <module name="annotationlib" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}/lib/python3.14/annotationlib.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="58" merged_total="6169" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="58" merged_total="6193" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="ast" finding="absolute" line="3" reason="import" />
@@ -1864,7 +1864,7 @@
     </module_usages>
   </module>
   <module name="collections" kind="UncompiledPythonPackage" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}/lib/python3.14/collections/__init__.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="75" merged_total="9123" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="75" merged_total="9127" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
@@ -2150,6 +2150,7 @@
     </module_usages>
   </module>
   <module name="ctypes" kind="UncompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}/lib/python3.14/ctypes/__init__.py">
+    <plugin-influence name="anti-bloat" influence="condition-used" condition="python313_or_higher and before_python315 and not android and not posix_windows" tags_used="python313_or_higher,before_python315,android,posix_windows" result="true" />
     <plugin-influence name="implicit-imports" influence="condition-used" condition="has_builtin_module(&quot;_ctypes&quot;)" tags_used="has_builtin_module" result="false" />
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="18" merged_total="7566" />
     <optimization-time pass="2" time="volatile" />
@@ -2157,7 +2158,6 @@
       <module_usage name="os" finding="absolute" line="1" reason="import" />
       <module_usage name="os" finding="absolute" line="3" reason="import" />
       <module_usage name="sys" finding="absolute" line="4" reason="import" />
-      <module_usage name="sysconfig" finding="absolute" line="5" reason="import" />
       <module_usage name="types" finding="absolute" line="6" reason="import" />
       <module_usage name="_ctypes" finding="absolute" line="10" reason="import" />
       <module_usage name="_ctypes" finding="absolute" line="11" reason="import" />
@@ -2245,7 +2245,7 @@
     </module_usages>
   </module>
   <module name="difflib" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/difflib.py">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="40" merged_total="11802" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="40" merged_total="11803" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="heapq" finding="absolute" line="33" reason="import" />
@@ -4539,7 +4539,7 @@
     </module_usages>
   </module>
   <module name="multiprocessing.process" kind="UncompiledPythonModule" usage="import fromlist" reason="Multiprocessing plugin needs this to monkey patch it." source_path="${sys.real_prefix}/lib/python3.14/multiprocessing/process.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="30" merged_total="1489" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="30" merged_total="1498" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="17" reason="import" />
@@ -5055,7 +5055,7 @@
     </module_usages>
   </module>
   <module name="pprint" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/pprint.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="35" merged_total="4471" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="35" merged_total="4475" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="collections" finding="absolute" line="37" reason="import" />
@@ -5918,8 +5918,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.dialects.mssql.base" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/dialects/mssql/base.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="102" merged_total="19467" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="102" merged_total="2719" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="102" merged_total="19462" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="102" merged_total="2718" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="960" reason="import" />
@@ -6266,8 +6266,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.dialects.mysql.base" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/dialects/mysql/base.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="103" merged_total="11604" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="103" merged_total="1749" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="103" merged_total="11596" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="103" merged_total="1747" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="1071" reason="import" />
@@ -6392,8 +6392,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.dialects.mysql.dml" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/dialects/mysql/dml.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="14" merged_total="734" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="161" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="14" merged_total="738" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="163" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="7" reason="import" />
@@ -7155,8 +7155,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.dialects.postgresql.base" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/dialects/postgresql/base.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="129" merged_total="19197" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="129" merged_total="2680" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="129" merged_total="19202" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="129" merged_total="2681" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="1909" reason="import" />
@@ -7290,8 +7290,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.dialects.postgresql.dml" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/dialects/postgresql/dml.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="17" merged_total="880" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="17" merged_total="204" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="17" merged_total="884" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="17" merged_total="206" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="7" reason="import" />
@@ -7752,8 +7752,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.dialects.sqlite.base" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/dialects/sqlite/base.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="65" merged_total="8052" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="65" merged_total="1301" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="65" merged_total="8056" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="65" merged_total="1302" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="1041" reason="import" />
@@ -7813,8 +7813,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.dialects.sqlite.dml" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/dialects/sqlite/dml.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="13" merged_total="804" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="13" merged_total="183" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="13" merged_total="808" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="13" merged_total="185" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="7" reason="import" />
@@ -7883,8 +7883,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.dialects.sqlite.pysqlite" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/dialects/sqlite/pysqlite.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="25" merged_total="2461" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="25" merged_total="437" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="25" merged_total="2464" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="25" merged_total="438" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="541" reason="import" />
@@ -8176,8 +8176,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.engine.default" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/engine/default.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="154" merged_total="10649" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="154" merged_total="1695" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="154" merged_total="10653" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="154" merged_total="1696" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="17" reason="import" />
@@ -9026,8 +9026,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.ext.asyncio.session" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/ext/asyncio/session.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="95" merged_total="4038" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="95" merged_total="454" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="95" merged_total="4053" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="95" merged_total="457" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="7" reason="import" />
@@ -9212,8 +9212,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.ext.horizontal_shard" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/ext/horizontal_shard.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="18" merged_total="1591" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="18" merged_total="297" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="18" merged_total="1597" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="18" merged_total="299" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="27" reason="import" />
@@ -10265,8 +10265,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.orm.decl_base" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/orm/decl_base.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="60" merged_total="10996" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="57" merged_total="1762" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="60" merged_total="11000" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="57" merged_total="1763" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="10" reason="import" />
@@ -10799,8 +10799,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.orm.mapper" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/orm/mapper.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="143" merged_total="15709" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="143" merged_total="2504" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="143" merged_total="15713" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="143" merged_total="2505" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="19" reason="import" />
@@ -11285,8 +11285,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.orm.session" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/orm/session.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="112" merged_total="13768" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="112" merged_total="2105" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="112" merged_total="13776" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="112" merged_total="2107" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="10" reason="import" />
@@ -12526,8 +12526,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.sql.compiler" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/sql/compiler.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="235" merged_total="37555" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="235" merged_total="5992" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="235" merged_total="37547" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="235" merged_total="5990" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="27" reason="import" />
@@ -12657,7 +12657,7 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.sql.ddl" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/sql/ddl.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="18" merged_total="12170" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="18" merged_total="12174" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="18" merged_total="1929" />
     <code-generation-time time="volatile" />
     <module_usages>
@@ -12745,8 +12745,8 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.sql.dml" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/sql/dml.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="32" merged_total="6305" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="32" merged_total="948" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="32" merged_total="6317" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="32" merged_total="951" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="13" reason="import" />
@@ -13147,7 +13147,7 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.sql.lambdas" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/sql/lambdas.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="33" merged_total="6669" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="33" merged_total="6670" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="29" merged_total="1061" />
     <code-generation-time time="volatile" />
     <module_usages>
@@ -13291,7 +13291,7 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.sql.schema" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/sql/schema.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="50" merged_total="24483" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="50" merged_total="24491" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="45" merged_total="3186" />
     <code-generation-time time="volatile" />
     <module_usages>
@@ -13377,7 +13377,7 @@
     </module_usages>
   </module>
   <module name="sqlalchemy.sql.selectable" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/sqlalchemy/sql/selectable.py" distribution="SQLAlchemy">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="86" merged_total="28070" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="86" merged_total="28074" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="86" merged_total="3572" />
     <code-generation-time time="volatile" />
     <module_usages>
@@ -14479,7 +14479,7 @@
     </module_usages>
   </module>
   <module name="subprocess" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}/lib/python3.14/subprocess.py">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="54" merged_total="13581" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="54" merged_total="13585" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="builtins" finding="absolute" line="43" reason="import" />
@@ -14799,7 +14799,7 @@
     </module_usages>
   </module>
   <module name="typing" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/typing.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="29" merged_total="21813" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="29" merged_total="21818" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="abc" finding="absolute" line="21" reason="import" />
@@ -14832,8 +14832,8 @@
     </module_usages>
   </module>
   <module name="typing_extensions" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/typing_extensions.py" distribution="typing_extensions">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="39" merged_total="14512" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="29" merged_total="1955" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="39" merged_total="14517" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="29" merged_total="1956" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="abc" finding="absolute" line="1" reason="import" />
@@ -14991,7 +14991,7 @@
     </module_usages>
   </module>
   <module name="weakref" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}/lib/python3.14/weakref.py">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="30" merged_total="5614" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="30" merged_total="5625" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_weakref" finding="absolute" line="12" reason="import" />
@@ -15049,7 +15049,7 @@
     </module_usages>
   </module>
   <module name="xmlrpc.client" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}/lib/python3.14/xmlrpc/client.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="27" merged_total="6752" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="27" merged_total="6756" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="base64" finding="absolute" line="131" reason="import" />

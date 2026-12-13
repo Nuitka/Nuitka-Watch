@@ -9,10 +9,17 @@ Nuitka source lives in sibling repositories, not inside this repo:
 
 - `../Nuitka-develop` -- the public `develop` branch; the binary the watch cases are compiled
   **with** (`--nuitka-binary`).
+- `../Nuitka-commercial` -- the commercial Nuitka checkout; used alongside `../Nuitka-develop` to
+  produce `result/commercial/` outputs when present.
 - `../Py2C` -- Kay Hayen's private fork; used as the `nuitka-watch` driver and as a scratch checkout
   for reproducing/fixing issues. The watch tool itself runs from here (`../Py2C/bin/nuitka-watch`).
 - `../Nuitka-factory` -- the factory branch; used by CI as the watch driver when Py2C is not
   present.
+
+Agents are allowed — and expected during release/hotfix reviews — to request read access to
+`../Nuitka-develop` and `../Nuitka-commercial` (including requesting sandbox bypass / elevated
+permission when those sibling folders sit outside the workspace sandbox) and use their git history,
+diffs, and package configuration changes directly.
 
 Treat `../Py2C` and `../Nuitka-develop` as **editable worktrees for fixing Nuitka bugs** found via
 the watch cases. Fixes discovered while reproducing a case must be applied there and validated
@@ -48,7 +55,9 @@ Staged result changes are mostly what `auto-stage.sh` identified and the user ac
 generally more informative but expected to be harmless for review; unstaged and untracked changes
 are the primary review target. Always establish run provenance from the report
 `<command_line>`/`<user-data>` (binaries and versions, `NUITKA_EXTRA_OPTIONS`, update mode, X display,
-partial or resumed run); the `nuitka_version` string alone does not identify the build.
+partial or resumed run); the `nuitka_version` string alone does not identify the build. Always ground
+review findings in the actual commits and diffs in `../Nuitka-develop` and `../Nuitka-commercial`
+(requesting access if sandboxed) rather than guessing from XML reports alone.
 
 Do not commit. The user stages results themselves (see `auto-stage.sh`).
 

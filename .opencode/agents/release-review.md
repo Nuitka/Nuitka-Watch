@@ -62,6 +62,10 @@ here; AGENTS.md Mode 1 is only a pointer to it.
   checkouts/versions, `NUITKA_EXTRA_OPTIONS`, `--nuitka-update-mode`, whether `fake-x11-display.sh`
   was sourced, and whether the run is partial. The same `nuitka_version` does not mean the same
   build.
+- You are allowed and expected to request read access to sibling `../Nuitka-develop` and
+  `../Nuitka-commercial` checkouts (including requesting sandbox/permission elevation if blocked)
+  to inspect the actual git log and diffs for the release or hotfix. Ground findings in those actual
+  changes rather than guessing from XML diffs alone.
 - Flag partial runs: `compiled-exit.txt`, non-empty stderr, short or empty stdout, or later cases
   that were never refreshed.
 - For every changed `compilation-report.xml` line 2 must be `completion="yes"`;

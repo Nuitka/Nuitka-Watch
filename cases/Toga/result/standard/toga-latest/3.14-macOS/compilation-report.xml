@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.4rc14" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.4.1" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
   <scons_environment c_compiler="Clang" the_cc_name="clang" the_compiler="clang" />
   <module name="__future__" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/__future__.py">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="8" merged_total="81" />
@@ -913,7 +913,7 @@
     </module_usages>
   </module>
   <module name="_pyrepl.readline" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/_pyrepl/readline.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="39" merged_total="3892" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="39" merged_total="3896" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="29" reason="import" />
@@ -1205,7 +1205,7 @@
     </module_usages>
   </module>
   <module name="annotationlib" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}/lib/python3.14/annotationlib.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="58" merged_total="6169" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="58" merged_total="6193" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="ast" finding="absolute" line="3" reason="import" />
@@ -1854,7 +1854,7 @@
     </module_usages>
   </module>
   <module name="collections" kind="UncompiledPythonPackage" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}/lib/python3.14/collections/__init__.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="75" merged_total="9123" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="75" merged_total="9127" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
@@ -2140,6 +2140,7 @@
     </module_usages>
   </module>
   <module name="ctypes" kind="UncompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}/lib/python3.14/ctypes/__init__.py">
+    <plugin-influence name="anti-bloat" influence="condition-used" condition="python313_or_higher and before_python315 and not android and not posix_windows" tags_used="python313_or_higher,before_python315,android,posix_windows" result="true" />
     <plugin-influence name="implicit-imports" influence="condition-used" condition="has_builtin_module(&quot;_ctypes&quot;)" tags_used="has_builtin_module" result="false" />
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="18" merged_total="7566" />
     <optimization-time pass="2" time="volatile" />
@@ -2147,7 +2148,6 @@
       <module_usage name="os" finding="absolute" line="1" reason="import" />
       <module_usage name="os" finding="absolute" line="3" reason="import" />
       <module_usage name="sys" finding="absolute" line="4" reason="import" />
-      <module_usage name="sysconfig" finding="absolute" line="5" reason="import" />
       <module_usage name="types" finding="absolute" line="6" reason="import" />
       <module_usage name="_ctypes" finding="absolute" line="10" reason="import" />
       <module_usage name="_ctypes" finding="absolute" line="11" reason="import" />
@@ -2281,7 +2281,7 @@
     </module_usages>
   </module>
   <module name="difflib" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/difflib.py">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="40" merged_total="11802" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="40" merged_total="11803" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="heapq" finding="absolute" line="33" reason="import" />
@@ -3755,8 +3755,8 @@
     </module_usages>
   </module>
   <module name="fontTools.designspaceLib" kind="CompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/fontTools/designspaceLib/__init__.py" distribution="fonttools">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="48" merged_total="19162" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="48" merged_total="3111" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="48" merged_total="19166" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="48" merged_total="3112" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
@@ -4066,8 +4066,8 @@
     </module_usages>
   </module>
   <module name="fontTools.misc.loggingTools" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/fontTools/misc/loggingTools.py" distribution="fonttools">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="26" merged_total="2195" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="25" merged_total="418" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="26" merged_total="2201" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="25" merged_total="420" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="1" reason="import" />
@@ -4373,8 +4373,8 @@
     </module_usages>
   </module>
   <module name="fontTools.pens.filterPen" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/fontTools/pens/filterPen.py" distribution="fonttools">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="17" merged_total="3001" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="397" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="18" merged_total="3015" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="399" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="1" reason="import" />
@@ -6501,7 +6501,7 @@
     <module_usages />
   </module>
   <module name="fontTools.varLib.stat" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/fontTools/varLib/stat.py" distribution="fonttools">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="12" merged_total="815" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="12" merged_total="819" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="11" merged_total="157" />
     <code-generation-time time="volatile" />
     <module_usages>
@@ -7587,7 +7587,7 @@
     </module_usages>
   </module>
   <module name="multiprocessing.process" kind="UncompiledPythonModule" usage="import fromlist" reason="Multiprocessing plugin needs this to monkey patch it." source_path="${sys.real_prefix}/lib/python3.14/multiprocessing/process.py">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="30" merged_total="1489" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="30" merged_total="1498" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="17" reason="import" />
@@ -8211,7 +8211,7 @@
     </module_usages>
   </module>
   <module name="pprint" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/pprint.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="35" merged_total="4471" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="35" merged_total="4475" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="collections" finding="absolute" line="37" reason="import" />
@@ -8861,7 +8861,7 @@
     </module_usages>
   </module>
   <module name="subprocess" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}/lib/python3.14/subprocess.py">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="54" merged_total="13581" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="54" merged_total="13585" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="builtins" finding="absolute" line="43" reason="import" />
@@ -9062,7 +9062,7 @@
     </module_usages>
   </module>
   <module name="toga.app" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/toga/app.py" distribution="toga,toga-core">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="61" merged_total="4625" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="61" merged_total="4629" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="33" merged_total="539" />
     <code-generation-time time="volatile" />
     <module_usages>
@@ -9552,7 +9552,7 @@
     </module_usages>
   </module>
   <module name="toga.widgets.box" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/toga/widgets/box.py" distribution="toga,toga-core">
-    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="17" merged_total="281" />
+    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="18" merged_total="285" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="40" />
     <code-generation-time time="volatile" />
     <module_usages>
@@ -11511,7 +11511,7 @@
     </module_usages>
   </module>
   <module name="typing" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/typing.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="29" merged_total="21813" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="29" merged_total="21818" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="abc" finding="absolute" line="21" reason="import" />
@@ -11646,7 +11646,7 @@
     </module_usages>
   </module>
   <module name="weakref" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}/lib/python3.14/weakref.py">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="30" merged_total="5614" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="30" merged_total="5625" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="_weakref" finding="absolute" line="12" reason="import" />
@@ -11750,7 +11750,7 @@
     </module_usages>
   </module>
   <module name="xmlrpc.client" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}/lib/python3.14/xmlrpc/client.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="27" merged_total="6752" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="27" merged_total="6756" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="base64" finding="absolute" line="131" reason="import" />

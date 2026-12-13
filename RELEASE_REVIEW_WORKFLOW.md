@@ -15,7 +15,13 @@ just the final DLLs.
 
 - Local git worktree changes in this repository
 - The Nuitka release version under review, e.g. `4.1rc11`
-- The relevant upstream changelog excerpt or release notes
+- The relevant upstream changelog excerpt, release notes, and the actual
+  commits/diffs from the sibling `../Nuitka-develop` and `../Nuitka-commercial`
+  checkouts. Reviewers are explicitly allowed to request read access to
+  `../Nuitka-develop` and `../Nuitka-commercial` (e.g. requesting sandbox bypass
+  when those sibling folders are outside the workspace) so findings are based on
+  the actual changes in the release or hotfix rather than inferred from report
+  XMLs alone.
 - Run provenance:
   - standard and commercial binary checkouts and their reported versions
   - `NUITKA_EXTRA_OPTIONS` and `--nuitka-update-mode`
@@ -182,7 +188,22 @@ just the final DLLs.
    - restore the preserved result afterward unless the refreshed result
      is intentionally meant to stay in the checkout
 
-7. Match observed changes to the Nuitka changelog.
+7. Match observed changes to the actual Nuitka release/hotfix changes and changelog.
+
+   Inspect the real commit range and diffs in `../Nuitka-develop` (and
+   `../Nuitka-commercial` when commercial results changed), requesting access to
+   those sibling checkouts if blocked by the sandbox:
+
+   ```bash
+   git -C ../Nuitka-develop log --oneline <old-rev>..HEAD
+   git -C ../Nuitka-develop show --stat <old-rev>..HEAD
+   git -C ../Nuitka-commercial log -n 10 --oneline
+   git -C ../Nuitka-commercial show --stat <old-rev>..HEAD
+   ```
+
+   Map observed report diffs (optimization-time deltas, anti-bloat rules,
+   implicit imports, DLL/data changes, runtime fixes) back to specific commits
+   and confirm whether any expected commit effect is missing or unexpected.
 
    Useful categories:
 
