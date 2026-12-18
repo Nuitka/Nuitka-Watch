@@ -75,9 +75,10 @@ here; AGENTS.md Mode 1 is only a pointer to it.
 - `compiled-stdout.txt` that loses data or goes empty is a runtime regression even if `OK` is
   printed (e.g. `Pydantic model ` vs `Pydantic model title='...' value=0`).
 - `compiled-stderr.txt` must be empty unless the case expects a failure -- flag non-empty stderr.
-- Flag but do not fix: nested `result/result/` trees, `.build/`/`.dist/` under `result/`, new
-  `<py>-<OS>` dirs containing only `Pipfile` (aborted run). Provide the exact `git rm -r` / `rm -rf`
-  command for the user to run.
+- Ignored build outputs left under result directories (`*.dist/`, `*.app/`, `*.build/`) are expected
+  and must not be reported as findings.
+- Flag but do not fix: nested `result/result/` trees, new `<py>-<OS>` dirs containing only `Pipfile`
+  (aborted run). Provide the exact `git rm -r` / `rm -rf` command for the user to run.
 
 ## Output
 

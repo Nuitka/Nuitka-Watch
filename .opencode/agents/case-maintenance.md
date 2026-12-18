@@ -71,9 +71,9 @@ compilation outputs except to remove stale result dirs.
    - Check all OSes -- Linux/macOS `3.14` dirs may be pulled in later by the user; remove them all
      if present. Use `git ls-files cases/<Case>/result` to find them.
 
-5. **Never commit build artifacts** (`.build/`, `.dist/`) into `result/`. If a compile ran from the
-   wrong cwd and left `result/result/` or `*.build/` trees, delete them (`rm -rf`) and report the
-   exact path with file:line.
+5. **Never commit build artifacts** (`.build/`, `.dist/`, `.app/`) into `result/`. If a compile ran
+   from the wrong cwd and left `result/result/` or `*.build/` trees, delete them (`rm -rf`) and
+   report the exact path with file:line.
 
 6. **Validate** with `git status --short`, `git diff --stat` and confirm `case.yml` parses as YAML.
 

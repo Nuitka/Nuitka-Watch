@@ -41,6 +41,10 @@ just the final DLLs.
   hand-curated case changes
 - Do not review report schema compatibility itself; schema shape may
   change freely between releases
+- Ignored build outputs left under result directories (`*.dist/`, `*.app/`,
+  `*.build/`) are expected from watch runs and must not be reported as
+  findings. Only nested `result/result/` trees or result directories
+  containing only a `Pipfile` indicate a run mistake worth flagging.
 
 ## Workflow
 

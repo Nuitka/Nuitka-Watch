@@ -48,8 +48,9 @@ Follow `RELEASE_REVIEW_WORKFLOW.md` as the single source of truth. The `release-
 
 Key invariants the primary agent must still enforce when handling Mode 1 directly: every changed
 `compilation-report.xml` must have `completion="yes"` (line 2); `nuitka_version` must be uniform;
-`compiled-stdout.txt` loss is a regression even if `OK` is printed; build junk (`result/result/`,
-`.build/`, `.dist/`, `Pipfile`-only dirs) is flagged not silently fixed.
+`compiled-stdout.txt` loss is a regression even if `OK` is printed; run-breakage artifacts
+(`result/result/`, `Pipfile`-only dirs) are flagged not silently fixed. Expected ignored build
+outputs (`*.dist/`, `*.app/`, `*.build/`) left under result directories are not review findings.
 
 Staged result changes are mostly what `auto-stage.sh` identified and the user accepted. They are
 generally more informative but expected to be harmless for review; unstaged and untracked changes
@@ -107,8 +108,8 @@ via slash command; primary agent may handle directly for trivial edits.
   `python_version_req` change alone does not invalidate existing results.
 - Removing a result dir the case no longer runs: `git rm -r <path>` (it is usually already
   committed). Check all OSes -- Linux/macOS 3.14 dirs may be pulled in later by the user.
-- Never commit build artifacts (`.build/`, `.dist/`) into `result/`. If a compile ran from the wrong
-  cwd and dumped a nested `result/result/` tree, delete it.
+- Never commit build artifacts (`.build/`, `.dist/`, `.app/`) into `result/`. If a compile ran from
+  the wrong cwd and dumped a nested `result/result/` tree, delete it.
 
 ## Watch run mechanics
 
