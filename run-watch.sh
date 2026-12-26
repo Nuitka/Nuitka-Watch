@@ -1,7 +1,19 @@
 #!/bin/bash
 
 set -e
+
+LOG_DIR="$PWD/watch-logs"
+mkdir -p "$LOG_DIR"
+LOG_FILE=$(mktemp "$LOG_DIR/watch-$(date -u +%Y%m%dT%H%M%SZ)-XXXXXX")
+echo "Watch log: $LOG_FILE"
+
+# Keep errexit in the actual Watch run, while retaining both pipeline statuses.
+set +e
+(
+set -e
 shopt -s expand_aliases
+
+printf 'WATCH START: %s pid=%s\n' "$(date -u +%FT%TZ)" "$$"
 
 OS=`uname`
 echo "Running on $OS..."
@@ -151,11 +163,13 @@ fi
 
 VERSION_PYTHON="python${PYTHON_VERSIONS[0]}"
 
-NUITKA_STANDARD_VERSION=$("$VERSION_PYTHON" "$NUITKA_STANDARD_BINARY" --update-check=never --version | head -n 1)
+NUITKA_STANDARD_VERSION=$("$VERSION_PYTHON" "$NUITKA_STANDARD_BINARY" --update-check=never --version)
+NUITKA_STANDARD_VERSION=${NUITKA_STANDARD_VERSION%%$'\n'*}
 
 if [ "${#NUITKA_BINARIES[@]}" -eq 2 ]
 then
-    NUITKA_COMMERCIAL_VERSION=$("$VERSION_PYTHON" "$NUITKA_COMMERCIAL_BINARY" --update-check=never --version | head -n 1)
+    NUITKA_COMMERCIAL_VERSION=$("$VERSION_PYTHON" "$NUITKA_COMMERCIAL_BINARY" --update-check=never --version)
+    NUITKA_COMMERCIAL_VERSION=${NUITKA_COMMERCIAL_VERSION%%$'\n'*}
 
     if [ "$NUITKA_STANDARD_VERSION" != "$NUITKA_COMMERCIAL_VERSION" ]
     then
@@ -180,3 +194,23 @@ do
         set +x
     done
 done
+
+) 2>&1 | tee "$LOG_FILE"
+WATCH_STATUS=("${PIPESTATUS[@]}")
+set -e
+
+EXIT_CODE=${WATCH_STATUS[0]}
+if [ "$EXIT_CODE" -eq 0 ]; then
+    EXIT_CODE=${WATCH_STATUS[1]}
+fi
+
+SUMMARY="WATCH END: $(date -u +%FT%TZ) exit=$EXIT_CODE watch_exit=${WATCH_STATUS[0]} tee_exit=${WATCH_STATUS[1]}"
+if ! printf '\n%s\n' "$SUMMARY" >> "$LOG_FILE"; then
+    echo "Error: could not write the final Watch log status." >&2
+    if [ "$EXIT_CODE" -eq 0 ]; then
+        exit 1
+    fi
+    exit "$EXIT_CODE"
+fi
+printf '\n%s\n' "$SUMMARY"
+exit "$EXIT_CODE"

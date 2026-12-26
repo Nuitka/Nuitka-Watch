@@ -51,3 +51,13 @@ automatically. Basically, it pulls in the supported version of
    # also PyPI updates, which may break Nuitka potentially.
    # python3 ../Nuitka-factory/bin/nuitka-watch --python-version=3.10 --nuitka-binary=../Nuitka-develop/bin/nuitka
    ./pypi-update.sh
+
+Each run creates a separate log in ``watch-logs/`` (the path is printed
+at startup). The console output, including Pipenv and Nuitka compilation
+messages, is written to that log as the run progresses. The final
+``WATCH END`` line contains the UTC timestamp and exit status; ``exit=0``
+means the Watch run and logging succeeded. If there is no end line, the
+run is still active or was interrupted; the ``WATCH START`` line records
+the UTC start time and process ID. The logs are not tracked by Git.
+Because output is copied through a pipe, child processes do not see a
+terminal on their output streams.

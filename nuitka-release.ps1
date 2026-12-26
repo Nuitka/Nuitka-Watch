@@ -12,3 +12,4 @@ if (-not $gitBash -and (Test-Path "${env:ProgramFiles(x86)}\Git\bin\bash.exe")) 
 if (-not $gitBash) { throw "Git Bash not found. Install Git for Windows or run nuitka-release.sh from a Git Bash shell." }
 
 & $gitBash nuitka-release.sh @Args
+exit $LASTEXITCODE
