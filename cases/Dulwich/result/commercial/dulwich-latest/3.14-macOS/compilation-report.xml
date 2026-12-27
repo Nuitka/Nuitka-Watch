@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.5rc7" nuitka_commercial_version="5.11.0" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.5rc8" nuitka_commercial_version="5.11.0" mode="standalone" completion="yes">
   <scons_environment c_compiler="Clang" the_cc_name="clang" the_compiler="clang" />
   <module name="__future__" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/__future__.py">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="8" merged_total="78" />
@@ -686,6 +686,8 @@
       <module_usage name="dataclasses" finding="absolute" line="12" reason="import" />
       <module_usage name="itertools" finding="absolute" line="13" reason="import" />
       <module_usage name="tokenize" finding="absolute" line="14" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="159" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="211" reason="import" />
     </module_usages>
   </module>
   <module name="_pyrepl._threading_handler" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.14/_pyrepl/_threading_handler.py">
@@ -5449,6 +5451,7 @@
       <module_usage name="collections.namedtuple" finding="not-found" line="3" reason="import fromlist" />
       <module_usage name="functools" finding="absolute" line="4" reason="import" />
       <module_usage name="importlib" finding="absolute" line="5" reason="import" />
+      <module_usage name="importlib.util" finding="absolute" line="6" reason="import" />
       <module_usage name="importlib.machinery" finding="absolute" line="7" reason="import" />
       <module_usage name="os" finding="absolute" line="8" reason="import" />
       <module_usage name="posixpath" finding="absolute" line="9" reason="import" />
@@ -6636,6 +6639,7 @@
       <module_usage name="__future__" finding="absolute" line="1" reason="import" />
       <module_usage name="importlib.metadata" finding="absolute" line="3" reason="import" />
       <module_usage name="typing" finding="absolute" line="10" reason="import" />
+      <module_usage name="importlib.metadata" finding="absolute" line="17" reason="import" />
       <module_usage name="urllib3" finding="relative" line="26" reason="import" />
       <module_usage name="urllib3.connection" finding="relative" line="26" reason="import fromlist" />
       <module_usage name="urllib3" finding="relative" line="27" reason="import" />
@@ -6711,6 +6715,7 @@
     </module_usages>
   </module>
   <module name="urllib3.response" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/urllib3/response.py" distribution="urllib3">
+    <plugin-influence name="anti-bloat" influence="condition-used" condition="not has_module(&quot;backports.zstd&quot;)" tags_used="has_module" result="true" />
     <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="41" merged_total="9119" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="41" merged_total="1041" />
     <code-generation-time time="volatile" />
@@ -6786,6 +6791,7 @@
     </module_usages>
   </module>
   <module name="urllib3.util.request" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/urllib3/util/request.py" distribution="urllib3">
+    <plugin-influence name="anti-bloat" influence="condition-used" condition="not has_module(&quot;backports.zstd&quot;)" tags_used="has_module" result="true" />
     <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="13" merged_total="1007" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="11" merged_total="159" />
     <code-generation-time time="volatile" />
@@ -7182,6 +7188,7 @@
     <plugin name="datafile-inclusion-ng" user_enabled="no" />
     <plugin name="delvewheel" user_enabled="no" />
     <plugin name="dll-files" user_enabled="no" />
+    <plugin name="enhanced-linux-container" user_enabled="no" />
     <plugin name="gevent" user_enabled="no" />
     <plugin name="gi" user_enabled="no" />
     <plugin name="glfw" user_enabled="no" />

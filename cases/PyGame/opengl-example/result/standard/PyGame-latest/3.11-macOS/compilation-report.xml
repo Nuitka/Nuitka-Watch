@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.5rc7" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.5rc8" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
   <scons_environment c_compiler="Clang" the_cc_name="clang" the_compiler="clang" />
   <module name="OpenGL" kind="CompiledPythonPackage" usage="import path parent" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.11/site-packages/OpenGL/__init__.py" distribution="PyOpenGL">
     <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="5" merged_total="49" />
@@ -59,6 +59,7 @@
       <module_usage name="OpenGL.GL.vboimplementation" finding="relative" line="48" reason="import fromlist" />
       <module_usage name="OpenGL.GL.ARB" finding="absolute" line="49" reason="import" />
       <module_usage name="OpenGL.GL.ARB.vboimplementation" finding="relative" line="49" reason="import fromlist" />
+      <module_usage name="OpenGL.raw.GL" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
     </module_usages>
   </module>
   <module name="OpenGL.GL.ARB" kind="CompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.11/site-packages/OpenGL/GL/ARB/__init__.py" distribution="PyOpenGL">
@@ -1713,6 +1714,7 @@
       <module_usage name="OpenGL.GLU.tess" finding="absolute" line="9" reason="import" />
       <module_usage name="OpenGL.GLU.glunurbs" finding="absolute" line="10" reason="import" />
       <module_usage name="ctypes" finding="absolute" line="11" reason="import" />
+      <module_usage name="OpenGL.raw.GLU" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
     </module_usages>
   </module>
   <module name="OpenGL.GLU.glunurbs" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.11/site-packages/OpenGL/GLU/glunurbs.py" distribution="PyOpenGL">
@@ -2409,6 +2411,9 @@
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
+      <module_usage name="OpenGL.raw.GL._errors" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
+      <module_usage name="OpenGL.raw.GL._glgets" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
+      <module_usage name="OpenGL.raw.GL._types" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
     </module_usages>
   </module>
   <module name="OpenGL.raw.GL.ARB" kind="CompiledPythonPackage" usage="import path parent" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.11/site-packages/OpenGL/raw/GL/ARB/__init__.py" distribution="PyOpenGL">
@@ -3524,7 +3529,7 @@
       <module_usage name="ctypes" finding="absolute" line="10" reason="import" />
     </module_usages>
   </module>
-  <module name="OpenGL.raw.GL._errors" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.11/site-packages/OpenGL/raw/GL/_errors.py" distribution="PyOpenGL">
+  <module name="OpenGL.raw.GL._errors" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.11/site-packages/OpenGL/raw/GL/_errors.py" distribution="PyOpenGL">
     <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="2" merged_total="4" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="2" merged_total="2" />
     <code-generation-time time="volatile" />
@@ -3534,7 +3539,7 @@
       <module_usage name="OpenGL.error" finding="absolute" line="2" reason="import" />
     </module_usages>
   </module>
-  <module name="OpenGL.raw.GL._glgets" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.11/site-packages/OpenGL/raw/GL/_glgets.py" distribution="PyOpenGL">
+  <module name="OpenGL.raw.GL._glgets" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.11/site-packages/OpenGL/raw/GL/_glgets.py" distribution="PyOpenGL">
     <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="2" merged_total="38" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="2" merged_total="5" />
     <code-generation-time time="volatile" />
@@ -3582,6 +3587,17 @@
       <module_usage name="OpenGL.raw.GL" finding="absolute" line="11" reason="import" />
       <module_usage name="OpenGL.raw.GL._types" finding="relative" line="11" reason="import fromlist" />
       <module_usage name="OpenGL.raw.GL._types" finding="absolute" line="15" reason="import" />
+      <module_usage name="OpenGL.raw.GLU._errors" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
+    </module_usages>
+  </module>
+  <module name="OpenGL.raw.GLU._errors" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.11/site-packages/OpenGL/raw/GLU/_errors.py" distribution="PyOpenGL">
+    <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="2" merged_total="4" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="2" merged_total="2" />
+    <code-generation-time time="volatile" />
+    <module_usages>
+      <module_usage name="OpenGL.platform" finding="absolute" line="1" reason="import" />
+      <module_usage name="OpenGL.platform.PLATFORM" finding="not-found" line="1" reason="import fromlist" />
+      <module_usage name="OpenGL.error" finding="absolute" line="2" reason="import" />
     </module_usages>
   </module>
   <module name="OpenGL.raw.GLU.annotations" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.11/site-packages/OpenGL/raw/GLU/annotations.py" distribution="PyOpenGL">
@@ -6472,6 +6488,7 @@
       <module_usage name="collections.namedtuple" finding="not-found" line="3" reason="import fromlist" />
       <module_usage name="functools" finding="absolute" line="4" reason="import" />
       <module_usage name="importlib" finding="absolute" line="5" reason="import" />
+      <module_usage name="importlib.util" finding="absolute" line="6" reason="import" />
       <module_usage name="importlib.machinery" finding="absolute" line="7" reason="import" />
       <module_usage name="os" finding="absolute" line="8" reason="import" />
       <module_usage name="posixpath" finding="absolute" line="9" reason="import" />
@@ -7014,11 +7031,9 @@
     </module_usages>
   </module>
   <module name="pygame.math" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.11/site-packages/pygame/math.cpython-311-darwin.so" distribution="pygame">
-    <plugin-influence name="anti-bloat" influence="condition-used" condition="has_module(&quot;typing_extensions&quot;) and get_module_directory(&quot;typing_extensions&quot;).endswith(os.path.join(&quot;setuptools&quot;, &quot;_vendor&quot;, &quot;typing_extensions.py&quot;))" tags_used="has_module,get_module_directory,os" result="true" config_module="pygame" />
     <optimization-time pass="1" time="volatile" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
-      <module_usage name="typing_extensions" finding="excluded" reason="implicit import" exclusion_reason="According to yaml 'no-auto-follow' configuration of 'pygame' for 'typing_extensions'." />
       <module_usage name="collections.abc" finding="absolute" reason="implicit import" />
     </module_usages>
   </module>
@@ -7048,11 +7063,9 @@
     <module_usages />
   </module>
   <module name="pygame.mouse" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.11/site-packages/pygame/mouse.cpython-311-darwin.so" distribution="pygame">
-    <plugin-influence name="anti-bloat" influence="condition-used" condition="has_module(&quot;typing_extensions&quot;) and get_module_directory(&quot;typing_extensions&quot;).endswith(os.path.join(&quot;setuptools&quot;, &quot;_vendor&quot;, &quot;typing_extensions.py&quot;))" tags_used="has_module,get_module_directory,os" result="true" config_module="pygame" />
     <optimization-time pass="1" time="volatile" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
-      <module_usage name="typing_extensions" finding="excluded" reason="implicit import" exclusion_reason="According to yaml 'no-auto-follow' configuration of 'pygame' for 'typing_extensions'." />
       <module_usage name="pygame.cursors" finding="absolute" reason="implicit import" />
       <module_usage name="pygame.surface" finding="absolute" reason="implicit import" />
     </module_usages>
@@ -7077,13 +7090,13 @@
     </module_usages>
   </module>
   <module name="pygame.pkgdata" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.11/site-packages/pygame/pkgdata.py" distribution="pygame">
-    <plugin-influence name="anti-bloat" influence="condition-used" condition="standalone and not use_setuptools" tags_used="standalone,use_setuptools" result="true" />
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="10" merged_total="115" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="7" merged_total="16" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="10" merged_total="139" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="7" merged_total="20" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="21" reason="import" />
       <module_usage name="os" finding="absolute" line="22" reason="import" />
+      <module_usage name="pkg_resources" finding="not-found" line="25" reason="import" />
     </module_usages>
   </module>
   <module name="pygame.pypm" kind="PythonExtensionModule" usage="plugin:implicit-imports" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.11/site-packages/pygame/pypm.cpython-311-darwin.so" distribution="pygame">
@@ -8111,10 +8124,10 @@
   <included_extension name="unicodedata.so" dest_path="unicodedata.so" source_path="${sys.real_prefix}/lib/python3.11/lib-dynload/unicodedata.cpython-311-darwin.so" package="" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="zlib.so" dest_path="zlib.so" source_path="${sys.real_prefix}/lib/python3.11/lib-dynload/zlib.cpython-311-darwin.so" package="" ignored="no" reason="required extension module for CPython library startup" tags="copy" />
   <performance-totals>
-    <optimization-time pass="1" time="volatile" module_count="590" />
-    <optimization-time pass="2" time="volatile" module_count="590" />
-    <optimization-time pass="all" time="volatile" module_count="590" />
-    <code-generation-time time="volatile" module_count="221" />
+    <optimization-time pass="1" time="volatile" module_count="591" />
+    <optimization-time pass="2" time="volatile" module_count="591" />
+    <optimization-time pass="all" time="volatile" module_count="591" />
+    <code-generation-time time="volatile" module_count="222" />
   </performance-totals>
   <python_binary filename="PyGameOpenGLTest.bin" backend_resource_mode="c23_embed" reproducible="yes" size="volatile" />
   <command_line>
@@ -8162,7 +8175,6 @@
       <path value="${sys.real_prefix}/lib/python3.11" />
       <path value="${sys.real_prefix}/lib/python3.11/lib-dynload" />
       <path value="${sys.prefix}/lib/python3.11/site-packages" />
-      <path value="${sys.prefix}/lib/python3.11/site-packages/setuptools/_vendor" />
     </search_path>
   </python>
   <user-data>

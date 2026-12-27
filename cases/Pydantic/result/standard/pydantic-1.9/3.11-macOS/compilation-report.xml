@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.5rc7" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.5rc8" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
   <scons_environment c_compiler="Clang" the_cc_name="clang" the_compiler="clang" />
   <module name="__future__" kind="UncompiledPythonModule" usage="import" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.11/__future__.py">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="6" merged_total="76" />
@@ -2841,6 +2841,7 @@
       <module_usage name="collections.namedtuple" finding="not-found" line="3" reason="import fromlist" />
       <module_usage name="functools" finding="absolute" line="4" reason="import" />
       <module_usage name="importlib" finding="absolute" line="5" reason="import" />
+      <module_usage name="importlib.util" finding="absolute" line="6" reason="import" />
       <module_usage name="importlib.machinery" finding="absolute" line="7" reason="import" />
       <module_usage name="os" finding="absolute" line="8" reason="import" />
       <module_usage name="posixpath" finding="absolute" line="9" reason="import" />
@@ -3254,7 +3255,6 @@
     </module_usages>
   </module>
   <module name="pydantic.mypy" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.11/site-packages/pydantic/mypy.py" distribution="pydantic">
-    <plugin-influence name="anti-bloat" influence="condition-used" condition="not has_module(&quot;mypy&quot;)" tags_used="has_module" result="true" />
     <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="29" merged_total="4494" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="29" merged_total="730" />
     <code-generation-time time="volatile" />
@@ -3275,7 +3275,7 @@
       <module_usage name="pydantic.utils" finding="absolute" line="57" reason="import" />
       <module_usage name="mypy.types" finding="not-found" line="60" reason="import" />
       <module_usage name="mypy.types" finding="not-found" line="63" reason="import" />
-      <module_usage name="tomli" finding="excluded" line="726" reason="import" exclusion_reason="According to yaml 'no-auto-follow' configuration of 'pydantic.mypy' for 'tomli'." />
+      <module_usage name="tomli" finding="not-found" line="726" reason="import" />
       <module_usage name="toml" finding="not-found" line="731" reason="import" />
       <module_usage name="warnings" finding="absolute" line="733" reason="import" />
     </module_usages>
@@ -4386,7 +4386,6 @@
       <path value="${sys.real_prefix}/lib/python3.11" />
       <path value="${sys.real_prefix}/lib/python3.11/lib-dynload" />
       <path value="${sys.prefix}/lib/python3.11/site-packages" />
-      <path value="${sys.prefix}/lib/python3.11/site-packages/setuptools/_vendor" />
     </search_path>
   </python>
   <user-data>
