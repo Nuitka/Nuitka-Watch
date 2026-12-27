@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.5rc7" nuitka_commercial_version="5.11.0" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.5rc8" nuitka_commercial_version="5.11.0" mode="standalone" completion="yes">
   <scons_environment c_compiler="gcc" the_cc_name="gcc" the_compiler="gcc" />
   <module name="__future__" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.12/__future__.py">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="6" merged_total="76" />
@@ -1805,6 +1805,7 @@
       <module_usage name="typing" finding="absolute" line="7" reason="import" />
       <module_usage name="importlib.metadata" finding="absolute" line="10" reason="import" />
       <module_usage name="packaging.version" finding="absolute" line="13" reason="import" />
+      <module_usage name="importlib.metadata" finding="absolute" line="122" reason="import" />
       <module_usage name="importlib.metadata" finding="absolute" line="124" reason="import" />
     </module_usages>
   </module>
@@ -6706,6 +6707,9 @@
     <module_usages>
       <module_usage name="importlib.resources" finding="absolute" line="7" reason="import" />
       <module_usage name="typing" finding="absolute" line="8" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="21" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="28" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="34" reason="import" />
     </module_usages>
   </module>
   <module name="dateutil._version" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.12/site-packages/dateutil/_version.py" distribution="python-dateutil">
@@ -8281,8 +8285,9 @@
     </module_usages>
   </module>
   <module name="fsspec.compression" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.12/site-packages/fsspec/compression.py" distribution="fsspec">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="13" merged_total="1169" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="11" merged_total="185" />
+    <plugin-influence name="anti-bloat" influence="condition-used" condition="not has_module(&quot;backports.zstd&quot;)" tags_used="has_module" result="true" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="13" merged_total="1144" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="11" merged_total="181" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="3" reason="import" />
@@ -8298,7 +8303,6 @@
       <module_usage name="snappy" finding="not-found" line="111" reason="import" />
       <module_usage name="snappy" finding="not-found" line="141" reason="import" />
       <module_usage name="lz4.frame" finding="not-found" line="152" reason="import" />
-      <module_usage name="backports" finding="not-found" line="162" reason="import" />
       <module_usage name="zstandard" finding="not-found" line="167" reason="import" />
     </module_usages>
   </module>
@@ -8588,6 +8592,7 @@
       <module_usage name="posixpath" finding="absolute" line="448" reason="import" />
       <module_usage name="fsspec" finding="absolute" line="484" reason="import" />
       <module_usage name="fsspec.get_filesystem_class" finding="not-found" line="484" reason="import fromlist" />
+      <module_usage name="importlib.metadata" finding="absolute" line="507" reason="import" />
       <module_usage name="importlib" finding="absolute" line="511" reason="import" />
     </module_usages>
   </module>
@@ -10699,6 +10704,8 @@
       <module_usage name="importlib.resources" finding="absolute" line="4" reason="import" />
       <module_usage name="llvmlite.binding.common" finding="absolute" line="6" reason="import" />
       <module_usage name="llvmlite.utils" finding="absolute" line="7" reason="import" />
+      <module_usage name="ctypes" finding="absolute" line="125" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="226" reason="import" />
     </module_usages>
   </module>
   <module name="llvmlite.binding.initfini" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.12/site-packages/llvmlite/binding/initfini.py" distribution="llvmlite">
@@ -17672,6 +17679,7 @@
       <module_usage name="numba.cuda.cuda_paths" finding="absolute" line="18" reason="import" />
       <module_usage name="numba.cuda.cudadrv.driver" finding="absolute" line="19" reason="import" />
       <module_usage name="numba.cuda.cudadrv.error" finding="absolute" line="20" reason="import" />
+      <module_usage name="ctypes" finding="absolute" line="65" reason="import" />
       <module_usage name="posixpath" finding="absolute" line="111" reason="import" />
     </module_usages>
   </module>
@@ -19536,6 +19544,7 @@
       <module_usage name="numba.np.ufunc.ufuncbuilder" finding="relative" line="28" reason="import fromlist" />
       <module_usage name="numba.extending" finding="absolute" line="29" reason="import" />
       <module_usage name="multiprocessing" finding="absolute" line="308" reason="import" />
+      <module_usage name="ctypes" finding="absolute" line="361" reason="import" />
       <module_usage name="numba.np.ufunc" finding="absolute" line="401" reason="import" />
       <module_usage name="numba.np.ufunc.tbbpool" finding="relative" line="401" reason="import fromlist" />
       <module_usage name="numba.np.ufunc" finding="absolute" line="408" reason="import" />
@@ -29210,6 +29219,7 @@
       <module_usage name="PyQt5.QtWidgets" finding="not-found" line="148" reason="import" />
       <module_usage name="PyQt4.QtGui" finding="not-found" line="150" reason="import" />
       <module_usage name="ctypes.wintypes" finding="absolute" line="350" reason="import" />
+      <module_usage name="ctypes" finding="absolute" line="365" reason="import" />
       <module_usage name="AppKit" finding="not-found" line="569" reason="import" />
       <module_usage name="Foundation" finding="not-found" line="570" reason="import" />
       <module_usage name="qtpy" finding="not-found" line="591" reason="import" />
@@ -31211,6 +31221,7 @@
       <module_usage name="collections.namedtuple" finding="not-found" line="3" reason="import fromlist" />
       <module_usage name="functools" finding="absolute" line="4" reason="import" />
       <module_usage name="importlib" finding="absolute" line="5" reason="import" />
+      <module_usage name="importlib.util" finding="absolute" line="6" reason="import" />
       <module_usage name="importlib.machinery" finding="absolute" line="7" reason="import" />
       <module_usage name="os" finding="absolute" line="8" reason="import" />
       <module_usage name="posixpath" finding="absolute" line="9" reason="import" />
@@ -32039,6 +32050,9 @@
       <module_usage name="posixpath" finding="absolute" line="429" reason="import" />
       <module_usage name="importlib.util" finding="absolute" line="435" reason="import" />
       <module_usage name="posixpath" finding="absolute" line="525" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="854" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="1175" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="1303" reason="import" />
       <module_usage name="tempfile" finding="absolute" line="1668" reason="import" />
       <module_usage name="subprocess" finding="absolute" line="1685" reason="import" />
       <module_usage name="tempfile" finding="absolute" line="1709" reason="import" />
@@ -33133,6 +33147,7 @@
       <module_usage name="importlib.metadata" finding="absolute" line="4" reason="import" />
       <module_usage name="importlib.metadata.PackageNotFoundError" finding="not-found" line="4" reason="import fromlist" />
       <module_usage name="importlib.metadata.version" finding="not-found" line="4" reason="import fromlist" />
+      <module_usage name="importlib.metadata" finding="absolute" line="36" reason="import" />
     </module_usages>
   </module>
   <module name="scipy._external.packaging_version" kind="CompiledPythonNamespacePackage" usage="import path parent" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.12/site-packages/scipy/_external/packaging_version" distribution="scipy">
@@ -42289,6 +42304,10 @@
       <module_usage name="sklearn.utils.check_random_state" finding="not-found" line="31" reason="import fromlist" />
       <module_usage name="sklearn.utils._optional_dependencies" finding="absolute" line="32" reason="import" />
       <module_usage name="sklearn.utils._param_validation" finding="absolute" line="33" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="377" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="451" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="488" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="1255" reason="import" />
     </module_usages>
   </module>
   <module name="sklearn.datasets._california_housing" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.12/site-packages/sklearn/datasets/_california_housing.py" distribution="scikit-learn">
@@ -46981,6 +47000,7 @@
       <module_usage name="importlib.metadata" finding="absolute" line="68" reason="import" />
       <module_usage name="importlib.metadata.PackageNotFoundError" finding="not-found" line="68" reason="import fromlist" />
       <module_usage name="importlib.metadata.version" finding="not-found" line="68" reason="import fromlist" />
+      <module_usage name="importlib.metadata" finding="absolute" line="72" reason="import" />
     </module_usages>
   </module>
   <module name="sklearn.utils._sorting" kind="PythonExtensionModule" usage="plugin:implicit-imports" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.12/site-packages/sklearn/utils/_sorting.cpython-312-x86_64-linux-gnu.so" distribution="scikit-learn">
@@ -47654,6 +47674,7 @@
       <module_usage name="mlir_finch.passmanager" finding="not-found" line="8" reason="import" />
       <module_usage name="ctypes.util" finding="absolute" line="19" reason="import" />
       <module_usage name="ctypes.util" finding="absolute" line="27" reason="import" />
+      <module_usage name="ctypes" finding="absolute" line="27" reason="import" />
     </module_usages>
   </module>
   <module name="sparse.mlir_backend._dtypes" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.12/site-packages/sparse/mlir_backend/_dtypes.py" distribution="sparse">
@@ -48664,6 +48685,8 @@
       <module_usage name="threading" finding="absolute" line="28" reason="import" />
       <module_usage name="threading" finding="absolute" line="29" reason="import" />
       <module_usage name="typing" finding="absolute" line="30" reason="import" />
+      <module_usage name="ctypes" finding="absolute" line="389" reason="import" />
+      <module_usage name="ctypes" finding="absolute" line="435" reason="import" />
       <module_usage name="posixpath" finding="absolute" line="1001" reason="import" />
       <module_usage name="ctypes.wintypes" finding="absolute" line="1687" reason="import" />
       <module_usage name="ctypes.wintypes" finding="absolute" line="1727" reason="import" />
@@ -48671,6 +48694,7 @@
       <module_usage name="ctypes.wintypes" finding="absolute" line="1843" reason="import" />
       <module_usage name="ctypes.wintypes" finding="absolute" line="1883" reason="import" />
       <module_usage name="pyodide_js._module" finding="not-found" line="1930" reason="import" />
+      <module_usage name="ctypes" finding="absolute" line="1987" reason="import" />
       <module_usage name="argparse" finding="absolute" line="2003" reason="import" />
       <module_usage name="importlib" finding="absolute" line="2004" reason="import" />
       <module_usage name="json" finding="absolute" line="2005" reason="import" />
@@ -51420,6 +51444,7 @@
       <module_usage name="typing" finding="absolute" line="11" reason="import" />
       <module_usage name="xarray.core.formatting" finding="absolute" line="13" reason="import" />
       <module_usage name="xarray.core.options" finding="absolute" line="21" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="36" reason="import" />
       <module_usage name="xarray.core.coordinates" finding="absolute" line="453" reason="import" />
     </module_usages>
   </module>
@@ -52196,6 +52221,7 @@
       <module_usage name="numpy" finding="absolute" line="11" reason="import" />
       <module_usage name="packaging.version" finding="absolute" line="12" reason="import" />
       <module_usage name="xarray.namedarray._typing" finding="absolute" line="14" reason="import" />
+      <module_usage name="importlib.metadata" finding="absolute" line="61" reason="import" />
       <module_usage name="dask.base" finding="absolute" line="74" reason="import" />
       <module_usage name="xarray.core.utils" finding="absolute" line="134" reason="import" />
       <module_usage name="xarray.core.common" finding="absolute" line="227" reason="import" />
@@ -52644,7 +52670,9 @@
       <module_usage name="html.escape" finding="not-found" line="13" reason="import fromlist" />
       <module_usage name="typing" finding="absolute" line="14" reason="import" />
       <module_usage name="importlib.metadata" finding="absolute" line="19" reason="import" />
+      <module_usage name="importlib.metadata" finding="absolute" line="29" reason="import" />
       <module_usage name="importlib.metadata" finding="absolute" line="30" reason="import" />
+      <module_usage name="importlib.metadata" finding="absolute" line="35" reason="import" />
       <module_usage name="importlib.metadata" finding="absolute" line="36" reason="import" />
       <module_usage name="IPython.display" finding="not-found" line="115" reason="import" />
     </module_usages>
@@ -53231,6 +53259,7 @@
     <module_usages>
       <module_usage name="struct" finding="absolute" line="1" reason="import" />
       <module_usage name="importlib.resources" finding="absolute" line="5" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="12" reason="import" />
     </module_usages>
   </module>
   <module name="zoneinfo._tzpath" kind="UncompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}/lib/python3.12/zoneinfo/_tzpath.py">
@@ -53249,6 +53278,7 @@
       <module_usage name="posixpath" finding="absolute" line="86" reason="import" />
       <module_usage name="importlib.resources" finding="absolute" line="120" reason="import" />
       <module_usage name="tzdata" finding="absolute" line="127" reason="importlib.resources.files call" />
+      <module_usage name="importlib.resources" finding="absolute" line="127" reason="import" />
     </module_usages>
   </module>
   <module name="zoneinfo._zoneinfo" kind="UncompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}/lib/python3.12/zoneinfo/_zoneinfo.py">
@@ -53754,6 +53784,7 @@
     <plugin name="datafile-inclusion-ng" user_enabled="no" />
     <plugin name="delvewheel" user_enabled="no" />
     <plugin name="dll-files" user_enabled="no" />
+    <plugin name="enhanced-linux-container" user_enabled="no" />
     <plugin name="gevent" user_enabled="no" />
     <plugin name="gi" user_enabled="no" />
     <plugin name="glfw" user_enabled="no" />

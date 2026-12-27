@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.5rc7" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.5rc8" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
   <scons_environment c_compiler="gcc" the_cc_name="gcc" the_compiler="gcc" />
   <module name="OpenGL" kind="CompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/__init__.py" distribution="PyOpenGL">
     <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="5" merged_total="49" />
@@ -61,6 +61,7 @@
       <module_usage name="OpenGL.GL.vboimplementation" finding="relative" line="48" reason="import fromlist" />
       <module_usage name="OpenGL.GL.ARB" finding="absolute" line="49" reason="import" />
       <module_usage name="OpenGL.GL.ARB.vboimplementation" finding="relative" line="49" reason="import fromlist" />
+      <module_usage name="OpenGL.raw.GL" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
     </module_usages>
   </module>
   <module name="OpenGL.GL.ARB" kind="CompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/GL/ARB/__init__.py" distribution="PyOpenGL">
@@ -1715,6 +1716,7 @@
       <module_usage name="OpenGL.GLU.tess" finding="absolute" line="9" reason="import" />
       <module_usage name="OpenGL.GLU.glunurbs" finding="absolute" line="10" reason="import" />
       <module_usage name="ctypes" finding="absolute" line="11" reason="import" />
+      <module_usage name="OpenGL.raw.GLU" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
     </module_usages>
   </module>
   <module name="OpenGL.GLU.glunurbs" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/GLU/glunurbs.py" distribution="PyOpenGL">
@@ -2155,7 +2157,7 @@
       <module_usage name="numpy" finding="not-found" line="531" reason="import" />
     </module_usages>
   </module>
-  <module name="OpenGL.constant" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/constant.py" distribution="PyOpenGL">
+  <module name="OpenGL.constant" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/constant.py" distribution="PyOpenGL">
     <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="17" merged_total="1134" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="17" merged_total="213" />
     <code-generation-time time="volatile" />
@@ -2307,7 +2309,7 @@
       <module_usage name="OpenGL._configflags" finding="absolute" line="8" reason="import" />
     </module_usages>
   </module>
-  <module name="OpenGL.platform" kind="CompiledPythonPackage" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/platform/__init__.py" distribution="PyOpenGL">
+  <module name="OpenGL.platform" kind="CompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/platform/__init__.py" distribution="PyOpenGL">
     <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="10" merged_total="304" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="9" merged_total="59" />
     <code-generation-time time="volatile" />
@@ -2418,7 +2420,7 @@
       <module_usage name="OpenGL.raw.osmesa._types" finding="relative" line="12" reason="import fromlist" />
     </module_usages>
   </module>
-  <module name="OpenGL.plugins" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/plugins.py" distribution="PyOpenGL">
+  <module name="OpenGL.plugins" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/plugins.py" distribution="PyOpenGL">
     <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="13" merged_total="781" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="13" merged_total="148" />
     <code-generation-time time="volatile" />
@@ -2426,7 +2428,7 @@
       <module_usage name="logging" finding="absolute" line="2" reason="import" />
     </module_usages>
   </module>
-  <module name="OpenGL.raw" kind="CompiledPythonPackage" usage="import path parent" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/raw/__init__.py" distribution="PyOpenGL">
+  <module name="OpenGL.raw" kind="CompiledPythonPackage" usage="package" reason="Containing package of 'OpenGL.raw.GL'." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/raw/__init__.py" distribution="PyOpenGL">
     <optimization-time pass="1" time="volatile" micro_passes="2" />
     <optimization-time pass="2" time="volatile" micro_passes="1" />
     <code-generation-time time="volatile" />
@@ -2434,12 +2436,15 @@
       <module_usage name="os" finding="absolute" line="1" reason="import" />
     </module_usages>
   </module>
-  <module name="OpenGL.raw.GL" kind="CompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/raw/GL/__init__.py" distribution="PyOpenGL">
+  <module name="OpenGL.raw.GL" kind="CompiledPythonPackage" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/raw/GL/__init__.py" distribution="PyOpenGL">
     <optimization-time pass="1" time="volatile" micro_passes="2" />
     <optimization-time pass="2" time="volatile" micro_passes="1" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
+      <module_usage name="OpenGL.raw.GL._errors" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
+      <module_usage name="OpenGL.raw.GL._glgets" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
+      <module_usage name="OpenGL.raw.GL._types" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
     </module_usages>
   </module>
   <module name="OpenGL.raw.GL.ARB" kind="CompiledPythonPackage" usage="import path parent" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/raw/GL/ARB/__init__.py" distribution="PyOpenGL">
@@ -3555,7 +3560,7 @@
       <module_usage name="ctypes" finding="absolute" line="10" reason="import" />
     </module_usages>
   </module>
-  <module name="OpenGL.raw.GL._errors" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/raw/GL/_errors.py" distribution="PyOpenGL">
+  <module name="OpenGL.raw.GL._errors" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/raw/GL/_errors.py" distribution="PyOpenGL">
     <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="2" merged_total="4" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="2" merged_total="2" />
     <code-generation-time time="volatile" />
@@ -3565,7 +3570,7 @@
       <module_usage name="OpenGL.error" finding="absolute" line="2" reason="import" />
     </module_usages>
   </module>
-  <module name="OpenGL.raw.GL._glgets" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/raw/GL/_glgets.py" distribution="PyOpenGL">
+  <module name="OpenGL.raw.GL._glgets" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/raw/GL/_glgets.py" distribution="PyOpenGL">
     <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="2" merged_total="38" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="2" merged_total="5" />
     <code-generation-time time="volatile" />
@@ -3583,7 +3588,7 @@
       <module_usage name="OpenGL.GL.glGetIntegerv" finding="not-found" line="18" reason="import fromlist" />
     </module_usages>
   </module>
-  <module name="OpenGL.raw.GL._types" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/raw/GL/_types.py" distribution="PyOpenGL">
+  <module name="OpenGL.raw.GL._types" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/raw/GL/_types.py" distribution="PyOpenGL">
     <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="11" merged_total="391" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="11" merged_total="90" />
     <code-generation-time time="volatile" />
@@ -3613,6 +3618,17 @@
       <module_usage name="OpenGL.raw.GL" finding="absolute" line="11" reason="import" />
       <module_usage name="OpenGL.raw.GL._types" finding="relative" line="11" reason="import fromlist" />
       <module_usage name="OpenGL.raw.GL._types" finding="absolute" line="15" reason="import" />
+      <module_usage name="OpenGL.raw.GLU._errors" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
+    </module_usages>
+  </module>
+  <module name="OpenGL.raw.GLU._errors" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/raw/GLU/_errors.py" distribution="PyOpenGL">
+    <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="2" merged_total="4" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="2" merged_total="2" />
+    <code-generation-time time="volatile" />
+    <module_usages>
+      <module_usage name="OpenGL.platform" finding="absolute" line="1" reason="import" />
+      <module_usage name="OpenGL.platform.PLATFORM" finding="not-found" line="1" reason="import fromlist" />
+      <module_usage name="OpenGL.error" finding="absolute" line="2" reason="import" />
     </module_usages>
   </module>
   <module name="OpenGL.raw.GLU.annotations" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/raw/GLU/annotations.py" distribution="PyOpenGL">
@@ -3670,7 +3686,7 @@
     <module_usages />
   </module>
   <module name="OpenGL.wrapper" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/OpenGL/wrapper.py" distribution="PyOpenGL">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="33" merged_total="8440" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="33" merged_total="8437" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="33" merged_total="1359" />
     <code-generation-time time="volatile" />
     <module_usages>
@@ -4405,7 +4421,7 @@
     </module_usages>
   </module>
   <module name="_py_warnings" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.15/_py_warnings.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="29" merged_total="6282" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="29" merged_total="6119" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="3" reason="import" />
@@ -4515,6 +4531,8 @@
       <module_usage name="itertools" finding="absolute" line="14" reason="import" />
       <module_usage name="tokenize" finding="absolute" line="15" reason="import" />
       <module_usage name="_pyrepl.fancycompleter" finding="relative" line="16" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="255" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="314" reason="import" />
     </module_usages>
   </module>
   <module name="_pyrepl._threading_handler" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.15/_pyrepl/_threading_handler.py">
@@ -5036,7 +5054,7 @@
     </module_usages>
   </module>
   <module name="argparse" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}/lib/python3.15/argparse.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="55" merged_total="23438" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="55" merged_total="23375" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="89" reason="import" />
@@ -6643,7 +6661,7 @@
   </module>
   <module name="enum" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}/lib/python3.15/enum.py">
     <plugin-influence name="anti-bloat" influence="condition-used" condition="plugin(&quot;pyside6&quot;)" tags_used="plugin" result="true" />
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="59" merged_total="18444" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="59" merged_total="18447" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="1" reason="import" />
@@ -7267,7 +7285,7 @@
     </module_usages>
   </module>
   <module name="inspect" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}/lib/python3.15/inspect.py">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="57" merged_total="22415" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="57" merged_total="22418" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="abc" finding="absolute" line="145" reason="import" />
@@ -7706,6 +7724,7 @@
       <module_usage name="collections.namedtuple" finding="not-found" line="3" reason="import fromlist" />
       <module_usage name="functools" finding="absolute" line="4" reason="import" />
       <module_usage name="importlib" finding="absolute" line="5" reason="import" />
+      <module_usage name="importlib.util" finding="absolute" line="6" reason="import" />
       <module_usage name="importlib.machinery" finding="absolute" line="7" reason="import" />
       <module_usage name="os" finding="absolute" line="8" reason="import" />
       <module_usage name="posixpath" finding="absolute" line="9" reason="import" />
@@ -8042,7 +8061,7 @@
     </module_usages>
   </module>
   <module name="shutil" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.15/shutil.py">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="34" merged_total="9524" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="34" merged_total="9521" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="7" reason="import" />
@@ -8456,7 +8475,7 @@
     </module_usages>
   </module>
   <module name="traceback" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.15/traceback.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="80" merged_total="14334" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="80" merged_total="14271" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="collections.abc" finding="not-found" line="3" reason="import" />
@@ -11504,10 +11523,10 @@
   <excluded_dll name="/usr/lib/x86_64-linux-gnu/libexpat.so.1" used_by="PySide6/QtWidgets.so" reason="no outside dependencies allowed for 'PySide6.QtWidgets'" />
   <excluded_dll name="/lib/x86_64-linux-gnu/libgcc_s.so.1" used_by="shiboken6/Shiboken.so" reason="no outside dependencies allowed for 'shiboken6.Shiboken'" />
   <performance-totals>
-    <optimization-time pass="1" time="volatile" module_count="618" />
-    <optimization-time pass="2" time="volatile" module_count="618" />
-    <optimization-time pass="all" time="volatile" module_count="618" />
-    <code-generation-time time="volatile" module_count="211" />
+    <optimization-time pass="1" time="volatile" module_count="619" />
+    <optimization-time pass="2" time="volatile" module_count="619" />
+    <optimization-time pass="all" time="volatile" module_count="619" />
+    <code-generation-time time="volatile" module_count="212" />
   </performance-totals>
   <python_binary filename="PySideOpenGLTest.bin" backend_resource_mode="incbin" reproducible="yes" size="volatile" />
   <command_line>
