@@ -3182,23 +3182,6 @@
       <module_usage name="_bz2" finding="absolute" line="17" reason="import" />
     </module_usages>
   </module>
-  <module name="cairo" kind="CompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/cairo/__init__.py" distribution="pycairo">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="7" merged_total="48" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="5" merged_total="8" />
-    <code-generation-time time="volatile" />
-    <module_usages>
-      <module_usage name="os" finding="absolute" line="1" reason="import" />
-      <module_usage name="cairo._cairo" finding="relative" line="1" reason="import" />
-      <module_usage name="os" finding="absolute" line="7" reason="import" />
-      <module_usage name="posixpath" finding="absolute" line="12" reason="import" />
-      <module_usage name="pkg_resources" finding="not-found" line="24" reason="import" />
-    </module_usages>
-  </module>
-  <module name="cairo._cairo" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.13/site-packages/cairo/_cairo.cpython-313-x86_64-linux-gnu.so" distribution="pycairo">
-    <optimization-time pass="1" time="volatile" />
-    <optimization-time pass="2" time="volatile" />
-    <module_usages />
-  </module>
   <module name="calendar" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.13/calendar.py">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="22" merged_total="8074" />
     <optimization-time pass="2" time="volatile" />
@@ -11171,19 +11154,20 @@
     <module_usages />
   </module>
   <module name="materialshapes.cubic" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialshapes/cubic.py" distribution="materialshapes">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="77" merged_total="1674" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="64" merged_total="306" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="77" merged_total="1013" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="64" merged_total="219" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="math" finding="absolute" line="1" reason="import" />
       <module_usage name="dataclasses" finding="absolute" line="2" reason="import" />
-      <module_usage name="materialshapes.point" finding="absolute" line="4" reason="import" />
-      <module_usage name="materialshapes.utils" finding="absolute" line="5" reason="import" />
+      <module_usage name="typing" finding="absolute" line="3" reason="import" />
+      <module_usage name="materialshapes.point" finding="absolute" line="5" reason="import" />
+      <module_usage name="materialshapes.utils" finding="absolute" line="6" reason="import" />
     </module_usages>
   </module>
   <module name="materialshapes.feature_mapping" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialshapes/feature_mapping.py" distribution="materialshapes">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="15" merged_total="1178" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="15" merged_total="159" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="15" merged_total="1274" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="15" merged_total="172" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="typing" finding="absolute" line="1" reason="import" />
@@ -11211,19 +11195,18 @@
     </module_usages>
   </module>
   <module name="materialshapes.kivy_widget" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialshapes/kivy_widget.py" distribution="materialshapes">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="33" merged_total="709" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="33" merged_total="176" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="36" merged_total="1001" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="36" merged_total="198" />
     <code-generation-time time="volatile" />
     <distribution-usages>
-      <distribution-usage name="pycairo" />
       <distribution-usage name="Kivy" />
       <distribution-usage name="pillow" />
     </distribution-usages>
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
       <module_usage name="time" finding="absolute" line="2" reason="import" />
-      <module_usage name="math" finding="absolute" line="3" reason="import" />
-      <module_usage name="cairo" finding="absolute" line="5" reason="import" />
+      <module_usage name="functools" finding="absolute" line="3" reason="import" />
+      <module_usage name="math" finding="absolute" line="4" reason="import" />
       <module_usage name="kivy.animation" finding="absolute" line="6" reason="import" />
       <module_usage name="kivy.clock" finding="absolute" line="7" reason="import" />
       <module_usage name="kivy.graphics" finding="absolute" line="8" reason="import" />
@@ -11231,35 +11214,40 @@
       <module_usage name="kivy.graphics.texture" finding="absolute" line="9" reason="import" />
       <module_usage name="kivy.lang" finding="absolute" line="10" reason="import" />
       <module_usage name="kivy.lang.Builder" finding="not-found" line="10" reason="import fromlist" />
-      <module_usage name="kivy.metrics" finding="absolute" line="11" reason="import" />
-      <module_usage name="kivy.properties" finding="absolute" line="12" reason="import" />
-      <module_usage name="kivy.uix.image" finding="absolute" line="19" reason="import" />
-      <module_usage name="PIL" finding="absolute" line="20" reason="import" />
-      <module_usage name="PIL.Image" finding="relative" line="20" reason="import fromlist" />
-      <module_usage name="materialshapes" finding="absolute" line="22" reason="import" />
-      <module_usage name="materialshapes.MaterialShapes" finding="not-found" line="22" reason="import fromlist" />
-      <module_usage name="materialshapes.morph" finding="absolute" line="23" reason="import" />
-      <module_usage name="materialshapes.utils" finding="absolute" line="24" reason="import" />
+      <module_usage name="kivy.logger" finding="absolute" line="11" reason="import" />
+      <module_usage name="kivy.metrics" finding="absolute" line="12" reason="import" />
+      <module_usage name="kivy.properties" finding="absolute" line="13" reason="import" />
+      <module_usage name="kivy.uix.image" finding="absolute" line="20" reason="import" />
+      <module_usage name="PIL" finding="absolute" line="21" reason="import" />
+      <module_usage name="PIL.Image" finding="relative" line="21" reason="import fromlist" />
+      <module_usage name="PIL.ImageChops" finding="relative" line="21" reason="import fromlist" />
+      <module_usage name="materialshapes" finding="absolute" line="23" reason="import" />
+      <module_usage name="materialshapes.MaterialShapes" finding="not-found" line="23" reason="import fromlist" />
+      <module_usage name="materialshapes.morph" finding="absolute" line="24" reason="import" />
+      <module_usage name="materialshapes.raster" finding="absolute" line="25" reason="import" />
+      <module_usage name="materialshapes.utils" finding="absolute" line="26" reason="import" />
     </module_usages>
   </module>
   <module name="materialshapes.material_shapes" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialshapes/material_shapes.py" distribution="materialshapes">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="48" merged_total="879" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="45" merged_total="143" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="40" merged_total="1124" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="38" merged_total="180" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="math" finding="absolute" line="1" reason="import" />
-      <module_usage name="dataclasses" finding="absolute" line="2" reason="import" />
-      <module_usage name="types" finding="absolute" line="3" reason="import" />
-      <module_usage name="typing" finding="absolute" line="4" reason="import" />
-      <module_usage name="materialshapes.corner_rounding" finding="absolute" line="6" reason="import" />
-      <module_usage name="materialshapes.point" finding="absolute" line="7" reason="import" />
-      <module_usage name="materialshapes.rounded_polygon" finding="absolute" line="8" reason="import" />
-      <module_usage name="materialshapes.utils" finding="absolute" line="9" reason="import" />
+      <module_usage name="collections" finding="absolute" line="2" reason="import" />
+      <module_usage name="collections.UserDict" finding="not-found" line="2" reason="import fromlist" />
+      <module_usage name="dataclasses" finding="absolute" line="3" reason="import" />
+      <module_usage name="types" finding="absolute" line="4" reason="import" />
+      <module_usage name="typing" finding="absolute" line="5" reason="import" />
+      <module_usage name="materialshapes.corner_rounding" finding="absolute" line="7" reason="import" />
+      <module_usage name="materialshapes.point" finding="absolute" line="8" reason="import" />
+      <module_usage name="materialshapes.rounded_polygon" finding="absolute" line="9" reason="import" />
+      <module_usage name="materialshapes.utils" finding="absolute" line="10" reason="import" />
     </module_usages>
   </module>
   <module name="materialshapes.morph" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialshapes/morph.py" distribution="materialshapes">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="35" merged_total="883" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="32" merged_total="145" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="35" merged_total="918" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="32" merged_total="151" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="materialshapes.cubic" finding="absolute" line="1" reason="import" />
@@ -11279,17 +11267,33 @@
     </module_usages>
   </module>
   <module name="materialshapes.polygon_measure" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialshapes/polygon_measure.py" distribution="materialshapes">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="18" merged_total="2104" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="17" merged_total="336" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="18" merged_total="2185" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="17" merged_total="349" />
     <code-generation-time time="volatile" />
     <module_usages>
-      <module_usage name="typing" finding="absolute" line="1" reason="import" />
-      <module_usage name="materialshapes.cubic" finding="absolute" line="3" reason="import" />
-      <module_usage name="materialshapes.feature_mapping" finding="absolute" line="4" reason="import" />
-      <module_usage name="materialshapes.features" finding="absolute" line="5" reason="import" />
-      <module_usage name="materialshapes.point" finding="absolute" line="6" reason="import" />
+      <module_usage name="math" finding="absolute" line="1" reason="import" />
+      <module_usage name="typing" finding="absolute" line="2" reason="import" />
+      <module_usage name="materialshapes.cubic" finding="absolute" line="4" reason="import" />
+      <module_usage name="materialshapes.feature_mapping" finding="absolute" line="5" reason="import" />
+      <module_usage name="materialshapes.features" finding="absolute" line="6" reason="import" />
       <module_usage name="materialshapes.rounded_polygon" finding="absolute" line="7" reason="import" />
       <module_usage name="materialshapes.utils" finding="absolute" line="8" reason="import" />
+    </module_usages>
+  </module>
+  <module name="materialshapes.raster" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialshapes/raster.py" distribution="materialshapes">
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="15" merged_total="1538" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="15" merged_total="207" />
+    <code-generation-time time="volatile" />
+    <distribution-usages>
+      <distribution-usage name="pillow" />
+    </distribution-usages>
+    <module_usages>
+      <module_usage name="os" finding="absolute" line="15" reason="import" />
+      <module_usage name="PIL" finding="absolute" line="17" reason="import" />
+      <module_usage name="PIL.Image" finding="relative" line="17" reason="import fromlist" />
+      <module_usage name="PIL.ImageDraw" finding="relative" line="17" reason="import fromlist" />
+      <module_usage name="thorvg_python" finding="not-found" line="26" reason="import" />
+      <module_usage name="cairo" finding="not-found" line="76" reason="import" />
     </module_usages>
   </module>
   <module name="materialshapes.rounded_polygon" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialshapes/rounded_polygon.py" distribution="materialshapes">
@@ -11310,14 +11314,10 @@
     <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="16" merged_total="1018" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="16" merged_total="155" />
     <code-generation-time time="volatile" />
-    <distribution-usages>
-      <distribution-usage name="pycairo" />
-    </distribution-usages>
     <module_usages>
       <module_usage name="math" finding="absolute" line="1" reason="import" />
       <module_usage name="typing" finding="absolute" line="2" reason="import" />
-      <module_usage name="cairo" finding="absolute" line="4" reason="import" />
-      <module_usage name="materialshapes.point" finding="absolute" line="6" reason="import" />
+      <module_usage name="materialshapes.point" finding="absolute" line="4" reason="import" />
     </module_usages>
   </module>
   <module name="materialyoucolor" kind="CompiledPythonPackage" usage="import path parent" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialyoucolor/__init__.py" distribution="materialyoucolor">
@@ -11327,6 +11327,12 @@
     <module_usages>
       <module_usage name="os" finding="absolute" line="1" reason="import" />
     </module_usages>
+  </module>
+  <module name="materialyoucolor.config" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialyoucolor/config.py" distribution="materialyoucolor">
+    <optimization-time pass="1" time="volatile" micro_passes="2" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" />
+    <code-generation-time time="volatile" />
+    <module_usages />
   </module>
   <module name="materialyoucolor.contrast" kind="CompiledPythonPackage" usage="import path parent" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialyoucolor/contrast/__init__.py" distribution="materialyoucolor">
     <optimization-time pass="1" time="volatile" micro_passes="2" />
@@ -11372,20 +11378,21 @@
     </module_usages>
   </module>
   <module name="materialyoucolor.dynamiccolor.color_spec" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialyoucolor/dynamiccolor/color_spec.py" distribution="materialyoucolor">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="76" merged_total="3007" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="75" merged_total="435" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="76" merged_total="3124" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="75" merged_total="452" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="abc" finding="absolute" line="1" reason="import" />
-      <module_usage name="typing" finding="absolute" line="2" reason="import" />
-      <module_usage name="materialyoucolor.contrast.contrast" finding="absolute" line="4" reason="import" />
-      <module_usage name="materialyoucolor.hct.hct" finding="absolute" line="5" reason="import" />
-      <module_usage name="materialyoucolor.utils.math_utils" finding="absolute" line="6" reason="import" />
-      <module_usage name="materialyoucolor.dynamiccolor.color_spec_2021" finding="absolute" line="112" reason="import" />
-      <module_usage name="materialyoucolor.dynamiccolor.color_spec_2025" finding="absolute" line="120" reason="import" />
-      <module_usage name="materialyoucolor.dynamiccolor.color_spec_2026" finding="absolute" line="128" reason="import" />
-      <module_usage name="materialyoucolor.dynamiccolor.dynamic_color" finding="absolute" line="153" reason="import" />
-      <module_usage name="materialyoucolor.dynamiccolor.dynamic_color" finding="absolute" line="302" reason="import" />
+      <module_usage name="functools" finding="absolute" line="2" reason="import" />
+      <module_usage name="typing" finding="absolute" line="3" reason="import" />
+      <module_usage name="materialyoucolor.contrast.contrast" finding="absolute" line="5" reason="import" />
+      <module_usage name="materialyoucolor.hct.hct" finding="absolute" line="6" reason="import" />
+      <module_usage name="materialyoucolor.utils.math_utils" finding="absolute" line="7" reason="import" />
+      <module_usage name="materialyoucolor.dynamiccolor.color_spec_2021" finding="absolute" line="121" reason="import" />
+      <module_usage name="materialyoucolor.dynamiccolor.color_spec_2025" finding="absolute" line="129" reason="import" />
+      <module_usage name="materialyoucolor.dynamiccolor.color_spec_2026" finding="absolute" line="137" reason="import" />
+      <module_usage name="materialyoucolor.dynamiccolor.dynamic_color" finding="absolute" line="162" reason="import" />
+      <module_usage name="materialyoucolor.dynamiccolor.dynamic_color" finding="absolute" line="311" reason="import" />
     </module_usages>
   </module>
   <module name="materialyoucolor.dynamiccolor.color_spec_2021" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialyoucolor/dynamiccolor/color_spec_2021.py" distribution="materialyoucolor">
@@ -11410,14 +11417,16 @@
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="1" reason="import" />
       <module_usage name="copy" finding="absolute" line="3" reason="import" />
-      <module_usage name="materialyoucolor.dynamiccolor.color_spec_2021" finding="absolute" line="6" reason="import" />
-      <module_usage name="materialyoucolor.dynamiccolor.contrast_curve" finding="absolute" line="9" reason="import" />
-      <module_usage name="materialyoucolor.dynamiccolor.dynamic_color" finding="absolute" line="10" reason="import" />
-      <module_usage name="materialyoucolor.dynamiccolor.tone_delta_pair" finding="absolute" line="14" reason="import" />
-      <module_usage name="materialyoucolor.dynamiccolor.variant" finding="absolute" line="15" reason="import" />
-      <module_usage name="materialyoucolor.hct.hct" finding="absolute" line="16" reason="import" />
-      <module_usage name="materialyoucolor.palettes.tonal_palette" finding="absolute" line="17" reason="import" />
-      <module_usage name="materialyoucolor.utils.math_utils" finding="absolute" line="18" reason="import" />
+      <module_usage name="functools" finding="absolute" line="4" reason="import" />
+      <module_usage name="materialyoucolor.config" finding="absolute" line="7" reason="import" />
+      <module_usage name="materialyoucolor.dynamiccolor.color_spec_2021" finding="absolute" line="8" reason="import" />
+      <module_usage name="materialyoucolor.dynamiccolor.contrast_curve" finding="absolute" line="11" reason="import" />
+      <module_usage name="materialyoucolor.dynamiccolor.dynamic_color" finding="absolute" line="12" reason="import" />
+      <module_usage name="materialyoucolor.dynamiccolor.tone_delta_pair" finding="absolute" line="16" reason="import" />
+      <module_usage name="materialyoucolor.dynamiccolor.variant" finding="absolute" line="17" reason="import" />
+      <module_usage name="materialyoucolor.hct.hct" finding="absolute" line="18" reason="import" />
+      <module_usage name="materialyoucolor.palettes.tonal_palette" finding="absolute" line="19" reason="import" />
+      <module_usage name="materialyoucolor.utils.math_utils" finding="absolute" line="20" reason="import" />
     </module_usages>
   </module>
   <module name="materialyoucolor.dynamiccolor.color_spec_2026" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialyoucolor/dynamiccolor/color_spec_2026.py" distribution="materialyoucolor">
@@ -11540,15 +11549,17 @@
     </module_usages>
   </module>
   <module name="materialyoucolor.hct.hct_solver" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialyoucolor/hct/hct_solver.py" distribution="materialyoucolor">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="40" merged_total="1802" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="40" merged_total="240" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="40" merged_total="1806" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="40" merged_total="241" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="math" finding="absolute" line="1" reason="import" />
-      <module_usage name="materialyoucolor.hct.cam16" finding="absolute" line="3" reason="import" />
-      <module_usage name="materialyoucolor.hct.viewing_conditions" finding="absolute" line="4" reason="import" />
-      <module_usage name="materialyoucolor.utils.color_utils" finding="absolute" line="5" reason="import" />
-      <module_usage name="materialyoucolor.utils.math_utils" finding="absolute" line="10" reason="import" />
+      <module_usage name="functools" finding="absolute" line="2" reason="import" />
+      <module_usage name="materialyoucolor.config" finding="absolute" line="4" reason="import" />
+      <module_usage name="materialyoucolor.hct.cam16" finding="absolute" line="5" reason="import" />
+      <module_usage name="materialyoucolor.hct.viewing_conditions" finding="absolute" line="6" reason="import" />
+      <module_usage name="materialyoucolor.utils.color_utils" finding="absolute" line="7" reason="import" />
+      <module_usage name="materialyoucolor.utils.math_utils" finding="absolute" line="12" reason="import" />
     </module_usages>
   </module>
   <module name="materialyoucolor.hct.viewing_conditions" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/materialyoucolor/hct/viewing_conditions.py" distribution="materialyoucolor">
@@ -13313,13 +13324,13 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.amdgpu" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/amdgpu.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="14" merged_total="89" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="43" />
+    <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="14" merged_total="91" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="44" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="pygments.lexer" finding="absolute" line="11" reason="import" />
       <module_usage name="pygments.token" finding="absolute" line="12" reason="import" />
-      <module_usage name="re" finding="absolute" line="14" reason="import" />
+      <module_usage name="re" finding="absolute" line="15" reason="import" />
     </module_usages>
   </module>
   <module name="pygments.lexers.ampl" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/ampl.py" distribution="Pygments">
@@ -13391,8 +13402,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.asm" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/asm.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="30" merged_total="2452" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="30" merged_total="591" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="30" merged_total="2456" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="30" merged_total="592" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -13413,8 +13424,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.automation" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/automation.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="18" merged_total="180" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="18" merged_total="87" />
+    <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="18" merged_total="182" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="18" merged_total="88" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="pygments.lexer" finding="absolute" line="11" reason="import" />
@@ -13522,8 +13533,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.c_cpp" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/c_cpp.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="24" merged_total="851" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="24" merged_total="163" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="25" merged_total="856" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="25" merged_total="164" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -13602,8 +13613,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.codeql" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/codeql.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="14" merged_total="87" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="42" />
+    <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="15" merged_total="89" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="15" merged_total="43" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="16" reason="import" />
@@ -13650,8 +13661,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.configs" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/configs.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="30" merged_total="5792" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="30" merged_total="946" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="30" merged_total="5804" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="30" merged_total="948" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -13798,8 +13809,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.dsls" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/dsls.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="24" merged_total="2530" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="24" merged_total="492" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="24" merged_total="2535" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="24" merged_total="493" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -13808,8 +13819,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.dylan" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/dylan.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="21" merged_total="941" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="21" merged_total="189" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="21" merged_total="946" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="21" merged_total="190" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -14069,8 +14080,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.graphics" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/graphics.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="19" merged_total="1471" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="19" merged_total="289" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="19" merged_total="1476" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="19" merged_total="290" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="pygments.lexer" finding="absolute" line="11" reason="import" />
@@ -14158,8 +14169,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.html" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/html.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="17" merged_total="1952" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="17" merged_total="382" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="17" merged_total="1957" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="17" merged_total="383" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -14250,7 +14261,7 @@
       <module_usage name="pygments.token" finding="absolute" line="15" reason="import" />
       <module_usage name="pygments.util" finding="absolute" line="17" reason="import" />
       <module_usage name="pygments.unistring" finding="absolute" line="18" reason="import" />
-      <module_usage name="pygments.lexers._lasso_builtins" finding="absolute" line="762" reason="import" />
+      <module_usage name="pygments.lexers._lasso_builtins" finding="absolute" line="766" reason="import" />
     </module_usages>
   </module>
   <module name="pygments.lexers.jmespath" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/jmespath.py" distribution="Pygments">
@@ -14312,8 +14323,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.jvm" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/jvm.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="33" merged_total="3586" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="33" merged_total="707" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="33" merged_total="3591" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="33" merged_total="708" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -14343,8 +14354,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.ldap" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/ldap.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="22" merged_total="190" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="22" merged_total="92" />
+    <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="22" merged_total="192" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="22" merged_total="93" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -14375,8 +14386,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.lisp" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/lisp.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="33" merged_total="4297" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="33" merged_total="860" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="33" merged_total="4307" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="33" merged_total="862" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -14384,7 +14395,7 @@
       <module_usage name="pygments.token" finding="absolute" line="14" reason="import" />
       <module_usage name="pygments.lexers.python" finding="absolute" line="17" reason="import" />
       <module_usage name="pygments.lexers._scheme_builtins" finding="absolute" line="19" reason="import" />
-      <module_usage name="pygments.lexers._cl_builtins" finding="absolute" line="320" reason="import" />
+      <module_usage name="pygments.lexers._cl_builtins" finding="absolute" line="324" reason="import" />
     </module_usages>
   </module>
   <module name="pygments.lexers.macaulay2" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/macaulay2.py" distribution="Pygments">
@@ -14397,8 +14408,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.make" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/make.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="18" merged_total="773" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="18" merged_total="151" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="18" merged_total="778" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="18" merged_total="152" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -14417,8 +14428,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.markup" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/markup.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="50" merged_total="4057" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="50" merged_total="792" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="50" merged_total="4101" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="50" merged_total="802" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -14432,14 +14443,14 @@
       <module_usage name="pygments.util" finding="absolute" line="23" reason="import" />
       <module_usage name="pygments.lexers" finding="absolute" line="145" reason="import" />
       <module_usage name="pygments.lexers.get_lexer_by_name" finding="not-found" line="145" reason="import fromlist" />
-      <module_usage name="pygments.lexers" finding="absolute" line="536" reason="import" />
-      <module_usage name="pygments.lexers.get_lexer_by_name" finding="not-found" line="536" reason="import fromlist" />
-      <module_usage name="pygments.lexers" finding="absolute" line="777" reason="import" />
-      <module_usage name="pygments.lexers.get_lexer_by_name" finding="not-found" line="777" reason="import fromlist" />
-      <module_usage name="pygments.lexers" finding="absolute" line="808" reason="import" />
-      <module_usage name="pygments.lexers.get_lexer_by_name" finding="not-found" line="808" reason="import fromlist" />
-      <module_usage name="pygments.lexers" finding="absolute" line="969" reason="import" />
-      <module_usage name="pygments.lexers.get_lexer_by_name" finding="not-found" line="969" reason="import fromlist" />
+      <module_usage name="pygments.lexers" finding="absolute" line="538" reason="import" />
+      <module_usage name="pygments.lexers.get_lexer_by_name" finding="not-found" line="538" reason="import fromlist" />
+      <module_usage name="pygments.lexers" finding="absolute" line="791" reason="import" />
+      <module_usage name="pygments.lexers.get_lexer_by_name" finding="not-found" line="791" reason="import fromlist" />
+      <module_usage name="pygments.lexers" finding="absolute" line="822" reason="import" />
+      <module_usage name="pygments.lexers.get_lexer_by_name" finding="not-found" line="822" reason="import fromlist" />
+      <module_usage name="pygments.lexers" finding="absolute" line="983" reason="import" />
+      <module_usage name="pygments.lexers.get_lexer_by_name" finding="not-found" line="983" reason="import fromlist" />
     </module_usages>
   </module>
   <module name="pygments.lexers.math" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/math.py" distribution="Pygments">
@@ -14794,7 +14805,7 @@
       <module_usage name="pygments.lexer" finding="absolute" line="13" reason="import" />
       <module_usage name="pygments.token" finding="absolute" line="15" reason="import" />
       <module_usage name="pygments.util" finding="absolute" line="17" reason="import" />
-      <module_usage name="pygments.lexers._php_builtins" finding="absolute" line="311" reason="import" />
+      <module_usage name="pygments.lexers._php_builtins" finding="absolute" line="313" reason="import" />
     </module_usages>
   </module>
   <module name="pygments.lexers.pointless" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/pointless.py" distribution="Pygments">
@@ -14934,8 +14945,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.rdf" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/rdf.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="34" merged_total="933" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="34" merged_total="185" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="34" merged_total="938" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="34" merged_total="186" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -14972,8 +14983,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.resource" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/resource.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="17" merged_total="151" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="17" merged_total="48" />
+    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="17" merged_total="154" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="17" merged_total="49" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -15077,8 +15088,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.scripting" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/scripting.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="33" merged_total="5154" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="33" merged_total="852" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="33" merged_total="5203" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="33" merged_total="860" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -15176,8 +15187,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.soong" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/soong.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="13" merged_total="91" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="13" merged_total="44" />
+    <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="14" merged_total="95" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="46" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="pygments.lexer" finding="absolute" line="11" reason="import" />
@@ -15388,8 +15399,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.textfmts" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/textfmts.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="27" merged_total="2004" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="27" merged_total="328" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="27" merged_total="2010" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="27" merged_total="329" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -15442,8 +15453,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.tnt" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/tnt.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="33" merged_total="1532" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="33" merged_total="256" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="33" merged_total="1543" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="33" merged_total="258" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -15503,8 +15514,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.urbi" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/urbi.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="19" merged_total="242" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="18" merged_total="79" />
+    <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="19" merged_total="251" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="18" merged_total="82" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="re" finding="absolute" line="11" reason="import" />
@@ -15665,8 +15676,8 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.xorg" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.13/site-packages/pygments/lexers/xorg.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="15" merged_total="87" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="15" merged_total="42" />
+    <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="15" merged_total="89" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="15" merged_total="43" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="pygments.lexer" finding="absolute" line="11" reason="import" />
@@ -17576,7 +17587,6 @@
   <included_extension name="_struct.so" dest_path="_struct.so" source_path="${sys.real_prefix}/lib/python3.13/lib-dynload/_struct.cpython-313-x86_64-linux-gnu.so" package="" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="array.so" dest_path="array.so" source_path="${sys.real_prefix}/lib/python3.13/lib-dynload/array.cpython-313-x86_64-linux-gnu.so" package="" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="binascii.so" dest_path="binascii.so" source_path="${sys.real_prefix}/lib/python3.13/lib-dynload/binascii.cpython-313-x86_64-linux-gnu.so" package="" ignored="no" reason="required extension module for CPython library startup" tags="copy" />
-  <included_extension name="_cairo.so" dest_path="cairo/_cairo.so" source_path="${sys.prefix}/lib/python3.13/site-packages/cairo/_cairo.cpython-313-x86_64-linux-gnu.so" package="cairo" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="fcntl.so" dest_path="fcntl.so" source_path="${sys.real_prefix}/lib/python3.13/lib-dynload/fcntl.cpython-313-x86_64-linux-gnu.so" package="" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="grp.so" dest_path="grp.so" source_path="${sys.real_prefix}/lib/python3.13/lib-dynload/grp.cpython-313-x86_64-linux-gnu.so" package="" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="_clock.so" dest_path="kivy/_clock.so" source_path="${sys.prefix}/lib/python3.13/site-packages/kivy/_clock.cpython-313-x86_64-linux-gnu.so" package="kivy" ignored="no" reason="used extension module" tags="copy" />
@@ -17656,41 +17666,6 @@
   <included_extension name="unicodedata.so" dest_path="unicodedata.so" source_path="${sys.real_prefix}/lib/python3.13/lib-dynload/unicodedata.cpython-313-x86_64-linux-gnu.so" package="" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="zlib.so" dest_path="zlib.so" source_path="${sys.real_prefix}/lib/python3.13/lib-dynload/zlib.cpython-313-x86_64-linux-gnu.so" package="" ignored="no" reason="required extension module for CPython library startup" tags="copy" />
   <excluded_dll name="/lib/x86_64-linux-gnu/libgcc_s.so.1" used_by="PIL/_avif.so" reason="no outside dependencies allowed for 'PIL._avif'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libcairo.so.2" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libpixman-1.so.0" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libfontconfig.so.1" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libfreetype.so.6" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libpng16.so.16" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libxcb-shm.so.0" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libxcb.so.1" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libxcb-render.so.0" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libXrender.so.1" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libX11.so.6" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libXext.so.6" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libexpat.so.1" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libbrotlidec.so.1" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libXau.so.6" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libXdmcp.so.6" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libbrotlicommon.so.1" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libbsd.so.0" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/lib/x86_64-linux-gnu/libmd.so.0" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libpixman-1.so.0" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libfontconfig.so.1" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libfreetype.so.6" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libpng16.so.16" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libxcb-shm.so.0" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libxcb.so.1" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libxcb-render.so.0" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libXrender.so.1" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libX11.so.6" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libXext.so.6" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libexpat.so.1" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libbrotlidec.so.1" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libXau.so.6" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libXdmcp.so.6" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libbrotlicommon.so.1" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libbsd.so.0" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
-  <excluded_dll name="/usr/lib/x86_64-linux-gnu/libmd.so.0" used_by="cairo/_cairo.so" reason="no outside dependencies allowed for 'cairo._cairo'" />
   <excluded_dll name="/lib/x86_64-linux-gnu/libgcc_s.so.1" used_by="kivy/core/clipboard/_clipboard_sdl2.so" reason="no outside dependencies allowed for 'kivy.core.clipboard._clipboard_sdl2'" />
   <excluded_dll name="/lib/x86_64-linux-gnu/libgcc_s.so.1" used_by="kivy/core/image/_img_sdl2.so" reason="no outside dependencies allowed for 'kivy.core.image._img_sdl2'" />
   <excluded_dll name="/lib/x86_64-linux-gnu/libgcc_s.so.1" used_by="kivy/core/text/_text_sdl2.so" reason="no outside dependencies allowed for 'kivy.core.text._text_sdl2'" />
@@ -17753,7 +17728,7 @@
     <optimization-time pass="1" time="volatile" module_count="1326" />
     <optimization-time pass="2" time="volatile" module_count="1326" />
     <optimization-time pass="all" time="volatile" module_count="1326" />
-    <code-generation-time time="volatile" module_count="783" />
+    <code-generation-time time="volatile" module_count="784" />
   </performance-totals>
   <python_binary filename="KivyMDTest.bin" backend_resource_mode="incbin" reproducible="yes" size="volatile" />
   <command_line>
@@ -17764,7 +17739,7 @@
     <option value="--update-check=never" />
     <option value="--report=compilation-report.xml" />
     <option value="--report-diffable" />
-    <option value="--report-user-provided=pipenv_hash=788cac71ff11a2c7c8ea4239890674f8" />
+    <option value="--report-user-provided=pipenv_hash=25962c0858e53f3cdcaaa12111c7da89" />
     <option value="--report-user-provided=case_hash=e8cc047e26b693058c62f2657c7f3cf3" />
     <option value="--report-user-provided=case_version=1" />
   </command_line>
@@ -17792,17 +17767,16 @@
   </plugins>
   <distributions>
     <distribution name="Kivy" version="2.3.2" installer="pip" />
-    <distribution name="Pygments" version="2.21.0" installer="pip" />
+    <distribution name="Pygments" version="2.21.1" installer="pip" />
     <distribution name="asyncgui" version="0.6.3" installer="pip" />
     <distribution name="asynckivy" version="0.6.4" installer="pip" />
     <distribution name="certifi" version="2026.11.20" installer="pip" />
-    <distribution name="docutils" version="0.23.1" installer="pip" />
+    <distribution name="docutils" version="0.23.2" installer="pip" />
     <distribution name="filetype" version="1.2.0" installer="pip" />
     <distribution name="kivymd" version="2.0.0" installer="pip" />
-    <distribution name="materialshapes" version="0.3" installer="pip" />
-    <distribution name="materialyoucolor" version="3.1.0" installer="pip" />
+    <distribution name="materialshapes" version="1.2" installer="pip" />
+    <distribution name="materialyoucolor" version="3.1.2" installer="pip" />
     <distribution name="pillow" version="13.0.0" installer="pip" />
-    <distribution name="pycairo" version="1.29.2" installer="pip" />
   </distributions>
   <python python_exe="${sys.prefix}/bin/python" python_flavor="Unknown" python_version="3.13.1" os_name="Linux" os_release="Debian-12" arch_name="x86_64" filesystem_encoding="utf-8" gil="yes" free_threaded="no">
     <search_path>
@@ -17814,7 +17788,7 @@
     </search_path>
   </python>
   <user-data>
-    <pipenv_hash>788cac71ff11a2c7c8ea4239890674f8</pipenv_hash>
+    <pipenv_hash>25962c0858e53f3cdcaaa12111c7da89</pipenv_hash>
     <case_hash>e8cc047e26b693058c62f2657c7f3cf3</case_hash>
     <case_version>1</case_version>
   </user-data>
