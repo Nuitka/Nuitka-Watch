@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf8'?>
 <nuitka-compilation-report nuitka_version="4.5rc8" nuitka_commercial_version="5.11.0" mode="standalone" completion="yes">
   <scons_environment c_compiler="Clang" the_cc_name="clang" the_compiler="clang" />
-  <module name="PySide6" kind="CompiledPythonPackage" usage="import" reason="Included to allow post load workaround code." source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/__init__.py" distribution="PySide6,PySide6_Addons,PySide6_Essentials">
+  <module name="PySide6" kind="CompiledPythonPackage" usage="import" reason="Included to allow post load workaround code." source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/__init__.py" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <plugin-influence name="options-nanny" influence="condition-used" condition="use_pyside6" tags_used="use_pyside6" result="true" />
     <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="11" merged_total="683" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="11" merged_total="111" />
@@ -28,6 +28,8 @@
       <distribution-usage name="PySide6" />
       <distribution-usage name="PySide6_Addons" />
       <distribution-usage name="PySide6_Essentials" />
+      <distribution-usage name="PySide6_Pdf" />
+      <distribution-usage name="PySide6_WebEngine" />
     </distribution-usages>
     <module_usages>
       <module_usage name="weakref" finding="absolute" line="1" reason="import" />
@@ -50,16 +52,19 @@
       <distribution-usage name="shiboken6" />
       <distribution-usage name="PySide6_Addons" />
       <distribution-usage name="PySide6_Essentials" />
+      <distribution-usage name="PySide6_Pdf" />
+      <distribution-usage name="PySide6_WebEngine" />
     </distribution-usages>
     <module_usages>
       <module_usage name="os" finding="absolute" reason="implicit import" />
       <module_usage name="enum" finding="absolute" reason="implicit import" />
+      <module_usage name="datetime" finding="absolute" reason="implicit import" />
       <module_usage name="shiboken6" finding="absolute" reason="implicit import" />
       <module_usage name="shiboken6.Shiboken" finding="absolute" reason="implicit import" />
       <module_usage name="PySide6.support.deprecated" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
     </module_usages>
   </module>
-  <module name="PySide6.QtCore-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Setting Qt library path to distribution folder. We need to avoid loading target&#10;system Qt plugins, which may be from another Qt version." source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/PySide6/QtCore-postLoad.py" internal="True" distribution="PySide6,PySide6_Addons,PySide6_Essentials">
+  <module name="PySide6.QtCore-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Setting Qt library path to distribution folder. We need to avoid loading target&#10;system Qt plugins, which may be from another Qt version." source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/PySide6/QtCore-postLoad.py" internal="True" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="1" merged_total="1" />
     <optimization-time pass="2" time="volatile" micro_passes="1" />
     <code-generation-time time="volatile" />
@@ -69,7 +74,7 @@
       <module_usage name="os" finding="absolute" line="4" reason="import" />
     </module_usages>
   </module>
-  <module name="PySide6.QtGui" kind="PythonExtensionModule" usage="plugin:implicit-imports" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/QtGui.abi3.so" distribution="PySide6,PySide6_Addons,PySide6_Essentials">
+  <module name="PySide6.QtGui" kind="PythonExtensionModule" usage="plugin:implicit-imports" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/QtGui.abi3.so" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" />
     <optimization-time pass="2" time="volatile" />
     <distribution-usages>
@@ -83,7 +88,7 @@
       <module_usage name="shiboken6.Shiboken" finding="absolute" reason="implicit import" />
     </module_usages>
   </module>
-  <module name="PySide6.QtWidgets" kind="PythonExtensionModule" usage="plugin:implicit-imports" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/QtWidgets.abi3.so" distribution="PySide6,PySide6_Addons,PySide6_Essentials">
+  <module name="PySide6.QtWidgets" kind="PythonExtensionModule" usage="plugin:implicit-imports" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/QtWidgets.abi3.so" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" />
     <optimization-time pass="2" time="volatile" />
     <distribution-usages>
@@ -98,7 +103,7 @@
       <module_usage name="shiboken6.Shiboken" finding="absolute" reason="implicit import" />
     </module_usages>
   </module>
-  <module name="PySide6.support" kind="CompiledPythonPackage" usage="package" reason="Containing package of 'PySide6.support.deprecated'." source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/support/__init__.py" distribution="PySide6,PySide6_Addons,PySide6_Essentials">
+  <module name="PySide6.support" kind="CompiledPythonPackage" usage="package" reason="Containing package of 'PySide6.support.deprecated'." source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/support/__init__.py" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" micro_passes="2" />
     <optimization-time pass="2" time="volatile" micro_passes="1" />
     <code-generation-time time="volatile" />
@@ -111,7 +116,7 @@
       <module_usage name="shiboken6.Shiboken" finding="absolute" line="5" reason="import" />
     </module_usages>
   </module>
-  <module name="PySide6.support.deprecated" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/support/deprecated.py" distribution="PySide6,PySide6_Addons,PySide6_Essentials">
+  <module name="PySide6.support.deprecated" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/support/deprecated.py" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" micro_passes="2" />
     <optimization-time pass="2" time="volatile" micro_passes="1" />
     <code-generation-time time="volatile" />
@@ -127,6 +132,8 @@
       <distribution-usage name="PySide6" />
       <distribution-usage name="PySide6_Addons" />
       <distribution-usage name="PySide6_Essentials" />
+      <distribution-usage name="PySide6_Pdf" />
+      <distribution-usage name="PySide6_WebEngine" />
       <distribution-usage name="shiboken6" />
     </distribution-usages>
     <module_usages>
@@ -4950,9 +4957,9 @@
   <included_extension name="fcntl.so" dest_path="fcntl.so" source_path="${sys.real_prefix}/lib/python3.14/lib-dynload/fcntl.cpython-314-darwin.so" package="" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="grp.so" dest_path="grp.so" source_path="${sys.real_prefix}/lib/python3.14/lib-dynload/grp.cpython-314-darwin.so" package="" ignored="no" reason="used extension module" tags="copy" />
   <included_dll name="libcrypto.3.dylib" dest_path="libcrypto.3.dylib" source_path="${sys.real_prefix}/lib/libcrypto.3.dylib" package="" ignored="no" reason="Used by '_hashlib.so'" tags="copy" />
-  <included_dll name="libpyside6.abi3.6.11.dylib" dest_path="libpyside6.abi3.6.11.dylib" source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/libpyside6.abi3.6.11.dylib" package="PySide6" ignored="no" reason="Used by 'PySide6/QtCore.so'" tags="copy" />
-  <included_dll name="libpyside6qml.abi3.6.11.dylib" dest_path="libpyside6qml.abi3.6.11.dylib" source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/libpyside6qml.abi3.6.11.dylib" package="PySide6QtAds" ignored="no" reason="Used by 'PySide6QtAds/PySide6QtAds.so'" tags="copy" />
-  <included_dll name="libshiboken6.abi3.6.11.dylib" dest_path="libshiboken6.abi3.6.11.dylib" source_path="${sys.prefix}/lib/python3.14/site-packages/shiboken6/libshiboken6.abi3.6.11.dylib" package="PySide6" ignored="no" reason="Used by 'PySide6/QtCore.so'" tags="copy" />
+  <included_dll name="libpyside6.abi3.6.12.dylib" dest_path="libpyside6.abi3.6.12.dylib" source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/libpyside6.abi3.6.12.dylib" package="PySide6" ignored="no" reason="Used by 'PySide6/QtCore.so'" tags="copy" />
+  <included_dll name="libpyside6qml.abi3.6.12.dylib" dest_path="libpyside6qml.abi3.6.12.dylib" source_path="${sys.prefix}/lib/python3.14/site-packages/PySide6/libpyside6qml.abi3.6.12.dylib" package="PySide6QtAds" ignored="no" reason="Used by 'PySide6QtAds/PySide6QtAds.so'" tags="copy" />
+  <included_dll name="libshiboken6.abi3.6.12.dylib" dest_path="libshiboken6.abi3.6.12.dylib" source_path="${sys.prefix}/lib/python3.14/site-packages/shiboken6/libshiboken6.abi3.6.12.dylib" package="PySide6" ignored="no" reason="Used by 'PySide6/QtCore.so'" tags="copy" />
   <included_dll name="libssl.3.dylib" dest_path="libssl.3.dylib" source_path="${sys.real_prefix}/lib/libssl.3.dylib" package="" ignored="no" reason="Used by '_ssl.so'" tags="copy" />
   <included_dll name="libzstd.1.dylib" dest_path="libzstd.1.dylib" source_path="${sys.real_prefix}/lib/libzstd.1.dylib" package="" ignored="no" reason="Used by '_zstd.so'" tags="copy" />
   <included_extension name="math.so" dest_path="math.so" source_path="${sys.real_prefix}/lib/python3.14/lib-dynload/math.cpython-314-darwin.so" package="" ignored="no" reason="used extension module" tags="copy" />
@@ -4977,7 +4984,7 @@
     <option value="--update-check=never" />
     <option value="--report=compilation-report.xml" />
     <option value="--report-diffable" />
-    <option value="--report-user-provided=pipenv_hash=1a8668e17f2a4de1747a9b53f231f59b" />
+    <option value="--report-user-provided=pipenv_hash=dfeab4f0ff57d9998e793021e83e14a0" />
     <option value="--report-user-provided=case_hash=5e02cc4fbc2047d6760adf4e968ed2de" />
     <option value="--report-user-provided=case_version=1" />
     <option value="--devel-no-bytecode-to-compiled-fallback" />
@@ -5008,11 +5015,13 @@
     <plugin name="transformers" user_enabled="no" />
   </plugins>
   <distributions>
-    <distribution name="PySide6" version="6.11.2" installer="pip" />
-    <distribution name="PySide6-QtAds" version="5.1.1" installer="pip" />
-    <distribution name="PySide6_Addons" version="6.11.2" installer="pip" />
-    <distribution name="PySide6_Essentials" version="6.11.2" installer="pip" />
-    <distribution name="shiboken6" version="6.11.2" installer="pip" />
+    <distribution name="PySide6" version="6.12.0" installer="pip" />
+    <distribution name="PySide6-QtAds" version="5.1.1.1" installer="pip" />
+    <distribution name="PySide6_Addons" version="6.12.0" installer="pip" />
+    <distribution name="PySide6_Essentials" version="6.12.0" installer="pip" />
+    <distribution name="PySide6_Pdf" version="6.12.0.140" installer="pip" />
+    <distribution name="PySide6_WebEngine" version="6.12.0.140" installer="pip" />
+    <distribution name="shiboken6" version="6.12.0" installer="pip" />
   </distributions>
   <python python_exe="${sys.prefix}/bin/python" python_flavor="CPython Official" python_version="3.14.4" os_name="Darwin" os_release="26.6.1" arch_name="arm64" filesystem_encoding="utf-8" gil="yes" free_threaded="no">
     <search_path>
@@ -5024,7 +5033,7 @@
     </search_path>
   </python>
   <user-data>
-    <pipenv_hash>1a8668e17f2a4de1747a9b53f231f59b</pipenv_hash>
+    <pipenv_hash>dfeab4f0ff57d9998e793021e83e14a0</pipenv_hash>
     <case_hash>5e02cc4fbc2047d6760adf4e968ed2de</case_hash>
     <case_version>1</case_version>
   </user-data>

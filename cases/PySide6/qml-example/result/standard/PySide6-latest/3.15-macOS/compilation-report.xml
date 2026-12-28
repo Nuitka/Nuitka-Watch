@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf8'?>
 <nuitka-compilation-report nuitka_version="4.5rc8" nuitka_commercial_version="not installed" mode="app" completion="yes">
   <scons_environment c_compiler="Clang" the_cc_name="clang" the_compiler="clang" />
-  <module name="PySide6" kind="CompiledPythonPackage" usage="import path parent" reason="Included to allow post load workaround code." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/__init__.py" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6" kind="CompiledPythonPackage" usage="import path parent" reason="Included to allow post load workaround code." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/__init__.py" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <plugin-influence name="options-nanny" influence="condition-used" condition="use_pyside6" tags_used="use_pyside6" result="true" />
     <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="11" merged_total="683" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="11" merged_total="111" />
@@ -25,11 +25,11 @@
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="11" merged_total="223" />
     <code-generation-time time="volatile" />
     <distribution-usages>
-      <distribution-usage name="PySide6" />
       <distribution-usage name="PySide6_Addons" />
       <distribution-usage name="PySide6_Essentials" />
       <distribution-usage name="PySide6_Pdf" />
       <distribution-usage name="PySide6_WebEngine" />
+      <distribution-usage name="PySide6" />
     </distribution-usages>
     <module_usages>
       <module_usage name="weakref" finding="absolute" line="1" reason="import" />
@@ -69,20 +69,24 @@
       <module_usage name="PySide6.support.deprecated" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
     </module_usages>
   </module>
-  <module name="PySide6.QtCore-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Setting Qt library path to distribution folder. We need to avoid loading target&#10;system Qt plugins, which may be from another Qt version." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/PySide6/QtCore-postLoad.py" internal="True" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.QtCore-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Setting Qt library path to distribution folder. We need to avoid loading target&#10;system Qt plugins, which may be from another Qt version." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/PySide6/QtCore-postLoad.py" internal="True" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="1" merged_total="1" />
     <optimization-time pass="2" time="volatile" micro_passes="1" />
     <code-generation-time time="volatile" />
+    <distribution-usages>
+      <distribution-usage name="PySide6" />
+    </distribution-usages>
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="1" reason="import" />
       <module_usage name="PySide6.QtCore" finding="absolute" line="3" reason="import" />
       <module_usage name="os" finding="absolute" line="4" reason="import" />
     </module_usages>
   </module>
-  <module name="PySide6.QtGui" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtGui.abi3.so" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.QtGui" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtGui.abi3.so" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" />
     <optimization-time pass="2" time="volatile" />
     <distribution-usages>
+      <distribution-usage name="PySide6" />
       <distribution-usage name="shiboken6" />
     </distribution-usages>
     <module_usages>
@@ -93,10 +97,11 @@
       <module_usage name="shiboken6.Shiboken" finding="absolute" reason="implicit import" />
     </module_usages>
   </module>
-  <module name="PySide6.QtNetwork" kind="PythonExtensionModule" usage="plugin:pyside6" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtNetwork.abi3.so" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.QtNetwork" kind="PythonExtensionModule" usage="plugin:pyside6" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtNetwork.abi3.so" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" />
     <optimization-time pass="2" time="volatile" />
     <distribution-usages>
+      <distribution-usage name="PySide6" />
       <distribution-usage name="shiboken6" />
     </distribution-usages>
     <module_usages>
@@ -107,10 +112,11 @@
       <module_usage name="shiboken6.Shiboken" finding="absolute" reason="implicit import" />
     </module_usages>
   </module>
-  <module name="PySide6.QtOpenGL" kind="PythonExtensionModule" usage="plugin:implicit-imports" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtOpenGL.abi3.so" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.QtOpenGL" kind="PythonExtensionModule" usage="plugin:implicit-imports" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtOpenGL.abi3.so" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" />
     <optimization-time pass="2" time="volatile" />
     <distribution-usages>
+      <distribution-usage name="PySide6" />
       <distribution-usage name="shiboken6" />
     </distribution-usages>
     <module_usages>
@@ -122,10 +128,11 @@
       <module_usage name="PySide6.QtWidgets" finding="absolute" reason="implicit import" />
     </module_usages>
   </module>
-  <module name="PySide6.QtQml" kind="PythonExtensionModule" usage="plugin:implicit-imports" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtQml.abi3.so" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.QtQml" kind="PythonExtensionModule" usage="plugin:implicit-imports" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtQml.abi3.so" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" />
     <optimization-time pass="2" time="volatile" />
     <distribution-usages>
+      <distribution-usage name="PySide6" />
       <distribution-usage name="shiboken6" />
     </distribution-usages>
     <module_usages>
@@ -138,10 +145,11 @@
       <module_usage name="PySide6.QtQuick" finding="absolute" reason="implicit import" />
     </module_usages>
   </module>
-  <module name="PySide6.QtQuick" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtQuick.abi3.so" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.QtQuick" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtQuick.abi3.so" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" />
     <optimization-time pass="2" time="volatile" />
     <distribution-usages>
+      <distribution-usage name="PySide6" />
       <distribution-usage name="shiboken6" />
     </distribution-usages>
     <module_usages>
@@ -155,10 +163,11 @@
       <module_usage name="PySide6.QtNetwork" finding="absolute" reason="implicit import" />
     </module_usages>
   </module>
-  <module name="PySide6.QtWidgets" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtWidgets.abi3.so" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.QtWidgets" kind="PythonExtensionModule" usage="import" reason="Extension module needed for standalone mode." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtWidgets.abi3.so" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" />
     <optimization-time pass="2" time="volatile" />
     <distribution-usages>
+      <distribution-usage name="PySide6" />
       <distribution-usage name="shiboken6" />
     </distribution-usages>
     <module_usages>
@@ -170,7 +179,7 @@
       <module_usage name="shiboken6.Shiboken" finding="absolute" reason="implicit import" />
     </module_usages>
   </module>
-  <module name="PySide6.support" kind="CompiledPythonPackage" usage="package" reason="Containing package of 'PySide6.support.deprecated'." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/support/__init__.py" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.support" kind="CompiledPythonPackage" usage="package" reason="Containing package of 'PySide6.support.deprecated'." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/support/__init__.py" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" micro_passes="2" />
     <optimization-time pass="2" time="volatile" micro_passes="1" />
     <code-generation-time time="volatile" />
@@ -183,7 +192,7 @@
       <module_usage name="shiboken6.Shiboken" finding="absolute" line="5" reason="import" />
     </module_usages>
   </module>
-  <module name="PySide6.support.deprecated" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/support/deprecated.py" distribution="PySide6,PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
+  <module name="PySide6.support.deprecated" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/support/deprecated.py" distribution="PySide6_Addons,PySide6_Essentials,PySide6_Pdf,PySide6_WebEngine">
     <optimization-time pass="1" time="volatile" micro_passes="2" />
     <optimization-time pass="2" time="volatile" micro_passes="1" />
     <code-generation-time time="volatile" />
@@ -209,11 +218,11 @@
     <optimization-time pass="2" time="volatile" micro_passes="1" />
     <code-generation-time time="volatile" />
     <distribution-usages>
-      <distribution-usage name="PySide6" />
       <distribution-usage name="PySide6_Addons" />
       <distribution-usage name="PySide6_Essentials" />
       <distribution-usage name="PySide6_Pdf" />
       <distribution-usage name="PySide6_WebEngine" />
+      <distribution-usage name="PySide6" />
     </distribution-usages>
     <module_usages>
       <module_usage name="os" finding="absolute" line="25" reason="import" />
@@ -5040,121 +5049,122 @@
   <data_file name="qmlpolarchart/View2.qml" source="../../../../qmlpolarchart/View2.qml" size="4204" reason="specified data dir '../../../../qmlpolarchart' on command line" tags="user,copy,data-dir-contents" />
   <data_file name="qmlpolarchart/View3.qml" source="../../../../qmlpolarchart/View3.qml" size="2872" reason="specified data dir '../../../../qmlpolarchart' on command line" tags="user,copy,data-dir-contents" />
   <data_file name="qmlpolarchart/main.qml" source="../../../../qmlpolarchart/main.qml" size="2892" reason="specified data dir '../../../../qmlpolarchart' on command line" tags="user,copy,data-dir-contents" />
-  <data_file name="PySide6/qml/Qt/labs/StyleKit/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/StyleKit/qmldir" size="1578" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt/labs/StyleKit/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/StyleKit/impl/qmldir" size="702" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt/labs/animation/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/animation/qmldir" size="247" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt/labs/assetdownloader/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/assetdownloader/qmldir" size="251" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt/labs/folderlistmodel/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/folderlistmodel/qmldir" size="258" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt/labs/platform/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/platform/qmldir" size="254" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt/labs/qmlmodels/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/qmlmodels/qmldir" size="227" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt/labs/settings/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/settings/qmldir" size="197" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt/labs/sharedimage/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/sharedimage/qmldir" size="229" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt/labs/synchronizer/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/synchronizer/qmldir" size="243" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt/labs/wavefrontmesh/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/wavefrontmesh/qmldir" size="243" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt3D/Animation/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt3D/Animation/qmldir" size="279" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt3D/Core/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt3D/Core/qmldir" size="199" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt3D/Extras/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt3D/Extras/qmldir" size="267" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt3D/Input/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt3D/Input/qmldir" size="225" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt3D/Logic/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt3D/Logic/qmldir" size="210" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt3D/Render/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt3D/Render/qmldir" size="239" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt5Compat/GraphicalEffects/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt5Compat/GraphicalEffects/qmldir" size="1971" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/Qt5Compat/GraphicalEffects/private/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt5Compat/GraphicalEffects/private/qmldir" size="861" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtCharts/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtCharts/qmldir" size="212" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtCore/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtCore/qmldir" size="208" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtDataVisualization/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtDataVisualization/qmldir" size="245" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtGraphs/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtGraphs/qmldir" size="225" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtLocation/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtLocation/qmldir" size="270" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtMultimedia/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtMultimedia/qmldir" size="249" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtNetwork/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtNetwork/qmldir" size="216" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtPositioning/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtPositioning/qmldir" size="226" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQml/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQml/qmldir" size="242" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQml/DesignSupport/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQml/DesignSupport/qmldir" size="258" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQml/Models/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQml/Models/qmldir" size="213" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQml/StateMachine/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQml/StateMachine/qmldir" size="232" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQml/WorkerScript/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQml/WorkerScript/qmldir" size="243" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQml/XmlListModel/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQml/XmlListModel/qmldir" size="234" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/qmldir" size="206" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/qmldir" size="608" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/Basic/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Basic/qmldir" size="4158" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/Basic/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Basic/impl/qmldir" size="352" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/FluentWinUI3/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/FluentWinUI3/qmldir" size="2730" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/FluentWinUI3/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/FluentWinUI3/impl/qmldir" size="1054" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/Fusion/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Fusion/qmldir" size="3529" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/Fusion/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Fusion/impl/qmldir" size="1068" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/Imagine/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Imagine/qmldir" size="3562" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/Imagine/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Imagine/impl/qmldir" size="451" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/Material/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Material/qmldir" size="3651" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/Material/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Material/impl/qmldir" size="1102" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/Native/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Native/qmldir" size="303" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/Universal/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Universal/qmldir" size="3516" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/Universal/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Universal/impl/qmldir" size="835" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/iOS/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/iOS/qmldir" size="3313" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/iOS/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/iOS/impl/qmldir" size="597" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/impl/qmldir" size="517" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/macOS/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/macOS/qmldir" size="2318" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Controls/macOS/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/macOS/impl/qmldir" size="896" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Dialogs/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Dialogs/qmldir" size="264" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Dialogs/quickimpl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Dialogs/quickimpl/qmldir" size="3085" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Effects/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Effects/qmldir" size="242" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Layouts/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Layouts/qmldir" size="241" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/LocalStorage/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/LocalStorage/qmldir" size="218" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/NativeStyle/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/NativeStyle/qmldir" size="2385" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt/labs/StyleKit/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/StyleKit/qmldir" size="1704" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt/labs/StyleKit/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/StyleKit/impl/qmldir" size="681" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt/labs/animation/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/animation/qmldir" size="259" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt/labs/assetdownloader/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/assetdownloader/qmldir" size="266" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt/labs/folderlistmodel/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/folderlistmodel/qmldir" size="270" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt/labs/platform/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/platform/qmldir" size="268" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt/labs/qmlmodels/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/qmlmodels/qmldir" size="239" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt/labs/settings/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/settings/qmldir" size="209" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt/labs/sharedimage/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/sharedimage/qmldir" size="241" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt/labs/synchronizer/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/synchronizer/qmldir" size="255" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt/labs/wavefrontmesh/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt/labs/wavefrontmesh/qmldir" size="255" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt3D/Animation/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt3D/Animation/qmldir" size="293" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt3D/Core/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt3D/Core/qmldir" size="213" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt3D/Extras/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt3D/Extras/qmldir" size="281" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt3D/Input/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt3D/Input/qmldir" size="237" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt3D/Logic/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt3D/Logic/qmldir" size="224" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt3D/Render/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt3D/Render/qmldir" size="253" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt5Compat/GraphicalEffects/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt5Compat/GraphicalEffects/qmldir" size="1985" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/Qt5Compat/GraphicalEffects/private/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/Qt5Compat/GraphicalEffects/private/qmldir" size="875" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtCharts/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtCharts/qmldir" size="228" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtCore/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtCore/qmldir" size="220" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtDataVisualization/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtDataVisualization/qmldir" size="259" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtGraphs/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtGraphs/qmldir" size="215" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtGraphs2D/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtGraphs2D/impl/qmldir" size="311" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtLocation/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtLocation/qmldir" size="282" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtMultimedia/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtMultimedia/qmldir" size="263" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtNetwork/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtNetwork/qmldir" size="228" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtPositioning/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtPositioning/qmldir" size="238" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQml/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQml/qmldir" size="252" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQml/DesignSupport/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQml/DesignSupport/qmldir" size="270" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQml/Models/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQml/Models/qmldir" size="225" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQml/StateMachine/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQml/StateMachine/qmldir" size="244" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQml/WorkerScript/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQml/WorkerScript/qmldir" size="255" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQml/XmlListModel/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQml/XmlListModel/qmldir" size="246" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/qmldir" size="218" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/qmldir" size="622" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/Basic/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Basic/qmldir" size="4172" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/Basic/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Basic/impl/qmldir" size="364" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/FluentWinUI3/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/FluentWinUI3/qmldir" size="2744" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/FluentWinUI3/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/FluentWinUI3/impl/qmldir" size="1068" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/Fusion/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Fusion/qmldir" size="3543" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/Fusion/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Fusion/impl/qmldir" size="1082" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/Imagine/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Imagine/qmldir" size="3576" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/Imagine/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Imagine/impl/qmldir" size="463" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/Material/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Material/qmldir" size="3665" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/Material/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Material/impl/qmldir" size="1116" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/Native/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Native/qmldir" size="315" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/Universal/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Universal/qmldir" size="3530" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/Universal/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/Universal/impl/qmldir" size="849" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/iOS/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/iOS/qmldir" size="3327" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/iOS/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/iOS/impl/qmldir" size="609" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/impl/qmldir" size="529" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/macOS/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/macOS/qmldir" size="2332" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Controls/macOS/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Controls/macOS/impl/qmldir" size="910" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Dialogs/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Dialogs/qmldir" size="276" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Dialogs/quickimpl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Dialogs/quickimpl/qmldir" size="3097" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Effects/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Effects/qmldir" size="254" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Layouts/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Layouts/qmldir" size="253" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/LocalStorage/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/LocalStorage/qmldir" size="230" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/NativeStyle/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/NativeStyle/qmldir" size="2399" reason="Qt QML datafile" tags="qml,copy" />
   <data_file name="PySide6/qml/QtQuick/NativeStyle/controls/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/NativeStyle/controls/qmldir" size="53" reason="Qt QML datafile" tags="qml,copy" />
   <data_file name="PySide6/qml/QtQuick/NativeStyle/util/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/NativeStyle/util/qmldir" size="53" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Particles/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Particles/qmldir" size="222" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Pdf/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Pdf/qmldir" size="732" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Scene2D/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Scene2D/qmldir" size="252" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Scene3D/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Scene3D/qmldir" size="249" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Shapes/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Shapes/qmldir" size="199" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Shapes/DesignHelpers/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Shapes/DesignHelpers/qmldir" size="315" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Templates/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Templates/qmldir" size="229" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Timeline/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Timeline/qmldir" size="248" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Timeline/BlendTrees/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Timeline/BlendTrees/qmldir" size="330" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/VectorImage/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VectorImage/qmldir" size="340" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/VectorImage/Helpers/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VectorImage/Helpers/qmldir" size="271" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/qmldir" size="882" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Components/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Components/qmldir" size="3742" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Core/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Core/qmldir" size="262" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Layouts/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Layouts/qmldir" size="251" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Plugins/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Plugins/qmldir" size="513" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Plugins/Hangul/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Plugins/Hangul/qmldir" size="301" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Plugins/OpenWNN/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Plugins/OpenWNN/qmldir" size="306" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Plugins/Pinyin/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Plugins/Pinyin/qmldir" size="301" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Plugins/TCIme/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Plugins/TCIme/qmldir" size="296" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Plugins/Thai/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Plugins/Thai/qmldir" size="291" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Settings/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Settings/qmldir" size="298" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Styles/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Styles/qmldir" size="1016" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Styles/Builtin/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Styles/Builtin/qmldir" size="270" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/Window/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Window/qmldir" size="205" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick/tooling/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/tooling/qmldir" size="567" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick3D/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/qmldir" size="260" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick3D/AssetUtils/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/AssetUtils/qmldir" size="286" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick3D/Effects/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/Effects/qmldir" size="995" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick3D/Helpers/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/Helpers/qmldir" size="779" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick3D/Helpers/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/Helpers/impl/qmldir" size="398" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick3D/ParticleEffects/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/ParticleEffects/qmldir" size="361" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick3D/Particles3D/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/Particles3D/qmldir" size="291" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick3D/Physics/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/Physics/qmldir" size="255" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick3D/Physics/Helpers/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/Physics/Helpers/qmldir" size="344" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick3D/SpatialAudio/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/SpatialAudio/qmldir" size="255" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick3D/Xr/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/Xr/qmldir" size="256" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Particles/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Particles/qmldir" size="234" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Pdf/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Pdf/qmldir" size="747" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Scene2D/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Scene2D/qmldir" size="266" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Scene3D/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Scene3D/qmldir" size="263" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Shapes/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Shapes/qmldir" size="211" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Shapes/DesignHelpers/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Shapes/DesignHelpers/qmldir" size="327" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Templates/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Templates/qmldir" size="241" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Timeline/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Timeline/qmldir" size="260" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Timeline/BlendTrees/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Timeline/BlendTrees/qmldir" size="342" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/VectorImage/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VectorImage/qmldir" size="352" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/VectorImage/Helpers/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VectorImage/Helpers/qmldir" size="283" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/qmldir" size="898" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Components/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Components/qmldir" size="3758" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Core/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Core/qmldir" size="278" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Layouts/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Layouts/qmldir" size="267" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Plugins/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Plugins/qmldir" size="527" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Plugins/Hangul/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Plugins/Hangul/qmldir" size="315" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Plugins/OpenWNN/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Plugins/OpenWNN/qmldir" size="320" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Plugins/Pinyin/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Plugins/Pinyin/qmldir" size="315" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Plugins/TCIme/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Plugins/TCIme/qmldir" size="310" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Plugins/Thai/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Plugins/Thai/qmldir" size="305" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Settings/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Settings/qmldir" size="314" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Styles/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Styles/qmldir" size="1032" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/VirtualKeyboard/Styles/Builtin/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/VirtualKeyboard/Styles/Builtin/qmldir" size="286" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/Window/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/Window/qmldir" size="219" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick/tooling/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick/tooling/qmldir" size="581" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick3D/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/qmldir" size="272" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick3D/AssetUtils/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/AssetUtils/qmldir" size="298" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick3D/Effects/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/Effects/qmldir" size="1007" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick3D/Helpers/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/Helpers/qmldir" size="793" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick3D/Helpers/impl/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/Helpers/impl/qmldir" size="410" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick3D/ParticleEffects/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/ParticleEffects/qmldir" size="373" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick3D/Particles3D/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/Particles3D/qmldir" size="303" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick3D/Physics/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/Physics/qmldir" size="267" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick3D/Physics/Helpers/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/Physics/Helpers/qmldir" size="358" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick3D/SpatialAudio/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/SpatialAudio/qmldir" size="267" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick3D/Xr/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/Xr/qmldir" size="268" reason="Qt QML datafile" tags="qml,copy" />
   <data_file name="PySide6/qml/QtQuick3D/lightmapviewer/ArcballController.qml" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/lightmapviewer/ArcballController.qml" size="3266" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick3D/lightmapviewer/ImageViewer.qml" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/lightmapviewer/ImageViewer.qml" size="5467" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick3D/lightmapviewer/LightmapViewer.qml" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/lightmapviewer/LightmapViewer.qml" size="11665" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick3D/lightmapviewer/ImageViewer.qml" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/lightmapviewer/ImageViewer.qml" size="5472" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick3D/lightmapviewer/LightmapViewer.qml" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/lightmapviewer/LightmapViewer.qml" size="11718" reason="Qt QML datafile" tags="qml,copy" />
   <data_file name="PySide6/qml/QtQuick3D/lightmapviewer/MeshViewer.qml" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/lightmapviewer/MeshViewer.qml" size="9909" reason="Qt QML datafile" tags="qml,copy" />
   <data_file name="PySide6/qml/QtQuick3D/lightmapviewer/OriginGizmo.qml" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/lightmapviewer/OriginGizmo.qml" size="15730" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick3D/lightmapviewer/SceneMetadataView.qml" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/lightmapviewer/SceneMetadataView.qml" size="2654" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtQuick3D/lightmapviewer/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/lightmapviewer/qmldir" size="377" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtRemoteObjects/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtRemoteObjects/qmldir" size="221" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtScxml/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtScxml/qmldir" size="211" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtSensors/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtSensors/qmldir" size="197" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtTest/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtTest/qmldir" size="385" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtTextToSpeech/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtTextToSpeech/qmldir" size="198" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtWebChannel/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtWebChannel/qmldir" size="198" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtWebEngine/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtWebEngine/qmldir" size="278" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtWebEngine/ControlsDelegates/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtWebEngine/ControlsDelegates/qmldir" size="1257" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtWebSockets/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtWebSockets/qmldir" size="199" reason="Qt QML datafile" tags="qml,copy" />
-  <data_file name="PySide6/qml/QtWebView/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtWebView/qmldir" size="237" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick3D/lightmapviewer/SceneMetadataView.qml" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/lightmapviewer/SceneMetadataView.qml" size="2686" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtQuick3D/lightmapviewer/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtQuick3D/lightmapviewer/qmldir" size="388" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtRemoteObjects/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtRemoteObjects/qmldir" size="233" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtScxml/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtScxml/qmldir" size="223" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtSensors/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtSensors/qmldir" size="209" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtTest/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtTest/qmldir" size="399" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtTextToSpeech/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtTextToSpeech/qmldir" size="210" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtWebChannel/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtWebChannel/qmldir" size="212" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtWebEngine/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtWebEngine/qmldir" size="291" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtWebEngine/ControlsDelegates/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtWebEngine/ControlsDelegates/qmldir" size="1272" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtWebSockets/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtWebSockets/qmldir" size="213" reason="Qt QML datafile" tags="qml,copy" />
+  <data_file name="PySide6/qml/QtWebView/qmldir" source="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtWebView/qmldir" size="249" reason="Qt QML datafile" tags="qml,copy" />
   <included_extension name="QtCore.so" dest_path="PySide6/QtCore.so" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtCore.abi3.so" package="PySide6" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="QtGui.so" dest_path="PySide6/QtGui.so" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtGui.abi3.so" package="PySide6" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="QtNetwork.so" dest_path="PySide6/QtNetwork.so" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/QtNetwork.abi3.so" package="PySide6" ignored="no" reason="used extension module" tags="copy" />
@@ -5184,6 +5194,7 @@
   <included_dll name="libqtqmlcoreplugin.dylib" dest_path="PySide6/qml/QtCore/libqtqmlcoreplugin.dylib" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtCore/libqtqmlcoreplugin.dylib" package="PySide6" ignored="no" reason="Qt QML plugin DLL" tags="copy" />
   <included_dll name="libdatavisualizationqmlplugin.dylib" dest_path="PySide6/qml/QtDataVisualization/libdatavisualizationqmlplugin.dylib" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtDataVisualization/libdatavisualizationqmlplugin.dylib" package="PySide6" ignored="no" reason="Qt QML plugin DLL" tags="copy" />
   <included_dll name="libgraphsplugin.dylib" dest_path="PySide6/qml/QtGraphs/libgraphsplugin.dylib" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtGraphs/libgraphsplugin.dylib" package="PySide6" ignored="no" reason="Qt QML plugin DLL" tags="copy" />
+  <included_dll name="libqtgraphs2dimplplugin.dylib" dest_path="PySide6/qml/QtGraphs2D/impl/libqtgraphs2dimplplugin.dylib" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtGraphs2D/impl/libqtgraphs2dimplplugin.dylib" package="PySide6" ignored="no" reason="Qt QML plugin DLL" tags="copy" />
   <included_dll name="libdeclarative_locationplugin.dylib" dest_path="PySide6/qml/QtLocation/libdeclarative_locationplugin.dylib" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtLocation/libdeclarative_locationplugin.dylib" package="PySide6" ignored="no" reason="Qt QML plugin DLL" tags="copy" />
   <included_dll name="libquickmultimediaplugin.dylib" dest_path="PySide6/qml/QtMultimedia/libquickmultimediaplugin.dylib" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtMultimedia/libquickmultimediaplugin.dylib" package="PySide6" ignored="no" reason="Qt QML plugin DLL" tags="copy" />
   <included_dll name="libqmlnetworkplugin.dylib" dest_path="PySide6/qml/QtNetwork/libqmlnetworkplugin.dylib" source_path="${sys.prefix}/lib/python3.15/site-packages/PySide6/Qt/qml/QtNetwork/libqmlnetworkplugin.dylib" package="PySide6" ignored="no" reason="Qt QML plugin DLL" tags="copy" />
@@ -5484,7 +5495,7 @@
     <option value="--update-check=never" />
     <option value="--report=compilation-report.xml" />
     <option value="--report-diffable" />
-    <option value="--report-user-provided=pipenv_hash=31a61d6714aab9ae1fbef8485121a4ba" />
+    <option value="--report-user-provided=pipenv_hash=c4986b840527e3938993fdf643931f7f" />
     <option value="--report-user-provided=case_hash=94d525d3b3d64cd7f83565aeaddcfe56" />
     <option value="--report-user-provided=case_version=1" />
     <option value="--devel-no-bytecode-to-compiled-fallback" />
@@ -5513,12 +5524,12 @@
     <plugin name="transformers" user_enabled="no" />
   </plugins>
   <distributions>
-    <distribution name="PySide6" version="6.12.0" installer="pip" />
-    <distribution name="PySide6_Addons" version="6.12.0" installer="pip" />
-    <distribution name="PySide6_Essentials" version="6.12.0" installer="pip" />
-    <distribution name="PySide6_Pdf" version="6.12.0.140" installer="pip" />
-    <distribution name="PySide6_WebEngine" version="6.12.0.140" installer="pip" />
-    <distribution name="shiboken6" version="6.12.0" installer="pip" />
+    <distribution name="PySide6" version="6.12.1" installer="pip" />
+    <distribution name="PySide6_Addons" version="6.12.1" installer="pip" />
+    <distribution name="PySide6_Essentials" version="6.12.1" installer="pip" />
+    <distribution name="PySide6_Pdf" version="6.12.1.140" installer="pip" />
+    <distribution name="PySide6_WebEngine" version="6.12.1.140" installer="pip" />
+    <distribution name="shiboken6" version="6.12.1" installer="pip" />
   </distributions>
   <python python_exe="${sys.prefix}/bin/python" python_flavor="CPython Official" python_version="3.15.0" os_name="Darwin" os_release="26.6.1" arch_name="arm64" filesystem_encoding="utf-8" gil="yes" free_threaded="no">
     <search_path>
@@ -5530,7 +5541,7 @@
     </search_path>
   </python>
   <user-data>
-    <pipenv_hash>31a61d6714aab9ae1fbef8485121a4ba</pipenv_hash>
+    <pipenv_hash>c4986b840527e3938993fdf643931f7f</pipenv_hash>
     <case_hash>94d525d3b3d64cd7f83565aeaddcfe56</case_hash>
     <case_version>1</case_version>
   </user-data>
