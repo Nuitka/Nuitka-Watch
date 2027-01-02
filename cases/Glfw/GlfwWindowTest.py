@@ -24,7 +24,12 @@ def main():
             raise RuntimeError("Failed to create GLFW window")
 
         try:
-            print("Window size:", "%sx%s" % glfw.get_window_size(window))
+            width, height = glfw.get_window_size(window)
+
+            if width <= 0 or height <= 0:
+                raise RuntimeError("Invalid GLFW window size: %sx%s" % (width, height))
+
+            print("Window size is valid")
         finally:
             glfw.destroy_window(window)
     finally:
