@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.5rc8" nuitka_commercial_version="5.11.0" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.5.2" nuitka_commercial_version="5.11.0" mode="standalone" completion="yes">
   <scons_environment c_compiler="Clang" the_cc_name="clang" the_compiler="clang" />
   <module name="__future__" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.10/__future__.py">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="6" merged_total="76" />
@@ -3059,7 +3059,7 @@
   </module>
   <module name="enum" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}/lib/python3.10/enum.py">
     <plugin-influence name="anti-bloat" influence="condition-used" condition="plugin(&quot;pyside6&quot;)" tags_used="plugin" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="30" merged_total="7663" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="30" merged_total="7653" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="1" reason="import" />
@@ -4421,9 +4421,9 @@
       <module_usage name="multiprocessing.context" finding="relative" line="16" reason="import fromlist" />
     </module_usages>
   </module>
-  <module name="multiprocessing-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; for compiled methods. Monkey patching &quot;multiprocessing.forkserver&quot; for main module pre-loading." source_path="${sys.real_prefix}/lib/python3.10/multiprocessing/multiprocessing-postLoad.py" internal="True">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="7" merged_total="267" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="5" merged_total="35" />
+  <module name="multiprocessing-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; for compiled methods. Forwarding the forkserver startup arguments." source_path="${sys.real_prefix}/lib/python3.10/multiprocessing/multiprocessing-postLoad.py" internal="True">
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="19" merged_total="607" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="17" merged_total="86" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="multiprocessing.forking" finding="not-found" line="2" reason="import" />
@@ -4433,7 +4433,7 @@
       <module_usage name="multiprocessing.spawn" finding="absolute" line="24" reason="import" />
       <module_usage name="__parents_main__" finding="fake" line="32" reason="import" />
       <module_usage name="multiprocessing.forkserver" finding="absolute" line="42" reason="import" />
-      <module_usage name="__parents_main__" finding="fake" line="52" reason="import" />
+      <module_usage name="ast" finding="absolute" line="45" reason="import" />
     </module_usages>
   </module>
   <module name="multiprocessing-preLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; load environment." source_path="${sys.real_prefix}/lib/python3.10/multiprocessing/multiprocessing-preLoad.py" internal="True">
@@ -7422,8 +7422,8 @@
     </module_usages>
   </module>
   <module name="pandas.compat.pickle_compat" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.10/site-packages/pandas/compat/pickle_compat.py" distribution="pandas">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="16" merged_total="954" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="16" merged_total="155" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="16" merged_total="942" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="16" merged_total="152" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="numpy" />
@@ -9693,8 +9693,8 @@
     </module_usages>
   </module>
   <module name="pandas.core.generic" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.10/site-packages/pandas/core/generic.py" distribution="pandas">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="267" merged_total="25756" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="267" merged_total="3606" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="267" merged_total="25766" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="267" merged_total="3608" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="numpy" />
@@ -15094,7 +15094,7 @@
     </module_usages>
   </module>
   <module name="tarfile" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.10/tarfile.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="50" merged_total="15022" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="50" merged_total="15002" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="40" reason="import" />
@@ -17354,7 +17354,6 @@
     <option value="--report-user-provided=pipenv_hash=3bed63d0c281ea9c2a989f88ab84be8a" />
     <option value="--report-user-provided=case_hash=41e6014fcdd5ee8a174c3819d359eb47" />
     <option value="--report-user-provided=case_version=1" />
-    <option value="--jobs=8" />
   </command_line>
   <plugins>
     <plugin name="anti-bloat" user_enabled="no" />

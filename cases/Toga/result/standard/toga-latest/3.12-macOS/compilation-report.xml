@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.5rc8" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.5.2" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
   <scons_environment c_compiler="Clang" the_cc_name="clang" the_compiler="clang" />
   <module name="__future__" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.12/__future__.py">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="6" merged_total="76" />
@@ -2848,7 +2848,7 @@
   </module>
   <module name="enum" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}/lib/python3.12/enum.py">
     <plugin-influence name="anti-bloat" influence="condition-used" condition="plugin(&quot;pyside6&quot;)" tags_used="plugin" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="63" merged_total="17326" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="63" merged_total="17332" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="1" reason="import" />
@@ -6835,9 +6835,9 @@
       <module_usage name="multiprocessing.context" finding="relative" line="16" reason="import fromlist" />
     </module_usages>
   </module>
-  <module name="multiprocessing-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; for compiled methods. Monkey patching &quot;multiprocessing.forkserver&quot; for main module pre-loading." source_path="${sys.real_prefix}/lib/python3.12/multiprocessing/multiprocessing-postLoad.py" internal="True">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="7" merged_total="267" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="5" merged_total="35" />
+  <module name="multiprocessing-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; for compiled methods. Forwarding the forkserver startup arguments." source_path="${sys.real_prefix}/lib/python3.12/multiprocessing/multiprocessing-postLoad.py" internal="True">
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="19" merged_total="607" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="17" merged_total="86" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="multiprocessing.forking" finding="not-found" line="2" reason="import" />
@@ -6847,7 +6847,7 @@
       <module_usage name="multiprocessing.spawn" finding="absolute" line="24" reason="import" />
       <module_usage name="__parents_main__" finding="fake" line="32" reason="import" />
       <module_usage name="multiprocessing.forkserver" finding="absolute" line="42" reason="import" />
-      <module_usage name="__parents_main__" finding="fake" line="52" reason="import" />
+      <module_usage name="ast" finding="absolute" line="45" reason="import" />
     </module_usages>
   </module>
   <module name="multiprocessing-preLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; load environment." source_path="${sys.real_prefix}/lib/python3.12/multiprocessing/multiprocessing-preLoad.py" internal="True">
@@ -8422,7 +8422,7 @@
     </module_usages>
   </module>
   <module name="tarfile" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}/lib/python3.12/tarfile.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="56" merged_total="17801" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="56" merged_total="17781" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="40" reason="import" />
@@ -8615,7 +8615,7 @@
       <module_usage name="travertino.constants" finding="absolute" line="3" reason="import" />
     </module_usages>
   </module>
-  <module name="toga.dialogs" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.12/site-packages/toga/dialogs.py" distribution="toga,toga-core">
+  <module name="toga.dialogs" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.12/site-packages/toga/dialogs.py" distribution="toga,toga-core">
     <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="10" merged_total="823" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="10" merged_total="245" />
     <code-generation-time time="volatile" />
@@ -8638,7 +8638,8 @@
       <module_usage name="collections.abc" finding="absolute" line="5" reason="import" />
       <module_usage name="pathlib" finding="absolute" line="6" reason="import" />
       <module_usage name="toga" finding="absolute" line="9" reason="import" />
-      <module_usage name="toga.dialogs" finding="absolute" line="10" reason="import" />
+      <module_usage name="toga" finding="absolute" line="10" reason="import" />
+      <module_usage name="toga.dialogs" finding="relative" line="10" reason="import fromlist" />
       <module_usage name="toga.window" finding="absolute" line="11" reason="import" />
       <module_usage name="toga.dialogs" finding="absolute" line="425" reason="import" />
     </module_usages>
@@ -8726,7 +8727,6 @@
       <module_usage name="toga.app" finding="absolute" line="110" reason="import" />
       <module_usage name="toga.app" finding="absolute" line="141" reason="import" />
       <module_usage name="toga.app" finding="absolute" line="148" reason="import" />
-      <module_usage name="toga.platform" finding="absolute" line="179" reason="import" />
     </module_usages>
   </module>
   <module name="toga.images" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}/lib/python3.12/site-packages/toga/images.py" distribution="toga,toga-core">
@@ -9258,7 +9258,8 @@
       <module_usage name="collections.abc" finding="absolute" line="4" reason="import" />
       <module_usage name="typing" finding="absolute" line="5" reason="import" />
       <module_usage name="toga" finding="absolute" line="7" reason="import" />
-      <module_usage name="toga.dialogs" finding="absolute" line="8" reason="import" />
+      <module_usage name="toga" finding="absolute" line="8" reason="import" />
+      <module_usage name="toga.dialogs" finding="relative" line="8" reason="import fromlist" />
       <module_usage name="toga.command" finding="absolute" line="9" reason="import" />
       <module_usage name="toga.constants" finding="absolute" line="10" reason="import" />
       <module_usage name="toga.constants.WindowState" finding="not-found" line="10" reason="import fromlist" />
