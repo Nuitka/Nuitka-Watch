@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.5rc7" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.5.2" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
   <scons_environment c_compiler="MSVC" the_cc_name="cl" the_compiler="cl" />
   <module name="__future__" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\__future__.py">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="8" merged_total="78" />
@@ -620,6 +620,8 @@
       <module_usage name="itertools" finding="absolute" line="14" reason="import" />
       <module_usage name="tokenize" finding="absolute" line="15" reason="import" />
       <module_usage name="_pyrepl.fancycompleter" finding="relative" line="16" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="251" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="310" reason="import" />
     </module_usages>
   </module>
   <module name="_pyrepl._threading_handler" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_pyrepl\_threading_handler.py">
@@ -1078,7 +1080,7 @@
     </module_usages>
   </module>
   <module name="argparse" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\argparse.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="55" merged_total="23438" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="55" merged_total="23375" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="os" finding="absolute" line="89" reason="import" />
@@ -2159,6 +2161,9 @@
     <module_usages>
       <module_usage name="importlib.resources" finding="absolute" line="7" reason="import" />
       <module_usage name="typing" finding="absolute" line="8" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="21" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="28" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="34" reason="import" />
     </module_usages>
   </module>
   <module name="dateutil._version" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\dateutil\_version.py" distribution="python-dateutil">
@@ -3595,7 +3600,7 @@
   </module>
   <module name="enum" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\enum.py">
     <plugin-influence name="anti-bloat" influence="condition-used" condition="plugin(&quot;pyside6&quot;)" tags_used="plugin" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="59" merged_total="18373" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="59" merged_total="18379" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="1" reason="import" />
@@ -4969,7 +4974,7 @@
       <module_usage name="multiprocessing.context" finding="relative" line="16" reason="import fromlist" />
     </module_usages>
   </module>
-  <module name="multiprocessing-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; for compiled methods. Monkey patching &quot;multiprocessing.forkserver&quot; for main module pre-loading." source_path="${sys.real_prefix}\Lib\multiprocessing\multiprocessing-postLoad.py" internal="True">
+  <module name="multiprocessing-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; for compiled methods. Forwarding the forkserver startup arguments." source_path="${sys.real_prefix}\Lib\multiprocessing\multiprocessing-postLoad.py" internal="True">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="6" merged_total="145" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="3" merged_total="18" />
     <code-generation-time time="volatile" />
@@ -7942,7 +7947,7 @@
     </module_usages>
   </module>
   <module name="os" kind="UncompiledPythonModule" usage="import" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\os.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="30" merged_total="6037" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="30" merged_total="6034" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="abc" finding="absolute" line="25" reason="import" />
@@ -8701,8 +8706,8 @@
     </module_usages>
   </module>
   <module name="pandas.compat.pickle_compat" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\pandas\compat\pickle_compat.py" distribution="pandas">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="14" merged_total="487" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="118" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="14" merged_total="481" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="115" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="numpy" />
@@ -14112,6 +14117,7 @@
       <module_usage name="PyQt5.QtWidgets" finding="not-found" line="148" reason="import" />
       <module_usage name="PyQt4.QtGui" finding="not-found" line="150" reason="import" />
       <module_usage name="ctypes.wintypes" finding="absolute" line="350" reason="import" />
+      <module_usage name="ctypes" finding="absolute" line="365" reason="import" />
       <module_usage name="AppKit" finding="not-found" line="569" reason="import" />
       <module_usage name="Foundation" finding="not-found" line="570" reason="import" />
       <module_usage name="qtpy" finding="not-found" line="591" reason="import" />
@@ -15875,6 +15881,7 @@
       <module_usage name="collections.namedtuple" finding="not-found" line="3" reason="import fromlist" />
       <module_usage name="functools" finding="absolute" line="4" reason="import" />
       <module_usage name="importlib" finding="absolute" line="5" reason="import" />
+      <module_usage name="importlib.util" finding="absolute" line="6" reason="import" />
       <module_usage name="importlib.machinery" finding="absolute" line="7" reason="import" />
       <module_usage name="os" finding="absolute" line="8" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="9" reason="import" />
@@ -16411,6 +16418,9 @@
       <module_usage name="ntpath" finding="absolute" line="413" reason="import" />
       <module_usage name="importlib.util" finding="absolute" line="419" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="547" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="869" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="1180" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="1309" reason="import" />
       <module_usage name="io" finding="absolute" line="2253" reason="import" />
       <module_usage name="http.server" finding="absolute" line="2344" reason="import" />
       <module_usage name="email.message" finding="absolute" line="2345" reason="import" />
@@ -16832,7 +16842,7 @@
     </module_usages>
   </module>
   <module name="subprocess" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\subprocess.py">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="54" merged_total="14889" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="54" merged_total="14826" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="builtins" finding="absolute" line="43" reason="import" />
@@ -16897,7 +16907,7 @@
     </module_usages>
   </module>
   <module name="tarfile" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\tarfile.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="61" merged_total="19557" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="61" merged_total="19537" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="38" reason="import" />
@@ -17863,11 +17873,17 @@
     </module_usages>
   </module>
   <module name="zoneinfo._common" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\zoneinfo\_common.py">
+    <plugin-influence name="implicit-imports" influence="condition-used" condition="has_module(&quot;tzdata.zoneinfo&quot;)" tags_used="has_module" result="true" />
     <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="28" merged_total="844" />
     <optimization-time pass="2" time="volatile" />
+    <distribution-usages>
+      <distribution-usage name="tzdata" />
+    </distribution-usages>
     <module_usages>
       <module_usage name="struct" finding="absolute" line="1" reason="import" />
       <module_usage name="importlib.resources" finding="absolute" line="5" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="12" reason="import" />
+      <module_usage name="tzdata.zoneinfo" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
     </module_usages>
   </module>
   <module name="zoneinfo._tzpath" kind="UncompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\zoneinfo\_tzpath.py">
@@ -17886,6 +17902,7 @@
       <module_usage name="ntpath" finding="absolute" line="93" reason="import" />
       <module_usage name="importlib.resources" finding="absolute" line="127" reason="import" />
       <module_usage name="tzdata" finding="absolute" line="134" reason="importlib.resources.files call" />
+      <module_usage name="importlib.resources" finding="absolute" line="134" reason="import" />
     </module_usages>
   </module>
   <module name="zoneinfo._zoneinfo" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\zoneinfo\_zoneinfo.py">
@@ -17918,6 +17935,7 @@
   <data_file name="pandas\io\formats\templates\latex_table.tpl" source="${sys.prefix}\Lib\site-packages\pandas\io\formats\templates\latex_table.tpl" size="2221" reason="package data directory 'templates' for 'pandas.io.formats'" tags="config,copy,data-dir-contents" />
   <data_file name="pandas\io\formats\templates\string.tpl" source="${sys.prefix}\Lib\site-packages\pandas\io\formats\templates\string.tpl" size="344" reason="package data directory 'templates' for 'pandas.io.formats'" tags="config,copy,data-dir-contents" />
   <data_file name="pandas\io\formats\templates\typst.tpl" source="${sys.prefix}\Lib\site-packages\pandas\io\formats\templates\typst.tpl" size="410" reason="package data directory 'templates' for 'pandas.io.formats'" tags="config,copy,data-dir-contents" />
+  <data_file name="tzdata\zones" source="${sys.prefix}\Lib\site-packages\tzdata\zones" size="9102" reason="package data for 'tzdata'" tags="config,copy" />
   <data_file name="tzdata\zoneinfo\CET" source="${sys.prefix}\Lib\site-packages\tzdata\zoneinfo\CET" size="1103" reason="package data directory '.' for 'tzdata.zoneinfo'" tags="config,copy,data-dir-contents" />
   <data_file name="tzdata\zoneinfo\CST6CDT" source="${sys.prefix}\Lib\site-packages\tzdata\zoneinfo\CST6CDT" size="922" reason="package data directory '.' for 'tzdata.zoneinfo'" tags="config,copy,data-dir-contents" />
   <data_file name="tzdata\zoneinfo\Cuba" source="${sys.prefix}\Lib\site-packages\tzdata\zoneinfo\Cuba" size="1369" reason="package data directory '.' for 'tzdata.zoneinfo'" tags="config,copy,data-dir-contents" />

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.5rc7" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.5.2" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
   <scons_environment c_compiler="MSVC" the_cc_name="cl" the_compiler="cl" />
   <module name="__future__" kind="UncompiledPythonModule" usage="import" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\__future__.py">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="8" merged_total="78" />
@@ -544,6 +544,8 @@
       <module_usage name="dataclasses" finding="absolute" line="9" reason="import" />
       <module_usage name="itertools" finding="absolute" line="10" reason="import" />
       <module_usage name="tokenize" finding="absolute" line="11" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="120" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="173" reason="import" />
     </module_usages>
   </module>
   <module name="_pyrepl._threading_handler" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_pyrepl\_threading_handler.py">
@@ -2475,7 +2477,7 @@
   </module>
   <module name="enum" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\enum.py">
     <plugin-influence name="anti-bloat" influence="condition-used" condition="plugin(&quot;pyside6&quot;)" tags_used="plugin" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="56" merged_total="17909" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="56" merged_total="17915" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="1" reason="import" />
@@ -3480,6 +3482,7 @@
       <module_usage name="collections.namedtuple" finding="not-found" line="3" reason="import fromlist" />
       <module_usage name="functools" finding="absolute" line="4" reason="import" />
       <module_usage name="importlib" finding="absolute" line="5" reason="import" />
+      <module_usage name="importlib.util" finding="absolute" line="6" reason="import" />
       <module_usage name="importlib.machinery" finding="absolute" line="7" reason="import" />
       <module_usage name="os" finding="absolute" line="8" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="9" reason="import" />
@@ -3664,7 +3667,8 @@
       <module_usage name="re" finding="absolute" line="5" reason="import" />
       <module_usage name="re.Pattern" finding="not-found" line="5" reason="import fromlist" />
       <module_usage name="typing" finding="absolute" line="6" reason="import" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="14" reason="import" />
+      <module_usage name="pydantic_core" finding="absolute" line="14" reason="import" />
+      <module_usage name="pydantic_core.core_schema" finding="relative" line="14" reason="import fromlist" />
       <module_usage name="typing_extensions" finding="absolute" line="15" reason="import" />
       <module_usage name="pydantic.aliases" finding="relative" line="17" reason="import" />
       <module_usage name="pydantic.config" finding="relative" line="18" reason="import" />
@@ -3700,7 +3704,6 @@
       <module_usage name="pydantic_core" finding="absolute" line="7" reason="import" />
       <module_usage name="pydantic_core.CoreSchema" finding="not-found" line="7" reason="import fromlist" />
       <module_usage name="pydantic_core.core_schema" finding="relative" line="7" reason="import fromlist" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="7" reason="import" />
       <module_usage name="typing_extensions" finding="absolute" line="8" reason="import" />
       <module_usage name="typing_inspection" finding="absolute" line="9" reason="import" />
       <module_usage name="typing_inspection.typing_objects" finding="relative" line="9" reason="import fromlist" />
@@ -3739,7 +3742,6 @@
       <module_usage name="pydantic_core.SchemaSerializer" finding="not-found" line="14" reason="import fromlist" />
       <module_usage name="pydantic_core.SchemaValidator" finding="not-found" line="14" reason="import fromlist" />
       <module_usage name="pydantic_core.core_schema" finding="relative" line="14" reason="import fromlist" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="14" reason="import" />
       <module_usage name="typing_extensions" finding="absolute" line="20" reason="import" />
       <module_usage name="pydantic.errors" finding="relative" line="22" reason="import" />
       <module_usage name="pydantic.fields" finding="relative" line="23" reason="import" />
@@ -3781,7 +3783,6 @@
       <module_usage name="pydantic_core.PydanticUndefined" finding="not-found" line="15" reason="import fromlist" />
       <module_usage name="pydantic_core.PydanticUndefinedType" finding="not-found" line="15" reason="import fromlist" />
       <module_usage name="pydantic_core.core_schema" finding="relative" line="15" reason="import fromlist" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="15" reason="import" />
       <module_usage name="typing_extensions" finding="absolute" line="16" reason="import" />
       <module_usage name="pydantic.errors" finding="relative" line="18" reason="import" />
       <module_usage name="pydantic._internal._core_utils" finding="relative" line="19" reason="import" />
@@ -3807,7 +3808,6 @@
       <module_usage name="pydantic_core" finding="absolute" line="6" reason="import" />
       <module_usage name="pydantic_core.CoreSchema" finding="not-found" line="6" reason="import fromlist" />
       <module_usage name="pydantic_core.core_schema" finding="relative" line="6" reason="import fromlist" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="6" reason="import" />
       <module_usage name="pydantic.errors" finding="relative" line="8" reason="import" />
       <module_usage name="pydantic._internal" finding="absolute" line="9" reason="import" />
       <module_usage name="pydantic._internal._core_utils" finding="relative" line="9" reason="import fromlist" />
@@ -3881,8 +3881,8 @@
     </module_usages>
   </module>
   <module name="pydantic._internal._generate_schema" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\pydantic\_internal\_generate_schema.py" distribution="pydantic">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="73" merged_total="21159" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="58" merged_total="2915" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="73" merged_total="21189" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="58" merged_total="2920" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="typing_extensions" />
@@ -3928,7 +3928,6 @@
       <module_usage name="pydantic_core.Url" finding="not-found" line="43" reason="import fromlist" />
       <module_usage name="pydantic_core.core_schema" finding="relative" line="43" reason="import fromlist" />
       <module_usage name="pydantic_core.to_jsonable_python" finding="not-found" line="43" reason="import fromlist" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="43" reason="import" />
       <module_usage name="typing_extensions" finding="absolute" line="54" reason="import" />
       <module_usage name="typing_inspection" finding="absolute" line="55" reason="import" />
       <module_usage name="typing_inspection.typing_objects" finding="relative" line="55" reason="import fromlist" />
@@ -4061,7 +4060,8 @@
       <module_usage name="pydantic_core.PydanticCustomError" finding="not-found" line="9" reason="import fromlist" />
       <module_usage name="pydantic_core.ValidationError" finding="not-found" line="9" reason="import fromlist" />
       <module_usage name="pydantic_core.to_jsonable_python" finding="not-found" line="9" reason="import fromlist" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="10" reason="import" />
+      <module_usage name="pydantic_core" finding="absolute" line="10" reason="import" />
+      <module_usage name="pydantic_core.core_schema" finding="relative" line="10" reason="import fromlist" />
       <module_usage name="pydantic._internal._fields" finding="relative" line="12" reason="import" />
       <module_usage name="pydantic._internal._import_utils" finding="relative" line="13" reason="import" />
       <module_usage name="annotated_types" finding="absolute" line="126" reason="import" />
@@ -4201,7 +4201,8 @@
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="3" reason="import" />
       <module_usage name="typing" finding="absolute" line="5" reason="import" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="7" reason="import" />
+      <module_usage name="pydantic_core" finding="absolute" line="7" reason="import" />
+      <module_usage name="pydantic_core.core_schema" finding="relative" line="7" reason="import fromlist" />
       <module_usage name="pydantic.annotated_handlers" finding="relative" line="9" reason="import" />
     </module_usages>
   </module>
@@ -4221,7 +4222,6 @@
       <module_usage name="pydantic_core" finding="absolute" line="8" reason="import" />
       <module_usage name="pydantic_core.PydanticOmit" finding="not-found" line="8" reason="import fromlist" />
       <module_usage name="pydantic_core.core_schema" finding="relative" line="8" reason="import fromlist" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="8" reason="import" />
     </module_usages>
   </module>
   <module name="pydantic._internal._signature" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\pydantic\_internal\_signature.py" distribution="pydantic">
@@ -4343,7 +4343,6 @@
       <module_usage name="pydantic_core.PydanticCustomError" finding="not-found" line="20" reason="import fromlist" />
       <module_usage name="pydantic_core.PydanticKnownError" finding="not-found" line="20" reason="import fromlist" />
       <module_usage name="pydantic_core.core_schema" finding="relative" line="20" reason="import fromlist" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="20" reason="import" />
       <module_usage name="typing_extensions" finding="absolute" line="21" reason="import" />
       <module_usage name="typing_inspection" finding="absolute" line="22" reason="import" />
       <module_usage name="typing_inspection.typing_objects" finding="relative" line="22" reason="import fromlist" />
@@ -4401,7 +4400,8 @@
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="3" reason="import" />
       <module_usage name="typing" finding="absolute" line="5" reason="import" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="7" reason="import" />
+      <module_usage name="pydantic_core" finding="absolute" line="7" reason="import" />
+      <module_usage name="pydantic_core.core_schema" finding="relative" line="7" reason="import fromlist" />
     </module_usages>
   </module>
   <module name="pydantic.class_validators" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\pydantic\class_validators.py" distribution="pydantic">
@@ -4429,7 +4429,6 @@
       <module_usage name="pydantic_core.CoreSchema" finding="not-found" line="20" reason="import fromlist" />
       <module_usage name="pydantic_core.PydanticCustomError" finding="not-found" line="20" reason="import fromlist" />
       <module_usage name="pydantic_core.core_schema" finding="relative" line="20" reason="import fromlist" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="20" reason="import" />
       <module_usage name="typing_extensions" finding="absolute" line="21" reason="import" />
       <module_usage name="pydantic._internal" finding="relative" line="23" reason="import" />
       <module_usage name="pydantic._internal._repr" finding="relative" line="23" reason="import fromlist" />
@@ -4670,7 +4669,8 @@
       <module_usage name="typing_inspection" finding="absolute" line="20" reason="import" />
       <module_usage name="typing_inspection.typing_objects" finding="relative" line="20" reason="import fromlist" />
       <module_usage name="typing_inspection.introspection" finding="absolute" line="21" reason="import" />
-      <module_usage name="pydantic.types" finding="absolute" line="23" reason="import" />
+      <module_usage name="pydantic" finding="absolute" line="23" reason="import" />
+      <module_usage name="pydantic.types" finding="relative" line="23" reason="import fromlist" />
       <module_usage name="pydantic._internal" finding="relative" line="24" reason="import" />
       <module_usage name="pydantic._internal._decorators" finding="relative" line="24" reason="import fromlist" />
       <module_usage name="pydantic._internal._fields" finding="relative" line="24" reason="import fromlist" />
@@ -4706,7 +4706,6 @@
       <module_usage name="pydantic_core" finding="absolute" line="11" reason="import" />
       <module_usage name="pydantic_core.PydanticUndefined" finding="not-found" line="11" reason="import fromlist" />
       <module_usage name="pydantic_core.core_schema" finding="relative" line="11" reason="import fromlist" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="11" reason="import" />
       <module_usage name="typing_extensions" finding="absolute" line="12" reason="import" />
       <module_usage name="pydantic._internal" finding="relative" line="14" reason="import" />
       <module_usage name="pydantic._internal._decorators" finding="relative" line="14" reason="import fromlist" />
@@ -4764,7 +4763,6 @@
       <module_usage name="pydantic_core.PydanticOmit" finding="not-found" line="40" reason="import fromlist" />
       <module_usage name="pydantic_core.core_schema" finding="relative" line="40" reason="import fromlist" />
       <module_usage name="pydantic_core.to_jsonable_python" finding="not-found" line="40" reason="import fromlist" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="40" reason="import" />
       <module_usage name="pydantic_core.core_schema" finding="absolute" line="41" reason="import" />
       <module_usage name="typing_extensions" finding="absolute" line="42" reason="import" />
       <module_usage name="typing_inspection.introspection" finding="absolute" line="43" reason="import" />
@@ -4886,8 +4884,8 @@
     </module_usages>
   </module>
   <module name="pydantic.networks" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\pydantic\networks.py" distribution="pydantic">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="35" merged_total="6719" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="822" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="35" merged_total="6731" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="824" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="pydantic_core" />
@@ -4908,7 +4906,6 @@
       <module_usage name="pydantic_core.PydanticSerializationUnexpectedValue" finding="not-found" line="13" reason="import fromlist" />
       <module_usage name="pydantic_core.SchemaSerializer" finding="not-found" line="13" reason="import fromlist" />
       <module_usage name="pydantic_core.core_schema" finding="relative" line="13" reason="import fromlist" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="13" reason="import" />
       <module_usage name="pydantic_core" finding="absolute" line="20" reason="import" />
       <module_usage name="pydantic_core.MultiHostUrl" finding="not-found" line="20" reason="import fromlist" />
       <module_usage name="pydantic_core" finding="absolute" line="21" reason="import" />
@@ -4923,6 +4920,7 @@
       <module_usage name="pydantic.json_schema" finding="relative" line="29" reason="import" />
       <module_usage name="pydantic.type_adapter" finding="relative" line="30" reason="import" />
       <module_usage name="email_validator" finding="not-found" line="966" reason="import" />
+      <module_usage name="importlib.metadata" finding="absolute" line="969" reason="import" />
     </module_usages>
   </module>
   <module name="pydantic.parse" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\pydantic\parse.py" distribution="pydantic">
@@ -5059,8 +5057,8 @@
     </module_usages>
   </module>
   <module name="pydantic.types" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\pydantic\types.py" distribution="pydantic">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="19" merged_total="7836" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="19" merged_total="1099" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="19" merged_total="7851" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="19" merged_total="1102" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="annotated-types" />
@@ -5093,7 +5091,6 @@
       <module_usage name="pydantic_core.PydanticCustomError" finding="not-found" line="31" reason="import fromlist" />
       <module_usage name="pydantic_core.SchemaSerializer" finding="not-found" line="31" reason="import fromlist" />
       <module_usage name="pydantic_core.core_schema" finding="relative" line="31" reason="import fromlist" />
-      <module_usage name="pydantic_core.core_schema" finding="absolute" line="31" reason="import" />
       <module_usage name="typing_extensions" finding="absolute" line="32" reason="import" />
       <module_usage name="pydantic._internal" finding="relative" line="34" reason="import" />
       <module_usage name="pydantic._internal._fields" finding="relative" line="34" reason="import fromlist" />
@@ -5216,8 +5213,8 @@
     </module_usages>
   </module>
   <module name="pydantic.v1.dataclasses" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\pydantic\v1\dataclasses.py" distribution="pydantic">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="16" merged_total="2988" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="15" merged_total="397" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="16" merged_total="2983" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="396" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="typing_extensions" />
@@ -6140,7 +6137,7 @@
     </module_usages>
   </module>
   <module name="tarfile" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\tarfile.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="61" merged_total="19124" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="61" merged_total="19104" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="39" reason="import" />
@@ -6715,11 +6712,13 @@
     </module_usages>
   </module>
   <module name="zoneinfo._common" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\zoneinfo\_common.py">
+    <plugin-influence name="implicit-imports" influence="condition-used" condition="has_module(&quot;tzdata.zoneinfo&quot;)" tags_used="has_module" result="false" />
     <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="27" merged_total="843" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="struct" finding="absolute" line="1" reason="import" />
       <module_usage name="importlib.resources" finding="absolute" line="5" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="12" reason="import" />
     </module_usages>
   </module>
   <module name="zoneinfo._tzpath" kind="UncompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\zoneinfo\_tzpath.py">
@@ -6735,6 +6734,7 @@
       <module_usage name="ntpath" finding="absolute" line="86" reason="import" />
       <module_usage name="importlib.resources" finding="absolute" line="120" reason="import" />
       <module_usage name="tzdata" finding="not-found" line="127" reason="importlib.resources.files call" />
+      <module_usage name="importlib.resources" finding="absolute" line="127" reason="import" />
     </module_usages>
   </module>
   <module name="zoneinfo._zoneinfo" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\zoneinfo\_zoneinfo.py">

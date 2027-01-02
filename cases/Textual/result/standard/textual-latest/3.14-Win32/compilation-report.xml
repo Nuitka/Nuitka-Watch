@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.5rc7" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.5.2" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
   <scons_environment c_compiler="MSVC" the_cc_name="cl" the_compiler="cl" />
   <module name="__future__" kind="UncompiledPythonModule" usage="import" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\__future__.py">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="8" merged_total="78" />
@@ -607,6 +607,8 @@
       <module_usage name="dataclasses" finding="absolute" line="9" reason="import" />
       <module_usage name="itertools" finding="absolute" line="10" reason="import" />
       <module_usage name="tokenize" finding="absolute" line="11" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="120" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="173" reason="import" />
     </module_usages>
   </module>
   <module name="_pyrepl._threading_handler" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_pyrepl\_threading_handler.py">
@@ -3252,7 +3254,7 @@
   </module>
   <module name="enum" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\enum.py">
     <plugin-influence name="anti-bloat" influence="condition-used" condition="plugin(&quot;pyside6&quot;)" tags_used="plugin" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="56" merged_total="17909" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="56" merged_total="17915" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="1" reason="import" />
@@ -4916,7 +4918,7 @@
       <module_usage name="multiprocessing.context" finding="relative" line="16" reason="import fromlist" />
     </module_usages>
   </module>
-  <module name="multiprocessing-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; for compiled methods. Monkey patching &quot;multiprocessing.forkserver&quot; for main module pre-loading." source_path="${sys.real_prefix}\Lib\multiprocessing\multiprocessing-postLoad.py" internal="True">
+  <module name="multiprocessing-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; for compiled methods. Forwarding the forkserver startup arguments." source_path="${sys.real_prefix}\Lib\multiprocessing\multiprocessing-postLoad.py" internal="True">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="6" merged_total="145" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="3" merged_total="18" />
     <code-generation-time time="volatile" />
@@ -5564,6 +5566,7 @@
       <module_usage name="collections.namedtuple" finding="not-found" line="3" reason="import fromlist" />
       <module_usage name="functools" finding="absolute" line="4" reason="import" />
       <module_usage name="importlib" finding="absolute" line="5" reason="import" />
+      <module_usage name="importlib.util" finding="absolute" line="6" reason="import" />
       <module_usage name="importlib.machinery" finding="absolute" line="7" reason="import" />
       <module_usage name="os" finding="absolute" line="8" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="9" reason="import" />
@@ -5815,6 +5818,9 @@
       <module_usage name="ntpath" finding="absolute" line="478" reason="import" />
       <module_usage name="importlib.util" finding="absolute" line="484" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="574" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="903" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="1214" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="1342" reason="import" />
       <module_usage name="textwrap" finding="absolute" line="1815" reason="import" />
       <module_usage name="io" finding="absolute" line="2285" reason="import" />
       <module_usage name="http.server" finding="absolute" line="2376" reason="import" />
@@ -7821,7 +7827,7 @@
     </module_usages>
   </module>
   <module name="pygments.lexers.pascal" kind="CompiledPythonModule" usage="plugin:implicit-imports" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\pygments\lexers\pascal.py" distribution="Pygments">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="62" merged_total="1584" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="62" merged_total="1673" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="43" merged_total="309" />
     <code-generation-time time="volatile" />
     <module_usages>
@@ -10066,8 +10072,7 @@
     </module_usages>
   </module>
   <module name="rich.jupyter" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\rich\jupyter.py" distribution="rich">
-    <plugin-influence name="anti-bloat" influence="condition-used" condition="not use_ipython" tags_used="use_ipython" result="true" />
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="13" merged_total="1449" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="13" merged_total="1281" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="typing" finding="absolute" line="1" reason="import" />
@@ -10884,7 +10889,7 @@
     </module_usages>
   </module>
   <module name="tarfile" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\tarfile.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="61" merged_total="19124" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="61" merged_total="19104" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="39" reason="import" />
@@ -11285,8 +11290,8 @@
     </module_usages>
   </module>
   <module name="textual._on" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\textual\_on.py" distribution="textual">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="11" merged_total="435" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="10" merged_total="83" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="11" merged_total="429" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="10" merged_total="81" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="1" reason="import" />
@@ -12929,7 +12934,7 @@
     </module_usages>
   </module>
   <module name="textual.message_pump" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\textual\message_pump.py" distribution="textual">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="62" merged_total="6809" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="62" merged_total="6888" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="62" merged_total="794" />
     <code-generation-time time="volatile" />
     <module_usages>
@@ -13027,8 +13032,8 @@
     </module_usages>
   </module>
   <module name="textual.reactive" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\textual\reactive.py" distribution="textual">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="25" merged_total="3591" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="25" merged_total="482" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="25" merged_total="3571" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="25" merged_total="478" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="rich" />

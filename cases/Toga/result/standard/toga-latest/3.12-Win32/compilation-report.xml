@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.5rc7" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.5.2" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
   <scons_environment c_compiler="MSVC" the_cc_name="cl" the_compiler="cl" />
   <module name="PIL" kind="CompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\PIL\__init__.py" distribution="pillow">
     <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="11" merged_total="130" />
@@ -1124,8 +1124,8 @@
     </module_usages>
   </module>
   <module name="PIL.TiffImagePlugin" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\PIL\TiffImagePlugin.py" distribution="pillow">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="115" merged_total="12351" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="106" merged_total="1995" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="115" merged_total="12339" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="105" merged_total="1992" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="41" reason="import" />
@@ -1330,6 +1330,10 @@
     </module_usages>
   </module>
   <module name="WebView2" kind="CompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\WebView2\__init__.py" distribution="dotnet-WebView2.WinForms">
+    <plugin-influence name="data-files" influence="condition-used" condition="win32" tags_used="win32" result="true" />
+    <plugin-influence name="dll-files" influence="condition-used" condition="win32 and arch_x86" tags_used="win32,arch_x86" result="false" />
+    <plugin-influence name="dll-files" influence="condition-used" condition="win32 and arch_amd64" tags_used="win32,arch_amd64" result="true" />
+    <plugin-influence name="dll-files" influence="condition-used" condition="win32 and arch_arm64" tags_used="win32,arch_arm64" result="false" />
     <optimization-time pass="1" time="volatile" micro_passes="3" />
     <optimization-time pass="2" time="volatile" micro_passes="1" />
     <code-generation-time time="volatile" />
@@ -4470,7 +4474,7 @@
   </module>
   <module name="enum" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\enum.py">
     <plugin-influence name="anti-bloat" influence="condition-used" condition="plugin(&quot;pyside6&quot;)" tags_used="plugin" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="63" merged_total="17045" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="63" merged_total="17051" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="1" reason="import" />
@@ -5291,7 +5295,7 @@
       <module_usage name="multiprocessing.context" finding="relative" line="16" reason="import fromlist" />
     </module_usages>
   </module>
-  <module name="multiprocessing-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; for compiled methods. Monkey patching &quot;multiprocessing.forkserver&quot; for main module pre-loading." source_path="${sys.real_prefix}\Lib\multiprocessing\multiprocessing-postLoad.py" internal="True">
+  <module name="multiprocessing-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; for compiled methods. Forwarding the forkserver startup arguments." source_path="${sys.real_prefix}\Lib\multiprocessing\multiprocessing-postLoad.py" internal="True">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="6" merged_total="143" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="3" merged_total="18" />
     <code-generation-time time="volatile" />
@@ -5894,6 +5898,7 @@
       <module_usage name="collections.namedtuple" finding="not-found" line="3" reason="import fromlist" />
       <module_usage name="functools" finding="absolute" line="4" reason="import" />
       <module_usage name="importlib" finding="absolute" line="5" reason="import" />
+      <module_usage name="importlib.util" finding="absolute" line="6" reason="import" />
       <module_usage name="importlib.machinery" finding="absolute" line="7" reason="import" />
       <module_usage name="os" finding="absolute" line="8" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="9" reason="import" />
@@ -6628,7 +6633,7 @@
     </module_usages>
   </module>
   <module name="tarfile" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\tarfile.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="56" merged_total="17648" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="56" merged_total="17628" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="40" reason="import" />
@@ -6773,12 +6778,13 @@
       <module_usage name="toga.platform" finding="absolute" line="21" reason="import" />
       <module_usage name="toga.statusicons" finding="absolute" line="22" reason="import" />
       <module_usage name="toga.window" finding="absolute" line="23" reason="import" />
+      <module_usage name="importlib.metadata" finding="absolute" line="256" reason="import" />
       <module_usage name="importlib.metadata" finding="absolute" line="262" reason="import" />
       <module_usage name="toga.hardware.camera" finding="relative" line="724" reason="import" />
       <module_usage name="toga.hardware.location" finding="relative" line="748" reason="import" />
     </module_usages>
   </module>
-  <module name="toga.colors" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\toga\colors.py" distribution="toga,toga-core">
+  <module name="toga.colors" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\toga\colors.py" distribution="toga,toga-core">
     <optimization-time pass="1" time="volatile" micro_passes="2" max_branch_merge="3" merged_total="6" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="3" merged_total="3" />
     <code-generation-time time="volatile" />
@@ -6817,7 +6823,7 @@
       <module_usage name="travertino.constants" finding="absolute" line="3" reason="import" />
     </module_usages>
   </module>
-  <module name="toga.dialogs" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\toga\dialogs.py" distribution="toga,toga-core">
+  <module name="toga.dialogs" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\toga\dialogs.py" distribution="toga,toga-core">
     <optimization-time pass="1" time="volatile" micro_passes="3" max_branch_merge="10" merged_total="823" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="10" merged_total="245" />
     <code-generation-time time="volatile" />
@@ -6840,7 +6846,8 @@
       <module_usage name="collections.abc" finding="absolute" line="5" reason="import" />
       <module_usage name="pathlib" finding="absolute" line="6" reason="import" />
       <module_usage name="toga" finding="absolute" line="9" reason="import" />
-      <module_usage name="toga.dialogs" finding="absolute" line="10" reason="import" />
+      <module_usage name="toga" finding="absolute" line="10" reason="import" />
+      <module_usage name="toga.dialogs" finding="relative" line="10" reason="import fromlist" />
       <module_usage name="toga.window" finding="absolute" line="11" reason="import" />
       <module_usage name="toga.dialogs" finding="absolute" line="425" reason="import" />
     </module_usages>
@@ -6929,7 +6936,6 @@
       <module_usage name="toga.app" finding="absolute" line="116" reason="import" />
       <module_usage name="toga.app" finding="absolute" line="147" reason="import" />
       <module_usage name="toga.app" finding="absolute" line="154" reason="import" />
-      <module_usage name="toga.platform" finding="absolute" line="185" reason="import" />
     </module_usages>
   </module>
   <module name="toga.images" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\toga\images.py" distribution="toga,toga-core">
@@ -6979,7 +6985,9 @@
     </module_usages>
   </module>
   <module name="toga.platform" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\toga\platform.py" distribution="toga,toga-core">
+    <plugin-influence name="anti-bloat" influence="condition-used" condition="version(&quot;toga-core&quot;) &lt; (0, 6)" tags_used="version" result="true" />
     <plugin-influence name="anti-bloat" influence="variable-used" variable="toga_backend_module_name" tags_used="get_variable" value="'toga_winforms.factory'" />
+    <plugin-influence name="implicit-imports" influence="condition-used" condition="version(&quot;toga-core&quot;) &gt;= (0, 6)" tags_used="version" result="false" />
     <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="9" merged_total="610" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="7" merged_total="109" />
     <code-generation-time time="volatile" />
@@ -6998,6 +7006,8 @@
       <module_usage name="toga" finding="absolute" line="11" reason="import" />
       <module_usage name="toga.NotImplementedWarning" finding="not-found" line="11" reason="import fromlist" />
       <module_usage name="toga_winforms.factory" finding="absolute" line="1" reason="import" />
+      <module_usage name="importlib.metadata" finding="absolute" line="186" reason="import" />
+      <module_usage name="importlib.metadata" finding="absolute" line="232" reason="import" />
     </module_usages>
   </module>
   <module name="toga.screens" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\toga\screens.py" distribution="toga,toga-core">
@@ -7411,7 +7421,8 @@
       <module_usage name="pathlib" finding="absolute" line="6" reason="import" />
       <module_usage name="typing" finding="absolute" line="7" reason="import" />
       <module_usage name="toga" finding="absolute" line="9" reason="import" />
-      <module_usage name="toga.dialogs" finding="absolute" line="10" reason="import" />
+      <module_usage name="toga" finding="absolute" line="10" reason="import" />
+      <module_usage name="toga.dialogs" finding="relative" line="10" reason="import fromlist" />
       <module_usage name="toga.command" finding="absolute" line="11" reason="import" />
       <module_usage name="toga.constants" finding="absolute" line="12" reason="import" />
       <module_usage name="toga.constants.WindowState" finding="not-found" line="12" reason="import fromlist" />
@@ -7940,7 +7951,8 @@
       <module_usage name="decimal" finding="absolute" line="2" reason="import" />
       <module_usage name="System.Drawing" finding="not-found" line="4" reason="import" />
       <module_usage name="travertino.size" finding="absolute" line="9" reason="import" />
-      <module_usage name="toga.colors" finding="absolute" line="11" reason="import" />
+      <module_usage name="toga" finding="absolute" line="11" reason="import" />
+      <module_usage name="toga.colors" finding="relative" line="11" reason="import fromlist" />
       <module_usage name="toga.colors" finding="absolute" line="12" reason="import" />
       <module_usage name="toga_winforms.colors" finding="absolute" line="13" reason="import" />
     </module_usages>
@@ -9000,6 +9012,8 @@
     <memory_usage name="before_c_code_generation" value="volatile" />
     <memory_usage name="before_running_scons" value="volatile" />
   </performance>
+  <data_file name="WebView2\Microsoft.Web.WebView2.Core.dll" source="${sys.prefix}\Lib\site-packages\WebView2\Microsoft.Web.WebView2.Core.dll" size="698208" reason="package data for 'WebView2'" tags="config,copy" />
+  <data_file name="WebView2\Microsoft.Web.WebView2.WinForms.dll" source="${sys.prefix}\Lib\site-packages\WebView2\Microsoft.Web.WebView2.WinForms.dll" size="38752" reason="package data for 'WebView2'" tags="config,copy" />
   <data_file name="pythonnet\runtime\Python.Runtime.dll" source="${sys.prefix}\Lib\site-packages\pythonnet\runtime\Python.Runtime.dll" size="451072" reason="package data for 'pythonnet'" tags="config,copy" />
   <data_file name="toga_winforms\resources\runtime.json" source="${sys.prefix}\Lib\site-packages\toga_winforms\resources\runtime.json" size="264" reason="package data directory 'resources' for 'toga_winforms'" tags="config,copy,data-dir-contents" />
   <data_file name="toga_winforms\resources\spinner.gif" source="${sys.prefix}\Lib\site-packages\toga_winforms\resources\spinner.gif" size="18277" reason="package data directory 'resources' for 'toga_winforms'" tags="config,copy,data-dir-contents" />
@@ -9015,6 +9029,7 @@
   <included_extension name="_imagingcms.pyd" dest_path="PIL\_imagingcms.pyd" source_path="${sys.prefix}\Lib\site-packages\PIL\_imagingcms.cp312-win_amd64.pyd" package="PIL" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="_imagingmath.pyd" dest_path="PIL\_imagingmath.pyd" source_path="${sys.prefix}\Lib\site-packages\PIL\_imagingmath.cp312-win_amd64.pyd" package="PIL" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="_webp.pyd" dest_path="PIL\_webp.pyd" source_path="${sys.prefix}\Lib\site-packages\PIL\_webp.cp312-win_amd64.pyd" package="PIL" ignored="no" reason="used extension module" tags="copy" />
+  <included_dll name="WebView2Loader.dll" dest_path="WebView2\runtimes\win-x64\native\WebView2Loader.dll" source_path="${sys.prefix}\Lib\site-packages\WebView2\runtimes\win-x64\native\WebView2Loader.dll" package="WebView2" ignored="no" reason="Yaml config of 'WebView2'" tags="copy" />
   <included_extension name="_asyncio.pyd" dest_path="_asyncio.pyd" source_path="${sys.real_prefix}\DLLs\_asyncio.pyd" package="" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="_bz2.pyd" dest_path="_bz2.pyd" source_path="${sys.real_prefix}\DLLs\_bz2.pyd" package="" ignored="no" reason="used extension module" tags="copy" />
   <included_extension name="_cffi_backend.pyd" dest_path="_cffi_backend.pyd" source_path="${sys.prefix}\Lib\site-packages\_cffi_backend.cp312-win_amd64.pyd" package="" ignored="no" reason="used extension module" tags="copy" />

@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.5rc7" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.5.2" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
   <scons_environment c_compiler="MSVC" the_cc_name="cl" the_compiler="cl" />
   <module name="__future__" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\__future__.py">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="8" merged_total="78" />
@@ -610,6 +610,8 @@
       <module_usage name="dataclasses" finding="absolute" line="9" reason="import" />
       <module_usage name="itertools" finding="absolute" line="10" reason="import" />
       <module_usage name="tokenize" finding="absolute" line="11" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="120" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="173" reason="import" />
     </module_usages>
   </module>
   <module name="_pyrepl._threading_handler" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_pyrepl\_threading_handler.py">
@@ -4991,8 +4993,8 @@
     </module_usages>
   </module>
   <module name="datasets.config" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\datasets\config.py" distribution="datasets">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="4" merged_total="335" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="4" merged_total="65" />
+    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="4" merged_total="330" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="4" merged_total="64" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="huggingface_hub" />
@@ -5000,18 +5002,24 @@
     </distribution-usages>
     <module_usages>
       <module_usage name="importlib" finding="absolute" line="1" reason="import" />
+      <module_usage name="importlib.metadata" finding="absolute" line="2" reason="import" />
       <module_usage name="logging" finding="absolute" line="3" reason="import" />
       <module_usage name="os" finding="absolute" line="4" reason="import" />
       <module_usage name="platform" finding="absolute" line="5" reason="import" />
       <module_usage name="pathlib" finding="absolute" line="6" reason="import" />
       <module_usage name="pathlib.Path" finding="not-found" line="6" reason="import fromlist" />
       <module_usage name="typing" finding="absolute" line="7" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="9" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="9" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="9" reason="import fromlist" />
       <module_usage name="packaging" finding="absolute" line="10" reason="import" />
       <module_usage name="packaging.version" finding="relative" line="10" reason="import fromlist" />
+      <module_usage name="importlib.metadata" finding="absolute" line="53" reason="import" />
       <module_usage name="importlib.metadata" finding="absolute" line="55" reason="import" />
+      <module_usage name="importlib.metadata" finding="absolute" line="65" reason="import" />
       <module_usage name="importlib.metadata" finding="absolute" line="67" reason="import" />
+      <module_usage name="importlib.metadata" finding="absolute" line="76" reason="import" />
       <module_usage name="importlib.metadata" finding="absolute" line="78" reason="import" />
+      <module_usage name="importlib.metadata" finding="absolute" line="100" reason="import" />
       <module_usage name="importlib.metadata" finding="absolute" line="101" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="158" reason="import" />
     </module_usages>
@@ -7537,20 +7545,12 @@
       <module_usage name="ntpath" finding="absolute" line="87" reason="import" />
       <module_usage name="huggingface_hub.hf_file_system" finding="absolute" line="173" reason="import" />
       <module_usage name="huggingface_hub.hf_api" finding="absolute" line="177" reason="import" />
-      <module_usage name="huggingface_hub.errors" finding="absolute" line="191" reason="import" />
-      <module_usage name="huggingface_hub.errors" finding="absolute" line="192" reason="import" />
-      <module_usage name="huggingface_hub.errors" finding="absolute" line="193" reason="import" />
-      <module_usage name="huggingface_hub.errors" finding="absolute" line="194" reason="import" />
-      <module_usage name="huggingface_hub.utils._headers" finding="absolute" line="272" reason="import" />
-      <module_usage name="huggingface_hub.errors" finding="absolute" line="282" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="585" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="690" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="717" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="755" reason="import" />
-      <module_usage name="huggingface_hub.errors" finding="absolute" line="762" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="806" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="808" reason="import" />
-      <module_usage name="huggingface_hub.errors" finding="absolute" line="846" reason="import" />
       <module_usage name="gzip" finding="absolute" line="1245" reason="import" />
       <module_usage name="numpy" finding="absolute" line="1255" reason="import" />
       <module_usage name="pandas" finding="absolute" line="1265" reason="import" />
@@ -8058,6 +8058,7 @@
       <module_usage name="io" finding="absolute" line="7" reason="import" />
       <module_usage name="dateutil.tz" finding="absolute" line="9" reason="import" />
       <module_usage name="dateutil.tz.tzfile" finding="not-found" line="9" reason="import fromlist" />
+      <module_usage name="pkgutil" finding="absolute" line="24" reason="import" />
     </module_usages>
   </module>
   <module name="dbm" kind="UncompiledPythonPackage" usage="import path parent" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\dbm\__init__.py">
@@ -9644,7 +9645,7 @@
   </module>
   <module name="enum" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\enum.py">
     <plugin-influence name="anti-bloat" influence="condition-used" condition="plugin(&quot;pyside6&quot;)" tags_used="plugin" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="56" merged_total="17909" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="56" merged_total="17915" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="1" reason="import" />
@@ -10279,6 +10280,7 @@
     </module_usages>
   </module>
   <module name="fsspec.compression" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\fsspec\compression.py" distribution="fsspec">
+    <plugin-influence name="anti-bloat" influence="condition-used" condition="not has_module(&quot;backports.zstd&quot;)" tags_used="has_module" result="true" />
     <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="13" merged_total="1186" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="11" merged_total="188" />
     <code-generation-time time="volatile" />
@@ -10522,6 +10524,7 @@
       <module_usage name="ntpath" finding="absolute" line="148" reason="import" />
       <module_usage name="fsspec" finding="absolute" line="453" reason="import" />
       <module_usage name="fsspec.get_filesystem_class" finding="not-found" line="453" reason="import fromlist" />
+      <module_usage name="importlib.metadata" finding="absolute" line="476" reason="import" />
       <module_usage name="importlib" finding="absolute" line="480" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="727" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="728" reason="import" />
@@ -12021,7 +12024,7 @@
       <module_usage name="httpx2.websockets._exceptions" finding="relative" line="16" reason="import" />
     </module_usages>
   </module>
-  <module name="huggingface_hub" kind="CompiledPythonPackage" usage="import path parent" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\huggingface_hub\__init__.py" distribution="huggingface_hub">
+  <module name="huggingface_hub" kind="CompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\huggingface_hub\__init__.py" distribution="huggingface_hub">
     <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="11" merged_total="342" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="9" merged_total="65" />
     <code-generation-time time="volatile" />
@@ -12053,7 +12056,6 @@
       <module_usage name="huggingface_hub" finding="absolute" line="32" reason="import" />
       <module_usage name="huggingface_hub.constants" finding="relative" line="32" reason="import fromlist" />
       <module_usage name="huggingface_hub.logging" finding="not-found" line="32" reason="import fromlist" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="32" reason="import" />
       <module_usage name="huggingface_hub.utils" finding="absolute" line="32" reason="import" />
       <module_usage name="huggingface_hub._local_folder" finding="relative" line="33" reason="import" />
       <module_usage name="huggingface_hub.errors" finding="relative" line="34" reason="import" />
@@ -12077,7 +12079,7 @@
     </module_usages>
   </module>
   <module name="huggingface_hub._commit_api" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\huggingface_hub\_commit_api.py" distribution="huggingface_hub">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="26" merged_total="6089" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="26" merged_total="6090" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="21" merged_total="845" />
     <code-generation-time time="volatile" />
     <distribution-usages>
@@ -12101,7 +12103,8 @@
       <module_usage name="pathlib.Path" finding="not-found" line="16" reason="import fromlist" />
       <module_usage name="pathlib.PurePosixPath" finding="not-found" line="16" reason="import fromlist" />
       <module_usage name="typing" finding="absolute" line="17" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="19" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="19" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="19" reason="import fromlist" />
       <module_usage name="huggingface_hub.errors" finding="relative" line="20" reason="import" />
       <module_usage name="huggingface_hub.file_download" finding="relative" line="21" reason="import" />
       <module_usage name="huggingface_hub.lfs" finding="relative" line="22" reason="import" />
@@ -12123,7 +12126,8 @@
       <module_usage name="huggingface_hub.utils.tqdm" finding="absolute" line="261" reason="import" />
       <module_usage name="io" finding="absolute" line="269" reason="import" />
       <module_usage name="huggingface_hub.utils.tqdm" finding="absolute" line="539" reason="import" />
-      <module_usage name="huggingface_hub.utils.tqdm" finding="absolute" line="540" reason="import" />
+      <module_usage name="huggingface_hub.utils" finding="relative" line="540" reason="import" />
+      <module_usage name="huggingface_hub.utils.tqdm" finding="relative" line="540" reason="import fromlist" />
       <module_usage name="huggingface_hub.utils._xet" finding="relative" line="620" reason="import" />
       <module_usage name="huggingface_hub.utils._xet_progress_reporting" finding="relative" line="627" reason="import" />
       <module_usage name="hf_xet" finding="absolute" line="641" reason="import" />
@@ -12143,7 +12147,8 @@
       <module_usage name="subprocess" finding="absolute" line="17" reason="import" />
       <module_usage name="dataclasses" finding="absolute" line="18" reason="import" />
       <module_usage name="typing" finding="absolute" line="19" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="21" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="21" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="21" reason="import fromlist" />
       <module_usage name="huggingface_hub.utils._auth" finding="absolute" line="22" reason="import" />
       <module_usage name="duckdb" finding="not-found" line="80" reason="import" />
     </module_usages>
@@ -12197,7 +12202,8 @@
       <module_usage name="pathlib" finding="absolute" line="20" reason="import" />
       <module_usage name="pathlib.Path" finding="not-found" line="20" reason="import fromlist" />
       <module_usage name="typing" finding="absolute" line="21" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="23" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="23" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="23" reason="import fromlist" />
       <module_usage name="huggingface_hub._space_api" finding="absolute" line="24" reason="import" />
       <module_usage name="huggingface_hub.utils._datetime" finding="absolute" line="25" reason="import" />
     </module_usages>
@@ -12230,7 +12236,8 @@
     <module_usages>
       <module_usage name="os" finding="absolute" line="27" reason="import" />
       <module_usage name="enum" finding="absolute" line="28" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="30" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="30" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="30" reason="import fromlist" />
       <module_usage name="huggingface_hub.errors" finding="relative" line="31" reason="import" />
       <module_usage name="huggingface_hub.utils" finding="relative" line="32" reason="import" />
       <module_usage name="huggingface_hub.utils.get_session" finding="not-found" line="32" reason="import fromlist" />
@@ -12243,12 +12250,13 @@
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="11" merged_total="41" />
     <code-generation-time time="volatile" />
     <module_usages>
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="1" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="1" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="1" reason="import fromlist" />
     </module_usages>
   </module>
   <module name="huggingface_hub._snapshot_download" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\huggingface_hub\_snapshot_download.py" distribution="huggingface_hub">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="65" merged_total="2390" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="60" merged_total="322" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="65" merged_total="2402" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="62" merged_total="324" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="httpx2" />
@@ -12261,7 +12269,8 @@
       <module_usage name="typing" finding="absolute" line="3" reason="import" />
       <module_usage name="httpx2" finding="absolute" line="5" reason="import" />
       <module_usage name="tqdm.auto" finding="absolute" line="6" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="8" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="8" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="8" reason="import fromlist" />
       <module_usage name="huggingface_hub._revision" finding="relative" line="9" reason="import" />
       <module_usage name="huggingface_hub._tree_cache" finding="relative" line="10" reason="import" />
       <module_usage name="huggingface_hub.errors" finding="relative" line="11" reason="import" />
@@ -12332,7 +12341,8 @@
       <module_usage name="time" finding="absolute" line="37" reason="import" />
       <module_usage name="typing" finding="absolute" line="38" reason="import" />
       <module_usage name="urllib.parse" finding="absolute" line="39" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="41" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="41" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="41" reason="import fromlist" />
       <module_usage name="huggingface_hub._commit_api" finding="relative" line="42" reason="import" />
       <module_usage name="huggingface_hub.errors" finding="relative" line="49" reason="import" />
       <module_usage name="huggingface_hub.utils" finding="relative" line="50" reason="import" />
@@ -12353,11 +12363,12 @@
       <module_usage name="dataclasses" finding="absolute" line="8" reason="import" />
       <module_usage name="datetime" finding="absolute" line="9" reason="import" />
       <module_usage name="typing" finding="absolute" line="10" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="12" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="12" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="12" reason="import fromlist" />
       <module_usage name="huggingface_hub.utils._datetime" finding="absolute" line="13" reason="import" />
     </module_usages>
   </module>
-  <module name="huggingface_hub.constants" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\huggingface_hub\constants.py" distribution="huggingface_hub">
+  <module name="huggingface_hub.constants" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\huggingface_hub\constants.py" distribution="huggingface_hub">
     <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="4" merged_total="126" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="4" merged_total="23" />
     <code-generation-time time="volatile" />
@@ -12426,7 +12437,8 @@
       <module_usage name="httpx2" finding="absolute" line="16" reason="import" />
       <module_usage name="tqdm" finding="absolute" line="17" reason="import" />
       <module_usage name="tqdm.tqdm" finding="not-found" line="17" reason="import fromlist" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="19" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="19" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="19" reason="import fromlist" />
       <module_usage name="huggingface_hub._local_folder" finding="relative" line="20" reason="import" />
       <module_usage name="huggingface_hub._revision" finding="relative" line="27" reason="import" />
       <module_usage name="huggingface_hub._tree_cache" finding="relative" line="28" reason="import" />
@@ -12475,8 +12487,8 @@
     </module_usages>
   </module>
   <module name="huggingface_hub.hf_api" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\huggingface_hub\hf_api.py" distribution="huggingface_hub">
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="203" merged_total="52885" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="126" merged_total="6406" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="203" merged_total="52913" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="126" merged_total="6410" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="httpcore2" />
@@ -12512,7 +12524,8 @@
       <module_usage name="httpx2" finding="absolute" line="36" reason="import" />
       <module_usage name="tqdm" finding="absolute" line="37" reason="import" />
       <module_usage name="tqdm.tqdm" finding="not-found" line="37" reason="import fromlist" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="39" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="39" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="39" reason="import fromlist" />
       <module_usage name="huggingface_hub._eval_results" finding="relative" line="40" reason="import" />
       <module_usage name="huggingface_hub._inference_endpoints" finding="relative" line="41" reason="import" />
       <module_usage name="huggingface_hub._jobs_api" finding="relative" line="50" reason="import" />
@@ -12577,7 +12590,8 @@
       <module_usage name="huggingface_hub.file_download" finding="relative" line="6407" reason="import" />
       <module_usage name="huggingface_hub._snapshot_download" finding="relative" line="6569" reason="import" />
       <module_usage name="huggingface_hub.utils.tqdm" finding="absolute" line="6729" reason="import" />
-      <module_usage name="huggingface_hub.utils.tqdm" finding="absolute" line="6730" reason="import" />
+      <module_usage name="huggingface_hub.utils" finding="relative" line="6730" reason="import" />
+      <module_usage name="huggingface_hub.utils.tqdm" finding="relative" line="6730" reason="import fromlist" />
       <module_usage name="huggingface_hub.file_download" finding="relative" line="6799" reason="import" />
       <module_usage name="huggingface_hub._commit_api" finding="relative" line="11353" reason="import" />
       <module_usage name="huggingface_hub._commit_api" finding="relative" line="11393" reason="import" />
@@ -12637,7 +12651,8 @@
       <module_usage name="fsspec.callbacks" finding="absolute" line="17" reason="import" />
       <module_usage name="fsspec.config" finding="absolute" line="18" reason="import" />
       <module_usage name="fsspec.utils" finding="absolute" line="19" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="21" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="21" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="21" reason="import fromlist" />
       <module_usage name="huggingface_hub._buckets" finding="relative" line="22" reason="import" />
       <module_usage name="huggingface_hub._commit_api" finding="relative" line="23" reason="import" />
       <module_usage name="huggingface_hub._local_folder" finding="relative" line="24" reason="import" />
@@ -12682,7 +12697,8 @@
       <module_usage name="collections.abc" finding="not-found" line="39" reason="import" />
       <module_usage name="contextlib" finding="absolute" line="40" reason="import" />
       <module_usage name="typing" finding="absolute" line="41" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="43" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="43" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="43" reason="import fromlist" />
       <module_usage name="huggingface_hub.errors" finding="absolute" line="44" reason="import" />
       <module_usage name="huggingface_hub.inference._common" finding="absolute" line="45" reason="import" />
       <module_usage name="huggingface_hub.inference._generated.types" finding="absolute" line="61" reason="import" />
@@ -12802,7 +12818,8 @@
       <module_usage name="contextlib" finding="absolute" line="26" reason="import" />
       <module_usage name="typing" finding="absolute" line="27" reason="import" />
       <module_usage name="httpx2" finding="absolute" line="29" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="31" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="31" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="31" reason="import fromlist" />
       <module_usage name="huggingface_hub.errors" finding="absolute" line="32" reason="import" />
       <module_usage name="huggingface_hub.inference._common" finding="absolute" line="33" reason="import" />
       <module_usage name="huggingface_hub.inference._generated.types" finding="absolute" line="49" reason="import" />
@@ -13258,7 +13275,8 @@
     <module_usages>
       <module_usage name="functools" finding="absolute" line="1" reason="import" />
       <module_usage name="typing" finding="absolute" line="2" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="4" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="4" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="4" reason="import fromlist" />
       <module_usage name="huggingface_hub.hf_api" finding="absolute" line="5" reason="import" />
       <module_usage name="huggingface_hub.inference._common" finding="absolute" line="6" reason="import" />
       <module_usage name="huggingface_hub.inference._generated.types.chat_completion" finding="absolute" line="7" reason="import" />
@@ -13321,7 +13339,8 @@
       <module_usage name="abc" finding="absolute" line="3" reason="import" />
       <module_usage name="typing" finding="absolute" line="4" reason="import" />
       <module_usage name="urllib.parse" finding="absolute" line="5" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="7" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="7" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="7" reason="import fromlist" />
       <module_usage name="huggingface_hub.hf_api" finding="absolute" line="8" reason="import" />
       <module_usage name="huggingface_hub.inference._common" finding="absolute" line="9" reason="import" />
       <module_usage name="huggingface_hub.inference._providers._common" finding="absolute" line="10" reason="import" />
@@ -13372,7 +13391,8 @@
       <module_usage name="pathlib.Path" finding="not-found" line="3" reason="import fromlist" />
       <module_usage name="typing" finding="absolute" line="4" reason="import" />
       <module_usage name="urllib.parse" finding="absolute" line="5" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="7" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="7" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="7" reason="import fromlist" />
       <module_usage name="huggingface_hub.hf_api" finding="absolute" line="8" reason="import" />
       <module_usage name="huggingface_hub.inference._common" finding="absolute" line="9" reason="import" />
       <module_usage name="huggingface_hub.inference._providers._common" finding="absolute" line="16" reason="import" />
@@ -13523,7 +13543,8 @@
       <module_usage name="ntpath" finding="absolute" line="20" reason="import" />
       <module_usage name="typing" finding="absolute" line="21" reason="import" />
       <module_usage name="urllib.parse" finding="absolute" line="22" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="24" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="24" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="24" reason="import fromlist" />
       <module_usage name="huggingface_hub.utils" finding="relative" line="26" reason="import" />
       <module_usage name="huggingface_hub.utils.build_hf_headers" finding="not-found" line="26" reason="import fromlist" />
       <module_usage name="huggingface_hub.utils.fix_hf_endpoint_in_url" finding="not-found" line="26" reason="import fromlist" />
@@ -13565,7 +13586,8 @@
       <module_usage name="huggingface_hub.utils._http" finding="absolute" line="19" reason="import" />
       <module_usage name="huggingface_hub.utils._runtime" finding="absolute" line="19" reason="import" />
       <module_usage name="huggingface_hub.utils._fixes" finding="absolute" line="19" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="21" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="21" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="21" reason="import fromlist" />
       <module_usage name="huggingface_hub.errors" finding="relative" line="22" reason="import" />
       <module_usage name="huggingface_hub.utils" finding="relative" line="23" reason="import" />
       <module_usage name="huggingface_hub.utils.SoftTemporaryDirectory" finding="not-found" line="23" reason="import fromlist" />
@@ -13623,7 +13645,8 @@
       <module_usage name="pathlib.Path" finding="not-found" line="22" reason="import fromlist" />
       <module_usage name="threading" finding="absolute" line="23" reason="import" />
       <module_usage name="typing" finding="absolute" line="24" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="26" reason="import" />
+      <module_usage name="huggingface_hub" finding="relative" line="26" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="26" reason="import fromlist" />
       <module_usage name="huggingface_hub.errors" finding="relative" line="27" reason="import" />
       <module_usage name="huggingface_hub.utils._fixes" finding="relative" line="28" reason="import" />
       <module_usage name="huggingface_hub.utils._oauth_device" finding="relative" line="29" reason="import" />
@@ -13663,7 +13686,8 @@
       <module_usage name="pathlib" finding="absolute" line="36" reason="import" />
       <module_usage name="pathlib.Path" finding="not-found" line="36" reason="import fromlist" />
       <module_usage name="typing" finding="absolute" line="37" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="39" reason="import" />
+      <module_usage name="huggingface_hub" finding="relative" line="39" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="39" reason="import fromlist" />
       <module_usage name="huggingface_hub.utils" finding="absolute" line="40" reason="import" />
       <module_usage name="huggingface_hub.utils.logging" finding="relative" line="40" reason="import fromlist" />
       <module_usage name="ntpath" finding="absolute" line="171" reason="import" />
@@ -13678,7 +13702,8 @@
       <module_usage name="warnings" finding="absolute" line="16" reason="import" />
       <module_usage name="collections.abc" finding="not-found" line="17" reason="import" />
       <module_usage name="functools" finding="absolute" line="18" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="20" reason="import" />
+      <module_usage name="huggingface_hub" finding="relative" line="20" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="20" reason="import fromlist" />
     </module_usages>
   </module>
   <module name="huggingface_hub.utils._fixes" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\huggingface_hub\utils\_fixes.py" distribution="huggingface_hub">
@@ -13706,7 +13731,8 @@
       <module_usage name="filelock.FileLock" finding="not-found" line="12" reason="import fromlist" />
       <module_usage name="filelock.SoftFileLock" finding="not-found" line="12" reason="import fromlist" />
       <module_usage name="filelock.Timeout" finding="not-found" line="12" reason="import fromlist" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="14" reason="import" />
+      <module_usage name="huggingface_hub" finding="relative" line="14" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="14" reason="import fromlist" />
       <module_usage name="huggingface_hub.utils" finding="absolute" line="15" reason="import" />
       <module_usage name="huggingface_hub.utils.logging" finding="relative" line="15" reason="import fromlist" />
     </module_usages>
@@ -13728,7 +13754,8 @@
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="huggingface_hub.errors" finding="absolute" line="16" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="18" reason="import" />
+      <module_usage name="huggingface_hub" finding="relative" line="18" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="18" reason="import fromlist" />
       <module_usage name="huggingface_hub.utils._auth" finding="relative" line="19" reason="import" />
       <module_usage name="huggingface_hub.utils._detect_agent" finding="relative" line="20" reason="import" />
       <module_usage name="huggingface_hub.utils._runtime" finding="relative" line="21" reason="import" />
@@ -13744,7 +13771,8 @@
       <module_usage name="re" finding="absolute" line="44" reason="import" />
       <module_usage name="dataclasses" finding="absolute" line="45" reason="import" />
       <module_usage name="urllib.parse" finding="absolute" line="46" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="48" reason="import" />
+      <module_usage name="huggingface_hub" finding="absolute" line="48" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="48" reason="import fromlist" />
       <module_usage name="huggingface_hub.errors" finding="absolute" line="49" reason="import" />
       <module_usage name="huggingface_hub.utils._validators" finding="relative" line="51" reason="import" />
     </module_usages>
@@ -13775,7 +13803,8 @@
       <module_usage name="urllib.parse" finding="absolute" line="31" reason="import" />
       <module_usage name="httpx2" finding="absolute" line="33" reason="import" />
       <module_usage name="huggingface_hub.errors" finding="absolute" line="35" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="37" reason="import" />
+      <module_usage name="huggingface_hub" finding="relative" line="37" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="37" reason="import fromlist" />
       <module_usage name="huggingface_hub.errors" finding="relative" line="38" reason="import" />
       <module_usage name="huggingface_hub.utils" finding="absolute" line="49" reason="import" />
       <module_usage name="huggingface_hub.utils.logging" finding="relative" line="49" reason="import fromlist" />
@@ -13795,7 +13824,7 @@
     </module_usages>
   </module>
   <module name="huggingface_hub.utils._oauth_device" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\huggingface_hub\utils\_oauth_device.py" distribution="huggingface_hub">
-    <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="12" merged_total="729" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="12" merged_total="592" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="12" merged_total="137" />
     <code-generation-time time="volatile" />
     <distribution-usages>
@@ -13806,7 +13835,8 @@
       <module_usage name="collections.abc" finding="not-found" line="26" reason="import" />
       <module_usage name="typing" finding="absolute" line="27" reason="import" />
       <module_usage name="httpx2" finding="absolute" line="29" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="31" reason="import" />
+      <module_usage name="huggingface_hub" finding="relative" line="31" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="31" reason="import fromlist" />
       <module_usage name="huggingface_hub.errors" finding="relative" line="32" reason="import" />
       <module_usage name="huggingface_hub.utils._http" finding="relative" line="33" reason="import" />
     </module_usages>
@@ -13848,6 +13878,7 @@
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="importlib.metadata" finding="absolute" line="16" reason="import" />
+      <module_usage name="importlib.util" finding="absolute" line="17" reason="import" />
       <module_usage name="os" finding="absolute" line="18" reason="import" />
       <module_usage name="platform" finding="absolute" line="19" reason="import" />
       <module_usage name="sys" finding="absolute" line="20" reason="import" />
@@ -13858,7 +13889,7 @@
       <module_usage name="huggingface_hub" finding="relative" line="25" reason="import" />
       <module_usage name="huggingface_hub.__version__" finding="not-found" line="25" reason="import fromlist" />
       <module_usage name="huggingface_hub.constants" finding="relative" line="25" reason="import fromlist" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="25" reason="import" />
+      <module_usage name="importlib.metadata" finding="absolute" line="70" reason="import" />
       <module_usage name="importlib.metadata" finding="absolute" line="72" reason="import" />
       <module_usage name="pydantic" finding="not-found" line="217" reason="import" />
       <module_usage name="huggingface_hub.utils._auth" finding="absolute" line="376" reason="import" />
@@ -13903,7 +13934,8 @@
       <module_usage name="filelock" finding="absolute" line="35" reason="import" />
       <module_usage name="filelock.FileLock" finding="not-found" line="35" reason="import fromlist" />
       <module_usage name="filelock.SoftFileLock" finding="not-found" line="35" reason="import fromlist" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="37" reason="import" />
+      <module_usage name="huggingface_hub" finding="relative" line="37" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="37" reason="import fromlist" />
       <module_usage name="huggingface_hub.utils" finding="absolute" line="38" reason="import" />
       <module_usage name="huggingface_hub.utils.logging" finding="relative" line="38" reason="import fromlist" />
       <module_usage name="ntpath" finding="absolute" line="376" reason="import" />
@@ -13975,7 +14007,8 @@
       <module_usage name="pathlib" finding="absolute" line="3" reason="import" />
       <module_usage name="pathlib.Path" finding="not-found" line="3" reason="import fromlist" />
       <module_usage name="typing" finding="absolute" line="4" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="6" reason="import" />
+      <module_usage name="huggingface_hub" finding="relative" line="6" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="6" reason="import fromlist" />
       <module_usage name="huggingface_hub.file_download" finding="relative" line="7" reason="import" />
       <module_usage name="huggingface_hub.utils.sha" finding="relative" line="8" reason="import" />
     </module_usages>
@@ -13998,7 +14031,8 @@
       <module_usage name="enum" finding="absolute" line="7" reason="import" />
       <module_usage name="typing" finding="absolute" line="8" reason="import" />
       <module_usage name="httpx2" finding="absolute" line="10" reason="import" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="12" reason="import" />
+      <module_usage name="huggingface_hub" finding="relative" line="12" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="12" reason="import fromlist" />
       <module_usage name="huggingface_hub.utils" finding="absolute" line="13" reason="import" />
       <module_usage name="huggingface_hub.utils.hf_raise_for_status" finding="not-found" line="13" reason="import fromlist" />
       <module_usage name="huggingface_hub.utils.http_backoff" finding="not-found" line="13" reason="import fromlist" />
@@ -14046,7 +14080,7 @@
       <module_usage name="functools" finding="absolute" line="32" reason="import" />
     </module_usages>
   </module>
-  <module name="huggingface_hub.utils.logging" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\huggingface_hub\utils\logging.py" distribution="huggingface_hub">
+  <module name="huggingface_hub.utils.logging" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\huggingface_hub\utils\logging.py" distribution="huggingface_hub">
     <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="8" merged_total="176" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="8" merged_total="24" />
     <code-generation-time time="volatile" />
@@ -14062,7 +14096,8 @@
       <module_usage name="logging.NOTSET" finding="not-found" line="18" reason="import fromlist" />
       <module_usage name="logging.WARN" finding="not-found" line="18" reason="import fromlist" />
       <module_usage name="logging.WARNING" finding="not-found" line="18" reason="import fromlist" />
-      <module_usage name="huggingface_hub.constants" finding="absolute" line="29" reason="import" />
+      <module_usage name="huggingface_hub" finding="relative" line="29" reason="import" />
+      <module_usage name="huggingface_hub.constants" finding="relative" line="29" reason="import fromlist" />
     </module_usages>
   </module>
   <module name="huggingface_hub.utils.sha" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\huggingface_hub\utils\sha.py" distribution="huggingface_hub">
@@ -15226,7 +15261,7 @@
       <module_usage name="multiprocessing.context" finding="relative" line="16" reason="import fromlist" />
     </module_usages>
   </module>
-  <module name="multiprocessing-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; for compiled methods. Monkey patching &quot;multiprocessing.forkserver&quot; for main module pre-loading." source_path="${sys.real_prefix}\Lib\multiprocessing\multiprocessing-postLoad.py" internal="True">
+  <module name="multiprocessing-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; for compiled methods. Forwarding the forkserver startup arguments." source_path="${sys.real_prefix}\Lib\multiprocessing\multiprocessing-postLoad.py" internal="True">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="6" merged_total="145" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="3" merged_total="18" />
     <code-generation-time time="volatile" />
@@ -18117,7 +18152,7 @@
     <module_usages>
       <module_usage name="abc" finding="absolute" reason="implicit import" />
       <module_usage name="threading" finding="absolute" reason="implicit import" />
-      <module_usage name="typing_extensions" finding="excluded" reason="implicit import" exclusion_reason="According to yaml 'no-auto-follow' configuration of 'numpy' for 'typing_extensions'." />
+      <module_usage name="typing_extensions" finding="excluded" reason="implicit import" exclusion_reason="According to yaml 'no-auto-follow' configuration of 'numpy.random.bit_generator' for 'typing_extensions'." />
       <module_usage name="numpy._typing" finding="absolute" reason="implicit import" />
       <module_usage name="secrets" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
     </module_usages>
@@ -18992,8 +19027,8 @@
     </module_usages>
   </module>
   <module name="pandas.compat.pickle_compat" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\pandas\compat\pickle_compat.py" distribution="pandas">
-    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="14" merged_total="409" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="97" />
+    <optimization-time pass="1" time="volatile" micro_passes="4" max_branch_merge="14" merged_total="403" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="14" merged_total="94" />
     <code-generation-time time="volatile" />
     <distribution-usages>
       <distribution-usage name="numpy" />
@@ -24193,6 +24228,7 @@
       <module_usage name="PyQt5.QtWidgets" finding="not-found" line="145" reason="import" />
       <module_usage name="PyQt4.QtGui" finding="not-found" line="147" reason="import" />
       <module_usage name="ctypes.wintypes" finding="absolute" line="342" reason="import" />
+      <module_usage name="ctypes" finding="absolute" line="357" reason="import" />
       <module_usage name="AppKit" finding="not-found" line="560" reason="import" />
       <module_usage name="Foundation" finding="not-found" line="561" reason="import" />
       <module_usage name="qtpy" finding="not-found" line="582" reason="import" />
@@ -25871,6 +25907,7 @@
       <module_usage name="collections.namedtuple" finding="not-found" line="3" reason="import fromlist" />
       <module_usage name="functools" finding="absolute" line="4" reason="import" />
       <module_usage name="importlib" finding="absolute" line="5" reason="import" />
+      <module_usage name="importlib.util" finding="absolute" line="6" reason="import" />
       <module_usage name="importlib.machinery" finding="absolute" line="7" reason="import" />
       <module_usage name="os" finding="absolute" line="8" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="9" reason="import" />
@@ -26464,6 +26501,9 @@
       <module_usage name="ntpath" finding="absolute" line="478" reason="import" />
       <module_usage name="importlib.util" finding="absolute" line="484" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="574" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="903" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="1214" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="1342" reason="import" />
       <module_usage name="textwrap" finding="absolute" line="1815" reason="import" />
       <module_usage name="io" finding="absolute" line="2285" reason="import" />
       <module_usage name="http.server" finding="absolute" line="2376" reason="import" />
@@ -27023,7 +27063,7 @@
     </module_usages>
   </module>
   <module name="tarfile" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\tarfile.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="61" merged_total="19124" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="61" merged_total="19104" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="39" reason="import" />
@@ -27471,8 +27511,8 @@
     <plugin-influence name="anti-bloat" influence="condition-used" condition="not win32" tags_used="win32" result="false" config_module="truststore" />
     <plugin-influence name="anti-bloat" influence="condition-used" condition="not macos" tags_used="macos" result="true" config_module="truststore" />
     <plugin-influence name="anti-bloat" influence="condition-used" condition="win32 or macos" tags_used="win32" result="true" config_module="truststore" />
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="46" merged_total="2017" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="46" merged_total="230" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="46" merged_total="2012" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="46" merged_total="229" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="typing" finding="absolute" line="8" reason="import" />
@@ -28785,11 +28825,17 @@
     </module_usages>
   </module>
   <module name="zoneinfo._common" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\zoneinfo\_common.py">
+    <plugin-influence name="implicit-imports" influence="condition-used" condition="has_module(&quot;tzdata.zoneinfo&quot;)" tags_used="has_module" result="true" />
     <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="27" merged_total="843" />
     <optimization-time pass="2" time="volatile" />
+    <distribution-usages>
+      <distribution-usage name="tzdata" />
+    </distribution-usages>
     <module_usages>
       <module_usage name="struct" finding="absolute" line="1" reason="import" />
       <module_usage name="importlib.resources" finding="absolute" line="5" reason="import" />
+      <module_usage name="importlib.resources" finding="absolute" line="12" reason="import" />
+      <module_usage name="tzdata.zoneinfo" finding="absolute" reason="implicit import: According to 'implicit-imports' configuration." />
     </module_usages>
   </module>
   <module name="zoneinfo._tzpath" kind="UncompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\zoneinfo\_tzpath.py">
@@ -28808,6 +28854,7 @@
       <module_usage name="ntpath" finding="absolute" line="86" reason="import" />
       <module_usage name="importlib.resources" finding="absolute" line="120" reason="import" />
       <module_usage name="tzdata" finding="absolute" line="127" reason="importlib.resources.files call" />
+      <module_usage name="importlib.resources" finding="absolute" line="127" reason="import" />
     </module_usages>
   </module>
   <module name="zoneinfo._zoneinfo" kind="UncompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.real_prefix}\Lib\zoneinfo\_zoneinfo.py">
@@ -28840,6 +28887,7 @@
   <data_file name="pandas\io\formats\templates\latex_table.tpl" source="${sys.prefix}\Lib\site-packages\pandas\io\formats\templates\latex_table.tpl" size="2221" reason="package data directory 'templates' for 'pandas.io.formats'" tags="config,copy,data-dir-contents" />
   <data_file name="pandas\io\formats\templates\string.tpl" source="${sys.prefix}\Lib\site-packages\pandas\io\formats\templates\string.tpl" size="344" reason="package data directory 'templates' for 'pandas.io.formats'" tags="config,copy,data-dir-contents" />
   <data_file name="pandas\io\formats\templates\typst.tpl" source="${sys.prefix}\Lib\site-packages\pandas\io\formats\templates\typst.tpl" size="366" reason="package data directory 'templates' for 'pandas.io.formats'" tags="config,copy,data-dir-contents" />
+  <data_file name="tzdata\zones" source="${sys.prefix}\Lib\site-packages\tzdata\zones" size="9102" reason="package data for 'tzdata'" tags="config,copy" />
   <data_file name="tzdata\zoneinfo\CET" source="${sys.prefix}\Lib\site-packages\tzdata\zoneinfo\CET" size="1103" reason="package data directory '.' for 'tzdata.zoneinfo'" tags="config,copy,data-dir-contents" />
   <data_file name="tzdata\zoneinfo\CST6CDT" source="${sys.prefix}\Lib\site-packages\tzdata\zoneinfo\CST6CDT" size="922" reason="package data directory '.' for 'tzdata.zoneinfo'" tags="config,copy,data-dir-contents" />
   <data_file name="tzdata\zoneinfo\Cuba" source="${sys.prefix}\Lib\site-packages\tzdata\zoneinfo\Cuba" size="1117" reason="package data directory '.' for 'tzdata.zoneinfo'" tags="config,copy,data-dir-contents" />

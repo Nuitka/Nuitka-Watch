@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf8'?>
-<nuitka-compilation-report nuitka_version="4.5rc7" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
+<nuitka-compilation-report nuitka_version="4.5.2" nuitka_commercial_version="not installed" mode="standalone" completion="yes">
   <scons_environment c_compiler="MSVC" the_cc_name="cl" the_compiler="cl" />
   <module name="PIL" kind="CompiledPythonPackage" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\PIL\__init__.py" distribution="pillow">
     <optimization-time pass="1" time="volatile" micro_passes="5" max_branch_merge="11" merged_total="140" />
@@ -1151,8 +1151,8 @@
     </module_usages>
   </module>
   <module name="PIL.TiffImagePlugin" kind="CompiledPythonModule" usage="import fromlist" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\PIL\TiffImagePlugin.py" distribution="pillow">
-    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="111" merged_total="13172" />
-    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="103" merged_total="2047" />
+    <optimization-time pass="1" time="volatile" micro_passes="6" max_branch_merge="111" merged_total="13160" />
+    <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="102" merged_total="2044" />
     <code-generation-time time="volatile" />
     <module_usages>
       <module_usage name="__future__" finding="absolute" line="41" reason="import" />
@@ -1959,6 +1959,8 @@
       <module_usage name="dataclasses" finding="absolute" line="9" reason="import" />
       <module_usage name="itertools" finding="absolute" line="10" reason="import" />
       <module_usage name="tokenize" finding="absolute" line="11" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="120" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="173" reason="import" />
     </module_usages>
   </module>
   <module name="_pyrepl._threading_handler" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\_pyrepl\_threading_handler.py">
@@ -3244,7 +3246,9 @@
       <module_usage name="importlib.resources.as_file" finding="not-found" line="16" reason="import fromlist" />
       <module_usage name="importlib.resources.files" finding="not-found" line="16" reason="import fromlist" />
       <module_usage name="certifi" finding="absolute" line="40" reason="importlib.resources.files call" />
+      <module_usage name="importlib.resources" finding="absolute" line="40" reason="import" />
       <module_usage name="certifi" finding="absolute" line="47" reason="importlib.resources.files call" />
+      <module_usage name="importlib.resources" finding="absolute" line="47" reason="import" />
     </module_usages>
   </module>
   <module name="cmd" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\cmd.py">
@@ -5213,7 +5217,7 @@
   </module>
   <module name="enum" kind="UncompiledPythonModule" usage="stdlib" reason="Technically required for CPython library startup." source_path="${sys.real_prefix}\Lib\enum.py">
     <plugin-influence name="anti-bloat" influence="condition-used" condition="plugin(&quot;pyside6&quot;)" tags_used="plugin" result="false" />
-    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="56" merged_total="17909" />
+    <optimization-time pass="1" time="volatile" micro_passes="8" max_branch_merge="56" merged_total="17915" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="1" reason="import" />
@@ -6109,7 +6113,9 @@
       <module_usage name="site" finding="absolute" line="275" reason="import" />
       <module_usage name="kivy" finding="absolute" line="292" reason="import" />
       <module_usage name="kivy.deps" finding="relative" line="292" reason="import fromlist" />
+      <module_usage name="pkgutil" finding="absolute" line="293" reason="import" />
       <module_usage name="kivy_deps" finding="absolute" line="304" reason="import" />
+      <module_usage name="pkgutil" finding="absolute" line="305" reason="import" />
       <module_usage name="importlib.util" finding="absolute" line="319" reason="import" />
       <module_usage name="kivy.config" finding="absolute" line="377" reason="import" />
       <module_usage name="kivy.modules" finding="absolute" line="464" reason="import" />
@@ -7221,6 +7227,7 @@
       <module_usage name="kivy.input.factory" finding="absolute" line="13" reason="import" />
       <module_usage name="kivy.input.motionevent" finding="absolute" line="14" reason="import" />
       <module_usage name="kivy.input.shape" finding="absolute" line="15" reason="import" />
+      <module_usage name="ctypes" finding="absolute" line="24" reason="import" />
     </module_usages>
   </module>
   <module name="kivy.input.providers.mouse" kind="CompiledPythonModule" usage="import" reason="Instructed by user to follow to all modules." source_path="${sys.prefix}\Lib\site-packages\kivy\input\providers\mouse.py" distribution="Kivy">
@@ -11940,7 +11947,7 @@
       <module_usage name="multiprocessing.context" finding="relative" line="16" reason="import fromlist" />
     </module_usages>
   </module>
-  <module name="multiprocessing-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; for compiled methods. Monkey patching &quot;multiprocessing.forkserver&quot; for main module pre-loading." source_path="${sys.real_prefix}\Lib\multiprocessing\multiprocessing-postLoad.py" internal="True">
+  <module name="multiprocessing-postLoad" kind="CompiledPythonModule" usage="plugins" reason="Monkey patching &quot;multiprocessing&quot; for compiled methods. Forwarding the forkserver startup arguments." source_path="${sys.real_prefix}\Lib\multiprocessing\multiprocessing-postLoad.py" internal="True">
     <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="6" merged_total="145" />
     <optimization-time pass="2" time="volatile" micro_passes="1" max_branch_merge="3" merged_total="18" />
     <code-generation-time time="volatile" />
@@ -12600,6 +12607,7 @@
       <module_usage name="collections.namedtuple" finding="not-found" line="3" reason="import fromlist" />
       <module_usage name="functools" finding="absolute" line="4" reason="import" />
       <module_usage name="importlib" finding="absolute" line="5" reason="import" />
+      <module_usage name="importlib.util" finding="absolute" line="6" reason="import" />
       <module_usage name="importlib.machinery" finding="absolute" line="7" reason="import" />
       <module_usage name="os" finding="absolute" line="8" reason="import" />
       <module_usage name="ntpath" finding="absolute" line="9" reason="import" />
@@ -16789,7 +16797,7 @@
     </module_usages>
   </module>
   <module name="tarfile" kind="UncompiledPythonModule" usage="stdlib" reason="Including as part of the non-excluded parts of standard library." source_path="${sys.real_prefix}\Lib\tarfile.py">
-    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="61" merged_total="19124" />
+    <optimization-time pass="1" time="volatile" micro_passes="7" max_branch_merge="61" merged_total="19104" />
     <optimization-time pass="2" time="volatile" />
     <module_usages>
       <module_usage name="sys" finding="absolute" line="39" reason="import" />
